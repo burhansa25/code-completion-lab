@@ -1,0 +1,117 @@
+{
+  "_argument_name_token1": {
+    "label": "null",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "_argument_name_token2": {
+    "label": "<true or false>",
+    "status": "verified",
+    "reason": "Pattern alternation true|false; preserve both alternatives."
+  },
+  "_name_token1": {
+    "label": "binary",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "_name_token2": {
+    "label": "boolean",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "_name_token3": {
+    "label": "double",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "_name_token4": {
+    "label": "integer",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "_name_token5": {
+    "label": "real",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "cast_type_token1": {
+    "label": "array",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "cast_type_token2": {
+    "label": "bool",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "cast_type_token3": {
+    "label": "float",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "cast_type_token4": {
+    "label": "int",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "cast_type_token5": {
+    "label": "object",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "cast_type_token6": {
+    "label": "string",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "cast_type_token7": {
+    "label": "unset",
+    "status": "verified",
+    "reason": "Exact literal keyword pattern in regenerated HJ PHP token mapping."
+  },
+  "primitive_type_token1": {
+    "label": "callable",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "primitive_type_token2": {
+    "label": "false",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "primitive_type_token3": {
+    "label": "iterable",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "primitive_type_token4": {
+    "label": "mixed",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "primitive_type_token5": {
+    "label": "true",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "primitive_type_token6": {
+    "label": "void",
+    "status": "verified",
+    "reason": "Literal keyword pattern verified against HJ definition."
+  },
+  "string_content_token1": {
+    "label": "<string content>",
+    "status": "verified",
+    "reason": "Complex pattern permits an optional backslash followed by one or more characters excluding single quote and backslash; descriptive grammar class, not a literal."
+  },
+  "text_token1": {
+    "label": "<",
+    "status": "verified",
+    "reason": "Exact pattern is a literal less-than sign."
+  },
+  "text_token2": {
+    "label": "<text starting with non-whitespace, without less-than signs>",
+    "status": "verified",
+    "reason": "Pattern starts with a non-whitespace non-less-than character and continues with zero or more non-less-than characters."
+  }
+}

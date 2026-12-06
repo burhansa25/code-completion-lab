@@ -187,6 +187,9 @@ def inspect_case(case, source_cache, report_cache):
         offset = int(offset)
     except (ValueError, TypeError):
         offset = -1
+    encoding = (case.get("provenance") or {}).get("source_encoding", "utf-8")
+    if encoding not in {"utf-8", "cp1252"}:
+        raise ValueError(f"Unsupported source encoding: {encoding}")
     ref_list = case.get("references") or []
     if not isinstance(ref_list, list):
         ref_list = []
@@ -222,11 +225,11 @@ def inspect_case(case, source_cache, report_cache):
 
         if source is not None and 0 <= offset <= len(source):
             try:
-                prefix = source[:offset].decode("utf-8")
+                prefix = source[:offset].decode(encoding)
                 if prefix != case.get("prefix"):
                     issues.append("prefix_mismatch")
             except UnicodeDecodeError:
-                issues.append("cursor_splits_utf8")
+                issues.append("cursor_splits_utf8" if encoding == "utf-8" else "cursor_splits_source_encoding")
             if offset > 0 and offset < len(source) and source[offset - 1] in IDENT_BYTE and source[offset] in IDENT_BYTE:
                 notes.append("cursor_inside_identifier")
 
@@ -236,7 +239,7 @@ def inspect_case(case, source_cache, report_cache):
             issues.append("invalid_reference_schema")
         else:
             txt = ref["text"]
-            encoded = txt.encode("utf-8")
+            encoded = txt.encode(encoding)
             end = offset + len(encoded)
             row.update(reference_text=txt, reference_structure=ref["structure"],
                        reference_bytes=len(encoded), text_kind=text_kind(txt),
@@ -254,9 +257,9 @@ def inspect_case(case, source_cache, report_cache):
                 else:
                     row["slice_verified"] = "yes"
                 try:
-                    source[:end].decode("utf-8")
+                    source[:end].decode(encoding)
                 except UnicodeDecodeError:
-                    issues.append("end_splits_utf8")
+                    issues.append("end_splits_utf8" if encoding == "utf-8" else "end_splits_source_encoding")
                 if end == len(source):
                     row["after_span"] = "end_of_file"
                 elif 0 <= end < len(source):
@@ -285,7 +288,7 @@ def inspect_case(case, source_cache, report_cache):
                         row["after_span"] = "identifier_start"
                     else:
                         row["after_span"] = "other_character"
-                    row["source_suffix_preview"] = source[end:end+90].decode("utf-8", errors="replace")
+                    row["source_suffix_preview"] = source[end:end+90].decode(encoding, errors="replace")
             if report is not None:
                 if _reference_in_report(ref, report.get(str(offset))):
                     row["report_verified"] = "yes"

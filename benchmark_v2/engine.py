@@ -13,7 +13,28 @@ from .cases import canonical, hash_bytes, read_jsonl, sha_obj
 from .providers import payload_for, call_api
 from .scoring import score_records, write_csv, sha_file
 
-SUCCESS = {"ok", "empty_completion"}
+SUCCESS = {"ok", "empty_completion", "token_limited"}
+RESPONSE_POLICY = "accept_nonempty_length_v1"
+
+
+def response_status(finish, content):
+    if not isinstance(content, str):
+        return "incomplete"
+    if finish == "stop":
+        return "ok" if content.strip() else "empty_completion"
+    if finish == "length" and content.strip():
+        return "token_limited"
+    return "incomplete"
+
+
+def accepted_record(record):
+    # Normalize a retained v6d response in memory; never rewrite raw logs.
+    status = record.get("status")
+    if status in {"incomplete", "token_limited"}:
+        if response_status(record.get("finish_reason"), record.get("content")) == "token_limited":
+            return {**record, "status": "token_limited"}
+        return None
+    return record if status in SUCCESS else None
 SCHEMA = 2
 
 
@@ -82,7 +103,8 @@ def read_success(run_dir, manifest):
             raise ValueError("Unexpected response record type")
         if record.get("task_id") not in manifest["task_ids"]:
             raise ValueError("Response task not in immutable manifest")
-        if record.get("status") in SUCCESS:
+        record = accepted_record(record)
+        if record is not None:
             prev = successes.get(record["task_id"])
             if prev is not None and canonical(prev) != canonical(record):
                 raise ValueError(f"Multiple successful records for task {record['task_id']}")
@@ -130,9 +152,7 @@ def run_one_group(run_dir, cases_path, model, config, *, dry_run=False,
                     choice = response["choices"][0]
                     content = choice["message"].get("content") or ""
                     finish = choice.get("finish_reason")
-                    status = ("ok" if finish == "stop" and content.strip()
-                              else "empty_completion" if finish == "stop" and not content.strip()
-                              else "incomplete")
+                    status = response_status(finish, content)
                     record.update(status=status, content=content, finish_reason=finish,
                                   response=response, latency_seconds=time.monotonic()-start)
                 except (RuntimeError, ValueError, KeyError, IndexError, OSError) as exc:
@@ -164,6 +184,8 @@ def run_one_group(run_dir, cases_path, model, config, *, dry_run=False,
     ordered = [completed[t["task_id"]] for t in tasks]
     scored = score_records(ordered, require_bleu=True)
     write_csv(scores_path, scored)
+    meta["response_policy"] = RESPONSE_POLICY
+    meta["token_limited_count"] = sum(r["status"] == "token_limited" for r in ordered)
     meta["scores_sha256"] = sha_file(scores_path)
     with meta_path.open("x", encoding="utf-8") as handle:
         json.dump(meta, handle, indent=2)

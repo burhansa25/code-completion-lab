@@ -1,0 +1,87 @@
+{
+  "AndExpr_token1": {
+    "label": "AND",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "CR_token2": {
+    "label": "<NEWLINE>",
+    "status": "verified",
+    "reason": "Pattern is LF (\\n), not CR."
+  },
+  "MoreThanZeroElseIf_token1": {
+    "label": "ELSEIF",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "OptStep_token1": {
+    "label": "STEP",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "OptionalElse_token1": {
+    "label": "ENDIF",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "OptionalElse_token2": {
+    "label": "ELSE",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "OrExpr_token1": {
+    "label": "OR",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token1": {
+    "label": "WHILE",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token10": {
+    "label": "THEN",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token2": {
+    "label": "ENDWHILE",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token3": {
+    "label": "GOTO",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token4": {
+    "label": "FOR",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token5": {
+    "label": "TO",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token6": {
+    "label": "ENDFOR",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token7": {
+    "label": "SUB",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token8": {
+    "label": "ENDSUB",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  },
+  "Stmt_token9": {
+    "label": "IF",
+    "status": "verified",
+    "reason": "Case-insensitive keyword pattern verified; uppercase canonical representation retained."
+  }
+}

@@ -7,6 +7,7 @@ from urllib.request import Request, urlopen
 
 MODELS = {
     "grok": {"id": "grok-4.20-0309-non-reasoning", "provider": "xai", "key_env": "XAI_API_KEY", "url": "https://api.x.ai/v1"},
+    "luna": {"id": "gpt-6-luna", "provider": "openai", "key_env": "OPENAI_API_KEY", "url": "https://api.openai.com/v1", "reasoning_effort": "none"},
     "gpt4o": {"id": "gpt-4o", "provider": "openai", "key_env": "OPENAI_API_KEY", "url": "https://api.openai.com/v1"},
     "gptoss": {"id": "openai/gpt-oss-120b", "provider": "groq", "key_env": "GROQ_API_KEY", "url": "https://api.groq.com/openai/v1"},
 }
@@ -23,6 +24,8 @@ def resolve_model(name):
 def payload_for(model, prompt, temperature, max_tokens):
     body = {"model": model["id"], "messages": [{"role": "user", "content": prompt}],
             "temperature": temperature}
+    if "reasoning_effort" in model:
+        body["reasoning_effort"] = model["reasoning_effort"]
     # Preserve provider-specific parameter behavior of the original runners.
     token_key = "max_tokens" if model["provider"] == "xai" else "max_completion_tokens"
     body[token_key] = max_tokens

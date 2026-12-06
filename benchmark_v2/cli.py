@@ -14,6 +14,7 @@ from .cases import eligible, prepare_case, read_jsonl, sha_obj
 from .engine import run_one_group
 from .providers import MODELS, resolve_model
 from .boundaries import text_kind
+from .languages import LANGUAGES
 
 REPO = Path(__file__).resolve().parents[1]
 
@@ -32,7 +33,26 @@ def c_batch_dir(outroot, custom=None):
     return REPO / "results/c-prepared"
 
 
-def discover_sources(lang, scope, c_batch, sb_input):
+def discover_sources(lang, scope, c_batch, sb_input, batch_dir=None):
+    if batch_dir is not None or (lang not in {"c", "smallbasic"}):
+        batch = Path(batch_dir) if batch_dir is not None else REPO / "results" / "hj-batch" / lang
+        summary = batch / "summary.json"
+        if not summary.is_file():
+            raise FileNotFoundError(f"Missing per-file HJ batch: {summary}. Run prepare_batch.py first.")
+        data = json.loads(summary.read_text(encoding="utf-8"))
+        if data.get("language") != lang or data.get("failures") or data.get("files_prepared") != data.get("reports"):
+            raise ValueError(f"Incomplete/incompatible language batch: {summary}")
+        items = []
+        for item in data["files"]:
+            if item["counts"].get("llm_positions", 0) <= 0:
+                continue
+            source = batch / item["cases"]
+            if hashlib.sha256(source.read_bytes()).hexdigest() != item["cases_sha256"]:
+                raise ValueError(f"Cases hash mismatch: {source}")
+            items.append((item["source"], source))
+        if not items:
+            raise ValueError("No eligible language cases in batch")
+        return items
     if lang == "smallbasic":
         # Full/pilot/study reuse the mapped 27 paired HJ Small Basic files.
         default = "sb-full" if scope in {"pilot", "study", "full"} else "sb-smoke"
@@ -171,9 +191,10 @@ def main(language, argv=None):
     p.add_argument("--model", default="grok", choices=[*MODELS, "gpt"])
     p.add_argument("--scope", choices=["smoke", "pilot", "study", "full"], default="smoke")
     p.add_argument("--stage", choices=["prepare", "run", "all", "report"], default="all")
-    p.add_argument("--context", choices=["last10", "full"], default="last10")
+    p.add_argument("--context", choices=["last10", "full", "fixed"], default="last10")
+    p.add_argument("--context-token-budget", type=int, default=2048, help="o200k_base code-prefix token cap for --context fixed")
     p.add_argument("--completion", choices=["prefix", "infill"], default="prefix")
-    p.add_argument("--profile", choices=["fragment-v1", "lab", "monir-style"], default="fragment-v1")
+    p.add_argument("--profile", choices=["fragment-v1", "fragment-v2", "lab", "monir-style"], default="fragment-v1")
     p.add_argument("--pilot-size", type=int, default=6, help="1-32 representative cursors (pilot scope only)")
     p.add_argument("--pilot-seed", type=int, default=2026, help="Reproducible selection across providers")
     p.add_argument("--study-size", type=int, default=30, help="1-120 held-out study cursors per language")
@@ -189,12 +210,17 @@ def main(language, argv=None):
     p.add_argument("--output-root", type=Path, default=REPO / "results/v2")
     p.add_argument("--c-batch-dir", type=Path)
     p.add_argument("--sb-input", type=Path)
+    p.add_argument("--batch-dir", type=Path, help="Generic HJ per-source batch for any registered language")
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--yes", action="store_true", help="Explicit authorization for pilot/study/full paid API calls")
     p.add_argument("--allow-topk-full", action="store_true")
     p.add_argument("--allow-unverified-fim", action="store_true")
     p.add_argument("--no-plots", action="store_true")
+    p.add_argument("--resume-v6d", action="store_true",
+                   help="Explicitly reuse a frozen v6d run with the token-limit acceptance hotfix")
     args = p.parse_args(argv)
+    if args.resume_v6d and (args.stage not in {"run", "report"} or args.scope != "study"):
+        p.error("--resume-v6d requires --scope study and --stage run or report")
     if args.delay < 0 or args.max_tokens <= 0 or not 0 <= args.temperature <= 2:
         p.error("delay, max-tokens, or temperature outside supported range")
     if language == "smallbasic" and args.completion != "prefix":
@@ -207,10 +233,12 @@ def main(language, argv=None):
         p.error("FIM reference end completeness is unverified; explicitly pass --allow-unverified-fim")
     if args.scope == "full" and args.top_k > 3 and not args.allow_topk_full:
         p.error("Top-10/20 full run disabled until stratified experiment is planned: --allow-topk-full")
+    if args.context_token_budget < 1:
+        p.error("--context-token-budget must be positive")
     if args.max_api_requests < 1:
         p.error("--max-api-requests must be positive")
     if args.scope in {"pilot", "study", "full"} and args.stage in {"run", "all"} and not args.yes:
-        p.error("Pilot/full API runs require explicit --yes")
+        p.error("Pilot/study/full API runs require explicit --yes")
     if args.scope == "pilot" and not 1 <= args.pilot_size <= 32:
         p.error("--pilot-size must be 1-32")
     if args.scope == "study" and not 1 <= args.study_size <= 120:
@@ -221,35 +249,49 @@ def main(language, argv=None):
         p.error("--pilot-size and --pilot-seed require --scope pilot")
     model_name, model = resolve_model(args.model)
     sources = discover_sources(language, args.scope,
-                               c_batch_dir(args.output_root, args.c_batch_dir), args.sb_input)
+                               c_batch_dir(args.output_root, args.c_batch_dir), args.sb_input, args.batch_dir)
+    adaptive = args.profile == "fragment-v2" and args.top_k == 20
+    selection_k = 3 if adaptive else args.top_k
     pilot_groups = None
     if args.scope == "pilot":
         if args.cursor is not None:
             p.error("--cursor is not compatible with --scope pilot")
         from .pilot import stratified_pilot
         groups = stratified_pilot(language, sources, size=args.pilot_size,
-                                  seed=args.pilot_seed, top_k=args.top_k)
+                                  seed=args.pilot_seed, top_k=selection_k)
     elif args.scope == "study":
         if args.cursor is not None:
             p.error("--cursor is not compatible with --scope study")
-        if args.profile != "fragment-v1" or args.completion != "prefix" or args.top_k != 3:
-            p.error("Frozen study cohort requires --profile fragment-v1 --completion prefix --top-k 3")
+        if args.profile not in {"fragment-v1", "fragment-v2"} or args.completion != "prefix" or (args.top_k != 3 and not adaptive):
+            p.error("Study requires prefix, fragment-v1/v2 and Top-3, or fragment-v2 and Top-20")
         from .pilot import stratified_study
         groups, pilot_groups = stratified_study(language, sources,
                                                size=args.study_size, seed=args.study_seed,
-                                               top_k=args.top_k)
+                                               top_k=selection_k)
     else:
-        groups = select_cases(language, sources, args.scope, args.cursor, args.top_k,
+        groups = select_cases(language, sources, args.scope, args.cursor, selection_k,
                               include_byte0=args.include_byte0)
     config = {"language": language, "scope": args.scope, "profile": args.profile,
-              "context": args.context if language == "c" else "full", "completion": args.completion,
+              "context": args.context if (language == "c" or args.context == "fixed") else "full",
+              "context_token_budget": args.context_token_budget if args.context == "fixed" else None, "completion": args.completion,
               "top_k": args.top_k, "ideal_repetitions": args.ideal_repetitions,
               "model": model_name, "model_id": model["id"], "temperature": args.temperature,
               "max_tokens": args.max_tokens, "delay": args.delay,
               "cursor_selection": args.cursor,
               "pilot_size": args.pilot_size if args.scope == "pilot" else None,
               "pilot_seed": args.pilot_seed if args.scope == "pilot" else None,
-              "schema": "v2-rq2-2"}
+              "schema": "v3-multilang-1" if args.profile == "fragment-v2" else "v2-rq2-2"}
+    if "reasoning_effort" in model:
+        config["reasoning_effort"] = model["reasoning_effort"]
+    if adaptive:
+        config["schema"] = "v6c-multilang-top20"
+        config["candidate_policy"] = "up_to_20_skip_raw_empty_preserve_rank"
+    if args.batch_dir is not None or language not in {"c", "smallbasic"}:
+        # Case IDs describe raw source positions. Hash the actual mapped case
+        # inputs too so manual mapping changes always create a NEW run ID.
+        config["source_case_file_sha256"] = {
+            name: hashlib.sha256(path.read_bytes()).hexdigest() for name, path in sources
+        }
     if pilot_groups is not None:
         # Hash the same manifest columns and order used by frozen pilot results.
         excluded_rows = [{"source": name, "case_id": c["case_id"],
@@ -266,12 +308,26 @@ def main(language, argv=None):
                   "benchmark_v2/engine.py", "benchmark_v2/providers.py",
                   "benchmark_v2/pilot.py",
                   "benchmark_v2/scoring.py", "benchmark_v2/prompts.py",
-                  "map_hj_candidates.py", "prepare_c_batch.py")
+                  "map_hj_candidates.py", "prepare_c_batch.py",
+                  "benchmark_v2/languages.py", "benchmark_v2/mapping.py", "prepare_batch.py",
+                  "tools/rq2_report.py", "run.py")
     code_hashes = {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest()
                    for name in code_names if (REPO / name).is_file()}
+    if args.resume_v6d:
+        # Only these generation-neutral changes are allowed. All other
+        # source hashes, settings, case files and task IDs must still match.
+        code_hashes.update({
+            "benchmark_v2/engine.py": "29ac3968bfd9821e495f7589985c03c2040f74ef48d2e4a398f4c5f688a4be2a",
+            "benchmark_v2/cli.py": "79703125afdcd6df18166d9bb4bf908b06b28421f57a2106eaf894ef2aae1f93",
+            "tools/rq2_report.py": "f96371d399b6577181df6e61e54214e2453281c5c1f8e1cde6783ffefe28ba6a",
+        })
     config["source_hashes"] = code_hashes
     run_id = sha_obj({"config": config, "inputs": [(name, [c["case_id"] for c in items]) for name, items in groups]})[:16]
     root = args.output_root.expanduser().resolve() / language / model_name / args.scope / run_id
+    if args.resume_v6d:
+        if not (root / "cohort.json").is_file():
+            raise ValueError(f"Frozen v6d cohort not found; no API calls: {root}")
+        print("V6D compatibility resume: accept nonempty length responses; generation settings unchanged")
     prepared = []
     total = 0
     for source_name, old_cases in groups:
@@ -282,13 +338,18 @@ def main(language, argv=None):
         if args.stage in {"prepare", "all"}:
             cases = [prepare_case(case, top_k=args.top_k, context=args.context,
                                   completion=args.completion, profile=args.profile,
-                                  ideal_repetitions=args.ideal_repetitions) for case in old_cases]
+                                  ideal_repetitions=args.ideal_repetitions,
+                                  token_budget=args.context_token_budget) for case in old_cases]
             if not args.dry_run:
                 safe_write_cases(case_path, cases, {**config, "source": source_name})
             total += sum(c["planned_api_requests"] for c in cases)
         else:
             if not case_path.exists():
                 raise FileNotFoundError(f"Run --stage prepare first: {case_path}")
+            if args.resume_v6d:
+                meta = json.loads((dirname / "preparation_meta.json").read_text(encoding="utf-8"))
+                if meta.get("config") != {**config, "source": source_name}:
+                    raise ValueError(f"Frozen v6d preparation config mismatch: {dirname}")
             total += sum(c["planned_api_requests"] for c in verify_prepared_cases(case_path))
         prepared.append((case_path, dirname))
     if not prepared:
@@ -317,9 +378,20 @@ def main(language, argv=None):
         for cases_path, dirname in prepared:
             run_one_group(dirname, cases_path, model, config, yes=True)
     if args.stage in {"all", "run", "report"}:
+        if adaptive and any(not (dirname / "scores.csv").is_file() for _, dirname in prepared):
+            raise ValueError("Missing score group; finish all planned cases before Top-20 reporting")
         # Unfiltered HJ preparation is the correct denominator for Top-K
         # retrieval recall; do NOT use the 3-candidate/ideal-eligible cohort.
         retrieval_sources = [src.parent / "prepared.jsonl" for _, src in sources]
+        if adaptive and args.batch_dir is not None:
+            batch_summary = json.loads((args.batch_dir / "summary.json").read_text(encoding="utf-8"))
+            retrieval_sources = [(args.batch_dir / item["cases"]).parent / "prepared.jsonl"
+                                 for item in batch_summary["files"]]
+            if not all(path.is_file() for path in retrieval_sources):
+                raise ValueError("Missing raw prepared rows for retrieval coverage")
         report_group(root, prepared, ideal_reps=args.ideal_repetitions,
                      plots=not args.no_plots, retrieval_sources=retrieval_sources)
+        if adaptive:
+            from .length_audit import report
+            report(root)
     return 0

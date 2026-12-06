@@ -1,0 +1,12 @@
+{
+  "identifier_suffix_token1": {
+    "label": "<identifier ending in ?>",
+    "status": "verified",
+    "reason": "Sequence includes identifier-like start and continuation patterns then literal question mark."
+  },
+  "string_array_token1": {
+    "label": "<WHITESPACE>",
+    "status": "verified",
+    "reason": "Pattern is one or more whitespace characters, not just a single space."
+  }
+}

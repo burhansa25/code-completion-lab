@@ -16,6 +16,8 @@ from statistics import mean
 import sys
 
 CONDITIONS = ("WithoutGuide", "WithIdealGuide", "WithinTop3Guide", "WithTop1Guide")
+TOP20 = "WithinTop20Guide"
+ALL_CONDITIONS = (*CONDITIONS, TOP20)
 METRICS = {
     "sacrebleu_unigram_precision": "SacreBLEU 1-gram precision (%)",
     "sequence_matcher_raw": "SequenceMatcher (%)",
@@ -141,13 +143,41 @@ def aggregate_case(case, score_rows, metric, min_ideal_reps):
         status.append(f"ideal={len(i)}/{min_ideal_reps}")
     if any(len(x) != 1 for x in top):
         status.append("top3=incomplete")
-    return {
+    result = {
         "WithoutGuide": mean(u) if len(u) == 3 else None,
         "WithIdealGuide": mean(i) if len(i) >= min_ideal_reps else None,
         "WithinTop3Guide": max(x[0] for x in top) if all(len(x) == 1 for x in top) else None,
         "WithTop1Guide": top[0][0] if len(top[0]) == 1 else None,
         "status": ";".join(status) or "complete",
     }
+    if case.get("requested_top_k") == 20:
+        k = case.get("effective_top_k")
+        if type(k) is not int or k != min(20, int(case["candidate_count"])) or not 3 <= k <= 20:
+            raise ValueError("Invalid effective Top-20 metadata")
+        ranks = list(range(1, k + 1))
+        if case.get("experiment_version") == "v6c-multilang-top20" or "planned_guided_ranks" in case:
+            pool = case.get("candidate_pool", [])
+            if len(pool) != k:
+                raise ValueError("Missing original Top-20 pool")
+            skipped = [r for r, item in enumerate(pool, 1) if not item["structure"].strip()]
+            expected = [{"rank": r, "reason": "raw_empty_structure"} for r in skipped]
+            ranks = [r for r in ranks if r not in skipped]
+            if any(r <= 3 for r in skipped) or case.get("skipped_guidance") != expected or case.get("planned_guided_ranks") != ranks:
+                raise ValueError("Invalid skipped guidance metadata")
+            planned = [normalize_condition(c["condition"])[1] for c in case["conditions"] if normalize_condition(c["condition"])[0] == "rank"]
+            if planned != ranks:
+                raise ValueError("Guided task plan mismatch")
+        if any(normalize_condition(r["condition"])[0] == "rank" and normalize_condition(r["condition"])[1] not in ranks for r in score_rows):
+            raise ValueError("Unexpected score for unplanned guided rank")
+        values = [groups.get(("rank", rank), []) for rank in ranks]
+        complete = all(len(x) == 1 for x in values)
+        result[TOP20] = max(x[0] for x in values) if complete else None
+        if any(category == "rank" and not 1 <= rank <= k for category, rank in groups):
+            raise ValueError("Unexpected guided rank outside planned Top-20 pool")
+        if not complete:
+            status.append("top20=incomplete")
+        result["status"] = ";".join(status) or "complete"
+    return result
 
 
 def save_csv(path, rows, headers):
@@ -158,10 +188,18 @@ def save_csv(path, rows, headers):
         writer.writerows(rows)
 
 
-def compute(cases, scores, *, min_ideal_reps=3):
+def compute(cases, scores, *, min_ideal_reps=3, metrics=None):
+    metrics = METRICS if metrics is None else metrics
     by_task = defaultdict(list)
     for (case_id, model, condition, rep), row in scores.items():
         by_task[(case_id, model)].append(row)
+    # Never silently drop an entirely unscored case from a planned Top-20 run.
+    planned = {key for key, case in cases.items() if case.get("requested_top_k") == 20}
+    models = {model for _, model in by_task}
+    for key in planned:
+        for model in models:
+            if (key, model) not in by_task:
+                raise ValueError(f"Missing all score rows for planned case {key} / {model}")
     by_case = []
     for (case_id, model), rows in sorted(by_task.items()):
         case = cases.get(case_id, {})
@@ -172,8 +210,9 @@ def compute(cases, scores, *, min_ideal_reps=3):
                 "source_relative": source_id(case, rows[0]),
                 "cursor_byte": case.get("cursor_byte", rows[0].get("cursor_byte", "")),
                 "reference_rank": reference_rank(case) if case else "",
-                "candidate_count": case.get("candidate_count", "")}
-        for metric in METRICS:
+                "candidate_count": case.get("candidate_count", ""),
+                "effective_top_k": case.get("effective_top_k", "")}
+        for metric in metrics:
             if not any(r.get(metric, "") not in (None, "") for r in rows):
                 continue
             arm = aggregate_case(case, rows, metric, min_ideal_reps)
@@ -184,28 +223,31 @@ def compute(cases, scores, *, min_ideal_reps=3):
     for row in by_case:
         by_lmp[(row["language"], row["model"], row["prompt_profile"], row["metric"])].append(row)
     for (lang, model, profile, metric), items in sorted(by_lmp.items()):
-        for cond in CONDITIONS:
+        arms = ALL_CONDITIONS if any(TOP20 in r for r in items) else CONDITIONS
+        if len({TOP20 in r for r in items}) > 1:
+            raise ValueError("Mixed legacy and Top-20 protocols in report group")
+        for cond in arms:
             eligible = [r for r in items if r[cond] is not None]
             sources = defaultdict(list)
             for r in eligible:
                 sources[r["source_relative"]].append(r[cond])
             summarized.append({"language": lang, "model": model, "prompt_profile": profile,
-                               "metric": metric, "metric_label": METRICS[metric],
+                               "metric": metric, "metric_label": metrics[metric],
                                "condition": cond, "aggregation": "micro_cursor",
                                "score_pct": mean([r[cond] for r in eligible]) if eligible else "",
                                "n_cases": len(eligible), "n_files": len(sources)})
             summarized.append({"language": lang, "model": model, "prompt_profile": profile,
-                               "metric": metric, "metric_label": METRICS[metric],
+                               "metric": metric, "metric_label": metrics[metric],
                                "condition": cond, "aggregation": "macro_file",
                                "score_pct": mean([mean(v) for v in sources.values()]) if sources else "",
                                "n_cases": len(eligible), "n_files": len(sources)})
             # Strict comparison: same case IDs present in all four arms.
-            complete = [r for r in items if all(r[k] is not None for k in CONDITIONS)]
+            complete = [r for r in items if all(r[k] is not None for k in arms)]
             full_sources = defaultdict(list)
             for r in complete:
                 full_sources[r["source_relative"]].append(r[cond])
             summarized.append({"language": lang, "model": model, "prompt_profile": profile,
-                               "metric": metric, "metric_label": METRICS[metric],
+                               "metric": metric, "metric_label": metrics[metric],
                                "condition": cond, "aggregation": "paired_micro",
                                "score_pct": mean([r[cond] for r in complete]) if complete else "",
                                "n_cases": len(complete), "n_files": len(full_sources)})
@@ -229,6 +271,41 @@ def retrieval_rows(cases):
     return out
 
 
+def retrieval_rows_stream(files):
+    """Coverage from raw prepared rows, with lightweight duplicate checks."""
+    counts = defaultdict(Counter)
+    seen = {}
+    for path in files:
+        with path.open(encoding="utf-8") as handle:
+            for line in handle:
+                if not line.strip():
+                    continue
+                case = json.loads(line)
+                key = case.get("case_id")
+                if not key:
+                    raise ValueError(f"Missing retrieval case ID: {path}")
+                lang = case.get("language", "unknown")
+                rank = reference_rank(case)
+                verified = bool(case.get("references"))
+                identity = (lang, case.get("source_sha256"), case.get("cursor_byte"),
+                            case.get("source_relative"), verified, rank)
+                if key in seen:
+                    if seen[key] != identity:
+                        raise ValueError(f"Conflicting duplicate retrieval case: {key}")
+                    continue
+                seen[key] = identity
+                counts[lang]["all"] += 1
+                if verified:
+                    counts[lang]["verified"] += 1
+                    for k in (1, 3, 5, 10, 20):
+                        counts[lang][k] += int(rank is not None and rank <= k)
+    return [{"language": lang, "top_k": k, "retrieved": c[k],
+             "n_verified_reference_positions": c["verified"],
+             "coverage_pct": 100*c[k]/c["verified"] if c["verified"] else "",
+             "n_all_positions": c["all"]}
+            for lang, c in sorted(counts.items()) for k in (1, 3, 5, 10, 20)]
+
+
 def draw_graphs(summary, by_case, coverage, outdir):
     try:
         import matplotlib
@@ -245,7 +322,7 @@ def draw_graphs(summary, by_case, coverage, outdir):
         group = (row["language"], row["model"], row["prompt_profile"], row["metric"])
         by_group[group][row["condition"]] = float(row["score_pct"])
     for (lang, model, profile, metric), scores in by_group.items():
-        names = [c for c in CONDITIONS if c in scores]
+        names = [c for c in ALL_CONDITIONS if c in scores]
         if not names:
             continue
         fig, ax = plt.subplots(figsize=(9, 4.8))
@@ -276,8 +353,8 @@ def draw_graphs(summary, by_case, coverage, outdir):
         if n < 1:
             continue
         keybase = (row["language"], row["model"], row["prompt_profile"], row["metric"])
-        for condition in ("WithIdealGuide", "WithinTop3Guide", "WithTop1Guide"):
-            if row[condition] is not None:
+        for condition in ALL_CONDITIONS[1:]:
+            if row.get(condition) is not None:
                 comparisons[keybase + (condition,)].append((min(n, 20), row[condition] - row["WithoutGuide"]))
     for (lang, model, profile, metric, condition), rows in comparisons.items():
         counts = {k: [0, 0, 0] for k in range(1, 21)}
@@ -334,26 +411,26 @@ def main(argv=None):
     by_case, summary = compute(cases, scores, min_ideal_reps=a.ideal_repetitions)
     a.out.mkdir(parents=True, exist_ok=True)
     percase = ["case_id", "language", "model", "prompt_profile", "source_relative", "cursor_byte",
-               "reference_rank", "candidate_count", "metric", *CONDITIONS, "status"]
+               "reference_rank", "candidate_count", "effective_top_k", "metric", *ALL_CONDITIONS, "status"]
     save_csv(a.out / "rq2_by_case.csv", by_case, percase)
     save_csv(a.out / "rq2_table.csv", summary,
              ["language", "model", "prompt_profile", "metric", "metric_label", "condition",
               "aggregation", "score_pct", "n_cases", "n_files"])
-    retrieval_cases = read_cases(paths(a.retrieval_cases)) if a.retrieval_cases else cases
-    coverage = retrieval_rows(retrieval_cases) if retrieval_cases else []
-    if retrieval_cases:
+    coverage = (retrieval_rows_stream(paths(a.retrieval_cases)) if a.retrieval_cases
+                else retrieval_rows(cases) if cases else [])
+    if coverage:
         save_csv(a.out / "retrieval_coverage.csv", coverage,
                  ["language", "top_k", "retrieved", "n_verified_reference_positions", "coverage_pct", "n_all_positions"])
     if a.plots:
         draw_graphs(summary, by_case, coverage, a.out)
     missing = Counter(r["status"] for r in by_case)
     print("Saved:", a.out / "rq2_by_case.csv", "and", a.out / "rq2_table.csv")
-    if retrieval_cases:
+    if coverage:
         print("Saved:", a.out / "retrieval_coverage.csv")
         if not a.retrieval_cases:
             print("CAUTION: Top-K denominator uses --cases; supply --retrieval-cases with all prepared positions for full coverage.")
     print("Completeness status by metric-case:", dict(missing))
-    print("NOTE: WithinTop3Guide is an oracle max across three generated candidates.")
+    print("NOTE: Top-3 and Top-20 are oracle maxima over generated candidates; Top-20 uses up to 20.")
     print("NOTE: Monir's reported SacreBLEU precision corresponds to 1-gram precision, not full BLEU.")
     if not cases:
         print("WARNING: no cases supplied; language/source/profile cannot be verified.")

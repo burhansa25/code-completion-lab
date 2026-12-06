@@ -19,11 +19,12 @@ METRICS = {
 }
 
 
-def paired_rows(path, metric):
+def paired_rows(path, metric, condition="top1"):
+    guided_column = {"top1": "WithTop1Guide", "ideal": "WithIdealGuide"}[condition]
     """Load one observation per cursor; reject incomplete or corrupt RQ2 cases."""
     with Path(path).open(encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
-        required = {"case_id", "source_relative", "status", "metric", "WithoutGuide", "WithTop1Guide"}
+        required = {"case_id", "source_relative", "status", "metric", "WithoutGuide", guided_column}
         if not required.issubset(reader.fieldnames or []):
             raise ValueError(f"Missing paired case fields in {path}: {sorted(required - set(reader.fieldnames or []))}")
         selected = [r for r in reader if r["metric"] == metric]
@@ -39,7 +40,7 @@ def paired_rows(path, metric):
         if row["status"] != "complete" or not row["source_relative"]:
             raise ValueError(f"Incomplete or missing source identity for {ident} in {path}")
         without = float(row["WithoutGuide"])
-        top1 = float(row["WithTop1Guide"])
+        top1 = float(row[guided_column])
         if not (math.isfinite(without) and math.isfinite(top1)
                 and 0 <= without <= 100 and 0 <= top1 <= 100):
             raise ValueError(f"Non-finite or out-of-range score for {ident}")
@@ -75,7 +76,7 @@ def paired_summary(rows, *, bootstrap=5000, seed=2027):
 
 
 def collect_stats(root, *, scope="study", metric="all", bootstrap=5000, seed=2027,
-                  language="all", model="all", all_runs=False):
+                  language="all", model="all", all_runs=False, condition="top1"):
     from .__main__ import discover
     entries, _ = discover(Path(root), "micro_cursor", scope, all_runs)
     desired = METRICS if metric == "all" else {metric: METRICS[metric]}
@@ -89,14 +90,14 @@ def collect_stats(root, *, scope="study", metric="all", bootstrap=5000, seed=202
         if not path.is_file():
             raise FileNotFoundError(f"Missing per-case RQ2 data: {path}")
         for label, code in desired.items():
-            paired = paired_rows(path, code)
+            paired = paired_rows(path, code, condition)
             # Different model cohorts can share run selections; separate RNG streams
             # while keeping bootstrap results stable across filesystem discovery order.
             tag = f"{run_scope}|{lang}|{mdl}|{profile}|{run_id}|{code}"
             private_seed = seed ^ int(hashlib.sha256(tag.encode()).hexdigest()[:12], 16)
             stats = paired_summary(paired, bootstrap=bootstrap, seed=private_seed)
             summary.append({"scope": run_scope, "language": lang, "model": mdl,
-                            "run_id": run_id, "prompt_profile": profile, "metric": code,
+                            "run_id": run_id, "prompt_profile": profile, "metric": code, "condition": condition,
                             **stats})
     if not summary:
         raise ValueError(f"No completed {scope} reports found under {root}")
@@ -104,7 +105,8 @@ def collect_stats(root, *, scope="study", metric="all", bootstrap=5000, seed=202
 
 
 def print_stats(rows):
-    print("Paired Top-1 minus Without Guidance | source-cluster bootstrap, 95% percentile CI")
+    label = "Ideal" if rows[0].get("condition") == "ideal" else "Top-1"
+    print(f"Paired {label} minus Without Guidance | source-cluster bootstrap, 95% percentile CI")
     print("Language     Model   Metric                      N  Files   Delta (pp)       95% CI (pp)       W/L/T")
     print("-" * 113)
     for row in rows:

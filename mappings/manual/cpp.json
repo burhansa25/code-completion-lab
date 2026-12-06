@@ -1,0 +1,7 @@
+{
+  "preproc_include_token2": {
+    "label": "<NEWLINE>",
+    "status": "verified",
+    "reason": "Optional CR followed by LF; terminates include directive."
+  }
+}

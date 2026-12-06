@@ -17,6 +17,7 @@ truncate text. Do not use these cases for final scoring until spans are checked.
 
 import argparse
 from collections import Counter
+from benchmark_v2.languages import LANGUAGES, extensions_for, label_for
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -77,7 +78,7 @@ def retrieve(executable, grammar, language, source, offset, mode, db, timeout):
     return states, ranked
 
 
-def references_at(entries, source_bytes, offset):
+def references_at(entries, source_bytes, offset, source_encoding="utf-8"):
     valid, rejected = [], []
     for entry in entries:
         text = entry.get("candidate_text")
@@ -85,7 +86,12 @@ def references_at(entries, source_bytes, offset):
         if not isinstance(text, str) or not text or not isinstance(structure, str):
             rejected.append({"reason": "missing reference text/structure"})
             continue
-        encoded = text.encode("utf-8")
+        try:
+            encoded = text.encode(source_encoding)
+        except UnicodeEncodeError:
+            rejected.append({"reason": "reference not representable in source encoding",
+                             "structure": structure})
+            continue
         if source_bytes[offset:offset + len(encoded)] != encoded:
             rejected.append({"reason": "reference does not match source at offset",
                              "structure": structure})
@@ -103,7 +109,7 @@ def parse_args():
     p = argparse.ArgumentParser(description=__doc__,
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--base", type=Path, default=DEFAULT_BASE)
-    p.add_argument("--language", choices=["smallbasic", "c"], default="smallbasic")
+    p.add_argument("--language", choices=list(LANGUAGES), default="smallbasic")
     p.add_argument("--source-dir", type=Path)
     p.add_argument("--grammar", type=Path)
     p.add_argument("--executable", type=Path)
@@ -116,6 +122,7 @@ def parse_args():
     p.add_argument("--skip-missing-reports", action="store_true",
                    help="With --all, process only sources with matching HJ JSON reports")
     p.add_argument("--mode", type=int, choices=[0, 2], default=0)
+    p.add_argument("--source-encoding", choices=["utf-8", "cp1252"], default="utf-8")
     p.add_argument("--timeout", type=float, default=30)
     p.add_argument("--output", type=Path, required=True,
                    help="New JSONL file; existing files are never overwritten")
@@ -124,13 +131,15 @@ def parse_args():
 
 def main():
     args = parse_args()
+    if args.source_encoding != "utf-8" and (args.all or not args.file):
+        raise ValueError("Non-UTF-8 override requires an explicit --file")
     if args.skip_missing_reports and not args.all:
         raise ValueError("--skip-missing-reports requires --all")
     base = args.base.expanduser().resolve()
     parser = base / "tree-sitter"
     extension = base / "code-completion-extension"
-    if args.language == "c" and (not args.source_dir or not args.grammar):
-        raise ValueError("C requires explicit --source-dir and --grammar")
+    if args.language != "smallbasic" and (not args.source_dir or not args.grammar):
+        raise ValueError("Non-Small-Basic languages require --source-dir and --grammar")
     source_dir = (args.source_dir or base / "tree-sitter-smallbasic/SB_Sample").expanduser().resolve()
     grammar = (args.grammar or base / "tree-sitter-smallbasic/smallbasic.so").expanduser().resolve()
     executable = (args.executable or parser / "TreeSitterCutFile").expanduser().resolve()
@@ -146,10 +155,10 @@ def main():
         if not path.is_dir():
             raise NotADirectoryError(path)
     db = json.loads(database.read_text(encoding="utf-8"))
-    suffix = ".sb" if args.language == "smallbasic" else ".c"
+    suffixes = extensions_for(args.language)
     if args.all:
         sources = sorted(p for p in source_dir.rglob("*" )
-                         if p.is_file() and p.suffix.lower() == suffix
+                         if p.is_file() and p.suffix.lower() in suffixes
                          and not any(part in {".git", "node_modules", "build"}
                                      for part in p.relative_to(source_dir).parts))
     else:
@@ -185,6 +194,10 @@ def main():
         answers = json.loads(reference.read_text(encoding="utf-8"))
         reference_hash = digest(reference)
         raw = source.read_bytes()
+        source_provenance = dict(provenance)
+        if args.source_encoding != "utf-8":
+            raw.decode(args.source_encoding, errors="strict")
+            source_provenance["source_encoding"] = args.source_encoding
         for key, entries in sorted(answers.items(), key=lambda pair: int(pair[0])):
             offset = int(key)
             row = {
@@ -193,7 +206,7 @@ def main():
                 "source_sha256": hashlib.sha256(raw).hexdigest(),
                 "reference_path": str(reference),
                 "reference_sha256": reference_hash,
-                "cursor_byte": offset, "provenance": provenance,
+                "cursor_byte": offset, "provenance": source_provenance,
                 "created_utc": datetime.now(timezone.utc).isoformat(),
             }
             row["case_id"] = hashlib.sha256(
@@ -205,8 +218,8 @@ def main():
             try:
                 if offset < 0 or offset > len(raw):
                     raise ValueError("cursor is outside the source")
-                prefix = raw[:offset].decode("utf-8")
-                refs, rejected = references_at(entries, raw, offset)
+                prefix = raw[:offset].decode(args.source_encoding)
+                refs, rejected = references_at(entries, raw, offset, args.source_encoding)
                 row.update(prefix=prefix, references=refs, rejected_references=rejected)
                 states, ranked = retrieve(executable, grammar, args.language,
                     source, offset, args.mode, db, args.timeout)
@@ -218,7 +231,7 @@ def main():
                     ), None)
                 row.update(states=states, candidate_count=len(ranked),
                            top_candidates=ranked[:3])
-                label = "Microsoft Small Basic" if args.language == "smallbasic" else "C"
+                label = label_for(args.language)
                 # Prompts use ONLY prefix and retrieved structures. Reference
                 # text and collection states above never enter the requests.
                 conditions = [{"condition": "without_guidance", "structure": None,
