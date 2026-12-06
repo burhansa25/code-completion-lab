@@ -10,10 +10,10 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from benchmark_v2.boundaries import (inspect_case, text_kind, discover_inputs,
+from benchmark.boundaries import (inspect_case, text_kind, discover_inputs,
                                      audit_prepared, _reference_in_report,
                                      c_lexical_context_at)
-from benchmark_v2.__main__ import main
+from benchmark.__main__ import main
 
 
 def sha(b):
@@ -247,7 +247,7 @@ class BoundaryTests(unittest.TestCase):
 
     def test_audit_all_models_language_reuses_existing_runner(self):
         from unittest.mock import patch
-        with patch('benchmark_v2.audit.audit_run', return_value=0) as mocked:
+        with patch('benchmark.audit.audit_run', return_value=0) as mocked:
             self.assertEqual(main(['audit','--language','all','--model','all']),0)
             self.assertEqual(mocked.call_count, 4)
 

@@ -78,7 +78,7 @@ def load_plan(path):
     return new
 
 def load_provider(root):
-    path = root / 'benchmark_v2/providers.py'
+    path = root / 'benchmark/providers.py'
     require(path.is_file() and sha(path.read_bytes()) == PROVIDER_SHA,
             'providers.py differs from exported historical provenance; stop for review')
     spec = importlib.util.spec_from_file_location('cp06e_verified_provider', path)

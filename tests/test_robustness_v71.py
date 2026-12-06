@@ -1,5 +1,5 @@
 import unittest
-from benchmark_v2.robustness import strip_wrapper, reference_flag, prefix_overlap, evaluate
+from benchmark.robustness import strip_wrapper, reference_flag, prefix_overlap, evaluate
 class RobustnessTests(unittest.TestCase):
     def test_complete_wrapper(self):
         self.assertEqual(strip_wrapper('```c\n  x;\n```'),('  x;','removed_outer_wrapper'))

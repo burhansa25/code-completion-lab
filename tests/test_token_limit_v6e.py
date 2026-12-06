@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
-from benchmark_v2 import engine, scoring, providers, cli
+from benchmark import engine, scoring, providers, cli
 
 
 class TokenLimitTests(unittest.TestCase):

@@ -17,11 +17,11 @@ import unittest
 from contextlib import redirect_stdout
 from unittest.mock import patch
 
-from benchmark_v2 import cli, engine, length_audit as la
-from benchmark_v2.cases import sha_obj
-from benchmark_v2.providers import MODELS
-from benchmark_v2.scoring import sha_file
-from benchmark_v2.__main__ import main as utilities
+from benchmark import cli, engine, length_audit as la
+from benchmark.cases import sha_obj
+from benchmark.providers import MODELS
+from benchmark.scoring import sha_file
+from benchmark.__main__ import main as utilities
 from tools import rq2_report as rq
 
 

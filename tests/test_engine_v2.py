@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from benchmark_v2 import cases, cli, engine, providers, scoring
+from benchmark import cases, cli, engine, providers, scoring
 
 
 class CaseFixture(unittest.TestCase):
@@ -58,7 +58,7 @@ class CaseFixture(unittest.TestCase):
             full = cases.prepare_case(x, context="full")
             self.assertIn("line_0", full["conditions"][0]["prompt"])
             infill = cases.prepare_case(x, context="full", completion="infill")
-            from benchmark_v2.prompts import PREFIX_SUFFIX
+            from benchmark.prompts import PREFIX_SUFFIX
             self.assertTrue(infill["conditions"][0]["prompt"].startswith(PREFIX_SUFFIX))
             self.assertIn("SUFFIX START", infill["conditions"][0]["prompt"])
             self.assertIn("return 0;", infill["conditions"][0]["prompt"])
@@ -79,7 +79,7 @@ class CaseFixture(unittest.TestCase):
                 cli.verify_prepared_cases(path)
 
     def test_frozen_c_fim_prompt_and_source_slice(self):
-        from benchmark_v2.prompts import PREFIX_SUFFIX
+        from benchmark.prompts import PREFIX_SUFFIX
         from prepare_c_batch import make_infill
         import copy
         with tempfile.TemporaryDirectory() as d:

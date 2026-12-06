@@ -1,8 +1,8 @@
 """Golden prompt hashes captured from original, retired lab prompt implementations."""
 import hashlib
 import unittest
-from benchmark_v2.prompts import make_prompt, PREFIX_SUFFIX
-from benchmark_v2 import cases
+from benchmark.prompts import make_prompt, PREFIX_SUFFIX
+from benchmark import cases
 
 class FrozenPromptTests(unittest.TestCase):
     def test_smallbasic_template_preserves_historical_prompt_bytes(self):

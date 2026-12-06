@@ -9,8 +9,8 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from benchmark_v2.audit import normalize_prediction, audit_run
-from benchmark_v2.__main__ import main
+from benchmark.audit import normalize_prediction, audit_run
+from benchmark.__main__ import main
 
 
 class NormalizationTests(unittest.TestCase):

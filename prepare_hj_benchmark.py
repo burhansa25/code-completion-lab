@@ -17,7 +17,7 @@ truncate text. Do not use these cases for final scoring until spans are checked.
 
 import argparse
 from collections import Counter
-from benchmark_v2.languages import LANGUAGES, extensions_for, label_for
+from benchmark.languages import LANGUAGES, extensions_for, label_for
 from datetime import datetime, timezone
 import hashlib
 import json

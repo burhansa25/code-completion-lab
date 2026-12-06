@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from prepare_hj_benchmark import references_at
-from benchmark_v2.cases import context_parts
+from benchmark.cases import context_parts
 import prepare_hj_benchmark as prep
 
 

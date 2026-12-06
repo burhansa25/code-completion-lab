@@ -13,9 +13,9 @@ from pathlib import Path
 import subprocess
 import sys
 
-from benchmark_v2.cases import eligible
-from benchmark_v2.languages import LANGUAGES, extensions_for
-from benchmark_v2.mapping import convert_structure, load_mapping, mapping_provenance
+from benchmark.cases import eligible
+from benchmark.languages import LANGUAGES, extensions_for
+from benchmark.mapping import convert_structure, load_mapping, mapping_provenance
 
 REPO = Path(__file__).resolve().parent
 

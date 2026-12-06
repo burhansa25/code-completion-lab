@@ -6,10 +6,10 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from benchmark_v2.cases import prepare_case, hash_bytes
-from benchmark_v2.pilot import stratified_pilot
-from benchmark_v2.top20_audit import audit_language
-from benchmark_v2 import cli
+from benchmark.cases import prepare_case, hash_bytes
+from benchmark.pilot import stratified_pilot
+from benchmark.top20_audit import audit_language
+from benchmark import cli
 from tools import rq2_report
 import run
 
@@ -81,8 +81,8 @@ class ProtocolTests(unittest.TestCase):
             self.assertEqual(built['skipped_guidance'], [{'rank':15,'reason':'raw_empty_structure'}])
             self.assertEqual(built['planned_api_requests'],25)
             self.assertEqual(built['planned_guided_ranks'],[r for r in range(1,21) if r != 15])
-            from benchmark_v2.engine import build_tasks
-            from benchmark_v2.providers import MODELS
+            from benchmark.engine import build_tasks
+            from benchmark.providers import MODELS
             tasks = build_tasks([built], MODELS['grok'], temperature=0, max_tokens=64)
             self.assertEqual(len(tasks),25)
             self.assertNotIn('guided_rank_15', [t['condition'] for t in tasks])
@@ -164,7 +164,7 @@ class ProtocolTests(unittest.TestCase):
                 run.main(['--language','cpp','--stage=all'])
 
     def test_ideal_stats(self):
-        from benchmark_v2.stats import paired_rows
+        from benchmark.stats import paired_rows
         with tempfile.TemporaryDirectory() as d:
             path=Path(d)/'cases.csv'
             path.write_text('case_id,source_relative,status,metric,WithoutGuide,WithIdealGuide\n'
@@ -174,7 +174,7 @@ class ProtocolTests(unittest.TestCase):
     def test_cli_adaptive_offline(self):
         with tempfile.TemporaryDirectory() as d:
             _,batch,_,_=fixture(Path(d),7)
-            with patch('benchmark_v2.cli.run_one_group') as engine:
+            with patch('benchmark.cli.run_one_group') as engine:
                 result=cli.main('cpp',['--scope','smoke','--stage','prepare','--dry-run',
                     '--batch-dir',str(batch),'--profile','fragment-v2','--context','full','--top-k','20',
                     '--output-root',str(Path(d)/'out')])

@@ -9,7 +9,7 @@ import sys
 from collections import Counter, defaultdict
 
 
-from benchmark_v2.prompts import PREFIX_SUFFIX
+from benchmark.prompts import PREFIX_SUFFIX
 
 
 def digest(data):

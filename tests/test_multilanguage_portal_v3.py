@@ -5,11 +5,11 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from benchmark_v2.languages import LANGUAGES, extension_for, label_for
-from benchmark_v2.mapping import convert_structure, convert_token, mapping_provenance
-from benchmark_v2.mapping_audit import audit_languages
-from benchmark_v2.cases import fixed_prefix
-from benchmark_v2.cli import discover_sources
+from benchmark.languages import LANGUAGES, extension_for, label_for
+from benchmark.mapping import convert_structure, convert_token, mapping_provenance
+from benchmark.mapping_audit import audit_languages
+from benchmark.cases import fixed_prefix
+from benchmark.cli import discover_sources
 import run
 
 

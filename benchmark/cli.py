@@ -304,23 +304,20 @@ def main(language, argv=None):
                        "excluded_pilot_case_ids": [c["case_id"] for row, items in pilot_groups for c in items]})
     # Keep experiment runs isolated across implementation revisions. Do not
     # mix generated outputs from different prompt/evaluation source versions.
-    code_names = ("benchmark_v2/cases.py", "benchmark_v2/cli.py",
-                  "benchmark_v2/engine.py", "benchmark_v2/providers.py",
-                  "benchmark_v2/pilot.py",
-                  "benchmark_v2/scoring.py", "benchmark_v2/prompts.py",
+    code_names = ("benchmark/cases.py", "benchmark/cli.py",
+                  "benchmark/engine.py", "benchmark/providers.py",
+                  "benchmark/pilot.py",
+                  "benchmark/scoring.py", "benchmark/prompts.py",
                   "map_hj_candidates.py", "prepare_c_batch.py",
-                  "benchmark_v2/languages.py", "benchmark_v2/mapping.py", "prepare_batch.py",
+                  "benchmark/languages.py", "benchmark/mapping.py", "prepare_batch.py",
                   "tools/rq2_report.py", "run.py")
     code_hashes = {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest()
                    for name in code_names if (REPO / name).is_file()}
     if args.resume_v6d:
-        # Only these generation-neutral changes are allowed. All other
-        # source hashes, settings, case files and task IDs must still match.
-        code_hashes.update({
-            "benchmark_v2/engine.py": "29ac3968bfd9821e495f7589985c03c2040f74ef48d2e4a398f4c5f688a4be2a",
-            "benchmark_v2/cli.py": "79703125afdcd6df18166d9bb4bf908b06b28421f57a2106eaf894ef2aae1f93",
-            "tools/rq2_report.py": "f96371d399b6577181df6e61e54214e2453281c5c1f8e1cde6783ffefe28ba6a",
-        })
+        raise ValueError(
+            "Historical --resume-v6d requires the "
+            "research-frozen implementation."
+        )
     config["source_hashes"] = code_hashes
     run_id = sha_obj({"config": config, "inputs": [(name, [c["case_id"] for c in items]) for name, items in groups]})[:16]
     root = args.output_root.expanduser().resolve() / language / model_name / args.scope / run_id

@@ -6,9 +6,9 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
-from benchmark_v2 import investigate as inv
-from benchmark_v2.investigation_viewer import write_viewer, js_json
-from benchmark_v2.scoring import sha_file
+from benchmark import investigate as inv
+from benchmark.investigation_viewer import write_viewer, js_json
+from benchmark.scoring import sha_file
 from test_length_report_v6f import FakeBLEU
 import test_length_report_v6f as fixtures
 

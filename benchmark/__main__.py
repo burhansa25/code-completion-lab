@@ -1,4 +1,4 @@
-"""Read-only results entrypoint: python -m benchmark_v2 results.
+"""Read-only results entrypoint: python -m benchmark results.
 
 No provider imports, network connections, writes, or API calls.
 """
@@ -121,7 +121,7 @@ def print_results(root, metric, aggregation, scope, all_runs, paths=False):
         metric_key, label = METRICS[metric_name]
         if metric_name == "truncated" and not any(any(k[0] == metric_key for k in rows) for _, _, _, rows in reports):
             if metric != "all":
-                print("No verified capped reports. Run benchmark_v2.length_audit --run-dir ... --report first.")
+                print("No verified capped reports. Run benchmark.length_audit --run-dir ... --report first.")
                 return 1
             continue
         print(f"\n{label}  |  aggregation={aggregation}")
@@ -148,7 +148,7 @@ def print_results(root, metric, aggregation, scope, all_runs, paths=False):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="python -m benchmark_v2", description="RQ2 benchmark utilities")
+    p = argparse.ArgumentParser(prog="python -m benchmark", description="RQ2 benchmark utilities")
     sub = p.add_subparsers(dest="command", required=True)
     res = sub.add_parser("results", help="Show saved RQ2 scores without running any API")
     res.add_argument("--root", type=Path, default=Path("results/v2"))

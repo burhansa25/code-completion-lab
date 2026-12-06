@@ -1,5 +1,5 @@
 import unittest
-from benchmark_v2.providers import resolve_model, payload_for
+from benchmark.providers import resolve_model, payload_for
 
 class LunaProviderTests(unittest.TestCase):
     def test_luna_payload(self):

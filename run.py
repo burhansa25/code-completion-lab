@@ -17,8 +17,8 @@ BATCHES = dict(c="c-full-multilang-v3", cpp="cpp-full-multilang-v5",
                python="python-full-multilang-v4", ruby="ruby-full-multilang-v5",
                smallbasic="sb-full-multilang-v3")
 
-from benchmark_v2.languages import LANGUAGES
-from benchmark_v2.cli import main as benchmark_main
+from benchmark.languages import LANGUAGES
+from benchmark.cli import main as benchmark_main
 
 
 def main(argv=None):
