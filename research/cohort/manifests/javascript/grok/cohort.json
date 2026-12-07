@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/17_drawing_on_canvas/platform_game/platfrom_game.js",
+      "case_id": "9525c9d3889cf01ddc5da118",
+      "cursor_byte": 2980,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/5_higher-order_functions/scripts.js",
+      "case_id": "f4563a5e6328d9bb494bedaa",
+      "cursor_byte": 22337,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-05--tone_js--transport--loop/script.js",
+      "case_id": "8e7c90fdf69589e87adcf2ac",
+      "cursor_byte": 682,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-12--tone_js--making-drum-sounds--reading-drum-pattern/script.js",
+      "case_id": "40e537d7ce3c3d46b34454ac",
+      "cursor_byte": 1368,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 38
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/11--canvas/11-4--animation/script.js",
+      "case_id": "6fd0be967b969c70f748dc66",
+      "cursor_byte": 382,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/21_skill-sharing_website/skillsharing_server.js",
+      "case_id": "4ea28b8ca23c076da18e1e6b",
+      "cursor_byte": 3366,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/7_a_robot/robot.js",
+      "case_id": "6ffef04b13bd2c3e7145f093",
+      "cursor_byte": 1019,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/03--arrays-and-objects/03-4--object-static-methods--keys--entries--assign.js",
+      "case_id": "ade5e48b3cc76e19816c9d71",
+      "cursor_byte": 72,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-07--tone_js--transport--part/script.js",
+      "case_id": "fa002c7b7154fb5635b13064",
+      "cursor_byte": 1829,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/19_a_pixel_art_editor/pixel_art_editor.js",
+      "case_id": "26dff4fc365cc89ca27df5c5",
+      "cursor_byte": 7478,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/12_a_programming_language/fixing_scope.js",
+      "case_id": "4ac90216b3f88c540002cd36",
+      "cursor_byte": 66,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/11_asynchronous_programming/building_promise.all.js",
+      "case_id": "76dd3434246829943e0d8ce3",
+      "cursor_byte": 827,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/14_the_document_object_model/build_a_table/table.js",
+      "case_id": "7c2483d153cf7cf7ae7e179c",
+      "cursor_byte": 710,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/21_skill-sharing_website/router.js",
+      "case_id": "2e8a17fb1298bc358102345c",
+      "cursor_byte": 10,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/09--html--dom--css/09-3--dom-api/dom-api.js",
+      "case_id": "938aa2c6e50c13a890d28557",
+      "cursor_byte": 320,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 17
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/21_skill-sharing_website/public/skillsharing_client.js",
+      "case_id": "97d1b48f55d16e5586022bba",
+      "cursor_byte": 2221,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 24
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-13--tone_js--sampling--sampler/script.js",
+      "case_id": "74a2e49003a2d9b17b3d832b",
+      "cursor_byte": 4421,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-06--tone_js--transport--sequence/script.js",
+      "case_id": "d9b592b45e853df663c9107f",
+      "cursor_byte": 720,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/3_functions/bean_counting.js",
+      "case_id": "1d2a0b2d020674ca3d9a6ba9",
+      "cursor_byte": 71,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/18--project--visualising-data-via-github-search-api/script.js",
+      "case_id": "b6bb900477bc86def7cde035",
+      "cursor_byte": 1511,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/16_a_platform_game/platfrom_game.js",
+      "case_id": "022df4fdad13e123265f14e0",
+      "cursor_byte": 9306,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 18
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/08--classes/08-1--creating-and-instancing-classes.js",
+      "case_id": "0f1aef6eec59b4b91919efb0",
+      "cursor_byte": 104,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/06--functions/06-4--arrow-functions.js",
+      "case_id": "453e8bbfd3673f798a62de5f",
+      "cursor_byte": 574,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/11_asynchronous_programming/tracking_the_scalpel.js",
+      "case_id": "10b9a944cbd5262d333f93b5",
+      "cursor_byte": 518,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/17_drawing_on_canvas/pie_chart/chart.js",
+      "case_id": "285a5ee1a02f7bfc1ab4cdad",
+      "cursor_byte": 769,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-01--web-audio-api/script.js",
+      "case_id": "1f34e2647d5a7baf0c8ca10b",
+      "cursor_byte": 48,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/7_a_robot/robot_efficiency.js",
+      "case_id": "8375dfb56c6ae9ab433ecf0d",
+      "cursor_byte": 2716,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 19
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/12--project--pong-game-without-oop/script.js",
+      "case_id": "000b534158e09ebf8a497b60",
+      "cursor_byte": 1890,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/17--d3_js/17-4--real-time-update/script.js",
+      "case_id": "30330f7ab966d529cc8c4e4a",
+      "cursor_byte": 644,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/15--project--song-for-tanya/script.js",
+      "case_id": "c5ef1b42d75c0b1f35a60315",
+      "cursor_byte": 2254,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 26
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/06--functions/06-1--declaring-and-calling-functions.js",
+      "case_id": "34c8301b23409ffc9e3cbc38",
+      "cursor_byte": 1098,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/9_regular_expressions/regexp_golf.js",
+      "case_id": "896bf8e8b6944bbff7066fb3",
+      "cursor_byte": 740,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/22_javascript_and_performance/pathfinding.js",
+      "case_id": "ce29f6ad493aca1d08b4b4f3",
+      "cursor_byte": 2911,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/15_handling_events/balloon/balloon.js",
+      "case_id": "d1d2a7a9c2547f2443d915b1",
+      "cursor_byte": 409,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/17_drawing_on_canvas/a_bouncing_ball/bouncing_ball.js",
+      "case_id": "63a1e25585284197ba822ab6",
+      "cursor_byte": 326,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/16_a_platform_game/levels.js",
+      "case_id": "034b8106c25e3e6375270a92",
+      "cursor_byte": 17352,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/7_a_robot/measuring_a_robot.js",
+      "case_id": "3ca87926d9cce1c01aa58501",
+      "cursor_byte": 1564,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/6_secret_life_of_objects/groups.js",
+      "case_id": "e5b6c83ecb21cc25a0fec25a",
+      "cursor_byte": 281,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/17--d3_js/17-7--barchart-for-counting-characters/script.js",
+      "case_id": "412f6b34cc809ae48f435f3f",
+      "cursor_byte": 2993,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/11--canvas/11-3--interacting-with-canvas/script.js",
+      "case_id": "0863833ce34f3cab2dbb02d4",
+      "cursor_byte": 947,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-11--tone_js--making-drum-sounds--reverb/script.js",
+      "case_id": "c686010337ee86357f46d052",
+      "cursor_byte": 2401,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/14_the_document_object_model/elements_by_tag_name/tag_name.js",
+      "case_id": "9a185e7ecf927d7be4a397e3",
+      "cursor_byte": 265,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/13--project--pong-game-with-oop/script.js",
+      "case_id": "3fc4b219aaa362dea3271599",
+      "cursor_byte": 5483,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/17--d3_js/17-6--append--join--enter--update--exit/script.js",
+      "case_id": "70dad2f6c991478bd64decda",
+      "cursor_byte": 1740,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/03--arrays-and-objects/03-1--arrays.js",
+      "case_id": "af397c1233bc292cc1b2f0bf",
+      "cursor_byte": 82,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-10--tone_js--making-drum-sounds--hit-hat+snare+kick/script.js",
+      "case_id": "df0890b47d44533657eb8060",
+      "cursor_byte": 2646,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/6_secret_life_of_objects/vector.js",
+      "case_id": "bd9ec8af623b22769f34cfa4",
+      "cursor_byte": 360,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/18_http_and_forms/conways_game_of_life/conways_game_of_life.js",
+      "case_id": "b1cb7948db215d872dea90c1",
+      "cursor_byte": 1865,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/15_handling_events/mouse_trail/mouse_trail.js",
+      "case_id": "5623b14fd02308ffc84ec51b",
+      "cursor_byte": 255,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/5_higher-order_functions/dominant_writing_direction.js",
+      "case_id": "adc9ed50e913f85e6b648b38",
+      "cursor_byte": 741,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/20_node.js/directory_creation.js",
+      "case_id": "7b2416d7689e0412d3c218c6",
+      "cursor_byte": 1694,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 31
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/20_node.js/search_tool.js",
+      "case_id": "7d4489cdb9387220080e88ab",
+      "cursor_byte": 3056,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/17_drawing_on_canvas/shapes/shapes.js",
+      "case_id": "0d2bc96768474e8264bc5f5d",
+      "cursor_byte": 378,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/5_higher-order_functions/flattening.js",
+      "case_id": "ac5d6f7467107b8e7f29c4d2",
+      "cursor_byte": 154,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/4_data_structures/deep_comparison.js",
+      "case_id": "25b026be1a5c8fb55457a51c",
+      "cursor_byte": 552,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/08--classes/08-2--inheritance--instanceof.js",
+      "case_id": "313a15daf68620e9e11c8ac1",
+      "cursor_byte": 1300,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/06--functions/06-5--rest-parameters.js",
+      "case_id": "65205b9a49957c27d53a4725",
+      "cursor_byte": 146,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 17
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/8_bugs_and_errors/retry.js",
+      "case_id": "3b6614c2dd8f038b375c112b",
+      "cursor_byte": 239,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 35
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/11--canvas/11-2--drawing-shapes-using-paths--beginPath--moveTo--lineTo--arc--fill--stroke/script.js",
+      "case_id": "a26209188c834c433b893e96",
+      "cursor_byte": 545,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/4_data_structures/a_list.js",
+      "case_id": "213011e12118367cd35fe1ca",
+      "cursor_byte": 635,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/11--canvas/11-1--drawings--fillStyle--fillRect--lineWidth--strokeStyle--strokeRect/script.js",
+      "case_id": "7edeea605cb967305c4052a0",
+      "cursor_byte": 358,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/06--functions/06-6-1--high-order-functions--array-methods--find--filter--map.js",
+      "case_id": "04b90c1e76e110b19860160d",
+      "cursor_byte": 754,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/03--arrays-and-objects/03-2-1--array-methods--push--unshift--pop--shift--concat.js",
+      "case_id": "306cfaa670dcc435d0e69e40",
+      "cursor_byte": 1033,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/03--arrays-and-objects/03-5-1--nesting-objects-and-arrays--nesting-with-literals.js",
+      "case_id": "4ac2f804465e52addd5bd6cc",
+      "cursor_byte": 178,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/17--d3_js/17-3--join/script.js",
+      "case_id": "b9d2340b606bb09e6026303e",
+      "cursor_byte": 18,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/7_a_robot/persistent_group.js",
+      "case_id": "e64d657a5d1589de9ed3f016",
+      "cursor_byte": 514,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/06--functions/06-6-2--high-order-functions--custom-functions.js",
+      "case_id": "2f21e432870cf3ec20fa4d0e",
+      "cursor_byte": 326,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/16--svg/16-6--javascript/script.js",
+      "case_id": "366a86df06450c48d12528a6",
+      "cursor_byte": 494,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/10--event-based-programming/10-5--keyboard-events/script.js",
+      "case_id": "1cf231bfd4aa00aeb7628044",
+      "cursor_byte": 310,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-09--tone_js--making-drum-sounds--hit-hat+snare/script.js",
+      "case_id": "3b675aedbb800637dedaaa56",
+      "cursor_byte": 1171,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-08--tone_js--making-drum-sounds--hi-hat/script.js",
+      "case_id": "01dac8787bd73f86373e911c",
+      "cursor_byte": 1023,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/15_handling_events/tabs/tabs.js",
+      "case_id": "0fd0aef87ad36748003c06c1",
+      "cursor_byte": 609,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/5_higher-order_functions/everything.js",
+      "case_id": "b7cc94bcb5c1e994c6002c64",
+      "cursor_byte": 228,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/6_secret_life_of_objects/iterable_groups.js",
+      "case_id": "b77dfb4ac28ade7cafe59ece",
+      "cursor_byte": 410,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-02--tone_js--introduction/script.js",
+      "case_id": "5bcbe90ab9b8f7a80e909286",
+      "cursor_byte": 3190,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/8_bugs_and_errors/locked_box.js",
+      "case_id": "ac26eb57d9cbad3b7cb85e9e",
+      "cursor_byte": 76,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-03--tone_js--playing-notes-in-sequence/script.js",
+      "case_id": "0cc0d28dd76350a21dfc877b",
+      "cursor_byte": 2284,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/02--basics/02-01--increment-and-decrement.js",
+      "case_id": "96291d3cfee0bd5c045883c5",
+      "cursor_byte": 606,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/02--basics/02-06--slicing.js",
+      "case_id": "1b230bd6dc33d1dcbb49871a",
+      "cursor_byte": 125,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/02--basics/02-04--length-property.js",
+      "case_id": "70d7d7793e9f773db6d652a6",
+      "cursor_byte": 124,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/17--d3_js/17-5--transition--duration--key-function/script.js",
+      "case_id": "0ee8a512b29a77a328b8ee5f",
+      "cursor_byte": 1072,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/10_modules/roads_module.js",
+      "case_id": "eb189ded1950facc3da23eca",
+      "cursor_byte": 200,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/14--tone_js/14-04--tone_js--playing-multiple-notes-at-once/script.js",
+      "case_id": "6c08eb7d0ff64e3df9f3c1d4",
+      "cursor_byte": 1912,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/08--classes/08-4--overriding-instances-methods.js",
+      "case_id": "a83f2d156edbdb307f3ccb7f",
+      "cursor_byte": 597,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/03--arrays-and-objects/03-5-2--nesting-objects-and-arrays--nesting-with-variables.js",
+      "case_id": "757b7674699f83a35ff574e3",
+      "cursor_byte": 339,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/4_data_structures/range_sum.js",
+      "case_id": "98b3e75707019ecbf031ee6b",
+      "cursor_byte": 237,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/10--event-based-programming/10-4--mouse-movement-events/script.js",
+      "case_id": "a89597578c780b699efb9f8c",
+      "cursor_byte": 1182,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 32
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/03--arrays-and-objects/03-5-3--nesting-objects-and-arrays--printing-nested-objects--stringify.js",
+      "case_id": "5eed4e95dcf394df9bc0d51c",
+      "cursor_byte": 71,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/02--basics/02-14--truthiness--falsy-and-truthy-values.js",
+      "case_id": "45d38117dda7e0b5636c365b",
+      "cursor_byte": 819,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 23
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/9_regular_expressions/quoting_style.js",
+      "case_id": "46a8bcb0354c5220f4d11df0",
+      "cursor_byte": 62,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/08--classes/08-3--prototype-based-inheritance.js",
+      "case_id": "a30fdbdddff1c1b4e485c845",
+      "cursor_byte": 703,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/03--arrays-and-objects/03-2-2--array-methods--indexOf--join--includes--reverse--sort--splice.js",
+      "case_id": "409ef2b008ee86d4d4ac233b",
+      "cursor_byte": 1328,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/02--basics/02-07--trim--toLowerCase--includes--padStart--repeat.js",
+      "case_id": "edf2c0a07cd6071abd7c6a7e",
+      "cursor_byte": 11,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 57
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/9_regular_expressions/numbers_again.js",
+      "case_id": "b7bfd89202b48d7e45dcb67d",
+      "cursor_byte": 378,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/02--basics/02-12--comparison-operators.js",
+      "case_id": "9e43ceb5de27d867161b4492",
+      "cursor_byte": 596,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/10--event-based-programming/10-2--event-bubbling/script.js",
+      "case_id": "d35bb68e229355ffd7e343b3",
+      "cursor_byte": 970,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "JavaScript-Crash-Course-Morgan-2024-main/06--functions/06-3--function-expressions.js",
+      "case_id": "bdaaf959a0c09d3daf80a644",
+      "cursor_byte": 264,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/2_program_structure/fizz_buzz.js",
+      "case_id": "fa87daa2ee9ab75aeaa5e276",
+      "cursor_byte": 196,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/4_data_structures/reverse_array.js",
+      "case_id": "3cd3a02d212d564d2a339968",
+      "cursor_byte": 178,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "Eloquent_JavaScript_Third_Edition-master/18_http_and_forms/a_javascript_workbench/a_javascript_workbench.js",
+      "case_id": "72accfff33bf57f7bc682b31",
+      "cursor_byte": 266,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    }
+  ],
+  "selection_sha256": "d1ee5bba378eb0729f4cd0c70756e877afe169651644c7db3679f16782280bba",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "379036be249fc683c17f1e3b019c5d2313717070bcc8b4c3c185e1779c5cf619",
+  "excluded_pilot_case_ids": [
+    "3d017c55c4b1096fa6c44f05",
+    "3a6edc376c464062f206c9b5",
+    "a58812dfeed814fe0e2c5373",
+    "e17e8117b786b95c93d12dfb",
+    "cf8d773ca60c30d39242db83",
+    "e34ab21b7b76165905274001"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

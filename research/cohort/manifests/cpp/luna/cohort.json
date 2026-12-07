@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/6.cpp",
+      "case_id": "39fc5731989494a9a0798a55",
+      "cursor_byte": 2374,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/06-templates/accumulate.cc",
+      "case_id": "09562e4cd163e3bb3156d681",
+      "cursor_byte": 1077,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/13-utilities/span.cc",
+      "case_id": "4624a7ca3c21d7b30b52c1c5",
+      "cursor_byte": 603,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/02-user-defined-types/vector1.cc",
+      "case_id": "e29d79bdf0a4e050a20039b0",
+      "cursor_byte": 1149,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "tour-of-cpp-main/01-the-basics/ref.cc",
+      "case_id": "bc3c8f41896bdf4e02cae0a0",
+      "cursor_byte": 324,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/13-utilities/iterator_traits.cc",
+      "case_id": "71b63327424327c213651c50",
+      "cursor_byte": 2028,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/05-essential-operations/vector3.cc",
+      "case_id": "8b331603f75ce53f36922084",
+      "cursor_byte": 738,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/01-the-basics/printer.cc",
+      "case_id": "7f322e65b5eb3b6f7b60da68",
+      "cursor_byte": 288,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "tour-of-cpp-main/13-utilities/smartptr.cc",
+      "case_id": "db83ba713605819c8c76c627",
+      "cursor_byte": 222,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/12-algorithms/all_any_none_of.cc",
+      "case_id": "fca0a2b065a2fafa06da43ee",
+      "cursor_byte": 1330,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Self-Test-Problems/Self-Test-13.cpp",
+      "case_id": "e6c5d7e831b8e3b46b25768b",
+      "cursor_byte": 327,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 7/Programming Projects/3.cpp",
+      "case_id": "137f07bab5cced2ec5d06016",
+      "cursor_byte": 2763,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 8/Programming Projects/1 (Money)/1.cpp",
+      "case_id": "a4b3e3bb4bf48a5333463e0f",
+      "cursor_byte": 2551,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Self-Test-Problems/test.cpp",
+      "case_id": "4e3e5ba063d0e6d925c882fd",
+      "cursor_byte": 1435,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/10.cpp",
+      "case_id": "275143cda2cd05a5648eadec",
+      "cursor_byte": 1007,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 6/Programming Projects/1.cpp",
+      "case_id": "1a9ab04cd6c26cadab5615c7",
+      "cursor_byte": 1909,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/8.cpp",
+      "case_id": "c43489a0fff8b52525bdcfe1",
+      "cursor_byte": 1583,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/05-essential-operations/mat3x3.cc",
+      "case_id": "47133133811bdad113b25518",
+      "cursor_byte": 3840,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/04-classes/shapes.cc",
+      "case_id": "34d9afaa2567461c8a442973",
+      "cursor_byte": 1603,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/09-strings-and-regular-expressions/csvparsers.cc",
+      "case_id": "d5ab4bfbe80c338b7e0a7902",
+      "cursor_byte": 250,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/9.cpp",
+      "case_id": "29d09cf4910e752c46d66291",
+      "cursor_byte": 1745,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 4/Programming Projects/1.cpp",
+      "case_id": "30bde4873e3f08297fc073dd",
+      "cursor_byte": 929,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Self-Test Exercises/12.cpp",
+      "case_id": "604badf2efb818e3f10b5139",
+      "cursor_byte": 615,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/12-algorithms/findall.cc",
+      "case_id": "2f5913ba208b167a5ce4c90d",
+      "cursor_byte": 1245,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 7/Programming Projects/9.cpp",
+      "case_id": "454c75af0834442f0f5b5313",
+      "cursor_byte": 5103,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/11-containers/priority_queue.cc",
+      "case_id": "51e9310b5b059c37b743a542",
+      "cursor_byte": 2578,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/06-templates/count_if.cc",
+      "case_id": "ebc2275f4f99143ce71f1847",
+      "cursor_byte": 1002,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 2/Programming Projects 2/7.cpp",
+      "case_id": "cbc9d9828f2b07808b222af3",
+      "cursor_byte": 725,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/13-utilities/pairtuple.cc",
+      "case_id": "7738ee6867bdd839bae08d82",
+      "cursor_byte": 1056,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/05-essential-operations/uliteral.cc",
+      "case_id": "05e324e4b88b63d09be666ff",
+      "cursor_byte": 692,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "tour-of-cpp-main/01-the-basics/literal.cc",
+      "case_id": "253de118b33688ea8d69024a",
+      "cursor_byte": 476,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/13-utilities/swap.cc",
+      "case_id": "5627ea5344c391cee15d236a",
+      "cursor_byte": 637,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/12.cpp",
+      "case_id": "00b4f09755f4aa27a1e996fe",
+      "cursor_byte": 4283,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 2/Programming Projects 2/4.cpp",
+      "case_id": "c598a2f5fce26c3478d09271",
+      "cursor_byte": 981,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Programming Projects/6.cpp",
+      "case_id": "2080597eb27d4d5378f7a276",
+      "cursor_byte": 1627,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 7/Programming Projects/1.cpp",
+      "case_id": "29df3daf59fe14665580136e",
+      "cursor_byte": 1454,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/10.cpp",
+      "case_id": "75797e8392ea7f20370b17c2",
+      "cursor_byte": 1677,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/13.cpp",
+      "case_id": "bae1aa966ac5dd3534ea81f1",
+      "cursor_byte": 2266,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/07-concepts-and-generic-programming/printf.cc",
+      "case_id": "9764457e349eccccb7a99276",
+      "cursor_byte": 104,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 40
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 8/Programming Projects/2 (Rational)/2.cpp",
+      "case_id": "0847517c57cd695b3b08c15d",
+      "cursor_byte": 9652,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 8/Programming Projects/4 (Overloading Array Operator)/4.cpp",
+      "case_id": "8f2293dfef8ac06f73262932",
+      "cursor_byte": 3102,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "tour-of-cpp-main/09-strings-and-regular-expressions/stringops.cc",
+      "case_id": "32eabf273bc0204be4defec7",
+      "cursor_byte": 2022,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Self-Test-Problems/Self-Test-8.cpp",
+      "case_id": "9b0da56980334c4348e10d21",
+      "cursor_byte": 746,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/11.cpp",
+      "case_id": "e8d127e366e0e5428a3ffc5c",
+      "cursor_byte": 2963,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/11-containers/customhash.cc",
+      "case_id": "4ae578ad7e0f3e44264c705b",
+      "cursor_byte": 3238,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 7/Programming Projects/6.cpp",
+      "case_id": "653b38647deb017e8296b0d9",
+      "cursor_byte": 4580,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Programming Projects/1.cpp",
+      "case_id": "50f0f90395aca218a03243fe",
+      "cursor_byte": 569,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "tour-of-cpp-main/01-the-basics/forloop.cc",
+      "case_id": "6f433f4fabc7738156485224",
+      "cursor_byte": 877,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/5.cpp",
+      "case_id": "6043e0bcc44d6c4936eb122d",
+      "cursor_byte": 2442,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "tour-of-cpp-main/12-algorithms/first_less_than.cc",
+      "case_id": "93229f3e538958bf69c169be",
+      "cursor_byte": 1054,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 4/Programming Projects/3.cpp",
+      "case_id": "73d4de09f46142adef08a8ac",
+      "cursor_byte": 2002,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/04-classes/vector2.cc",
+      "case_id": "65531eb27caa8eba3af00fe4",
+      "cursor_byte": 494,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/02-user-defined-types/read_and_sum.cc",
+      "case_id": "7efc7b2167c0bfcf5fb6266c",
+      "cursor_byte": 704,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/09-strings-and-regular-expressions/regexops.cc",
+      "case_id": "b507a52b6ee88234a18e8f57",
+      "cursor_byte": 1063,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/15-concurrency/counter.cc",
+      "case_id": "ca750b7a8142f1170c1ded08",
+      "cursor_byte": 533,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/4.cpp",
+      "case_id": "fd359ee1901a8882b2ee1f85",
+      "cursor_byte": 1029,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Programming Projects/5.cpp",
+      "case_id": "0c5fa446fb7427d6eb38f4f0",
+      "cursor_byte": 1460,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/5.cpp",
+      "case_id": "d2f06e67b7feca893e4272ad",
+      "cursor_byte": 1121,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/11-containers/erase_remove.cc",
+      "case_id": "0031317237688e2c06f5b8fc",
+      "cursor_byte": 1710,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 4/Programming Projects/12.cpp",
+      "case_id": "25da15cadc9c933847940e70",
+      "cursor_byte": 2000,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/15-concurrency/deadlock.cc",
+      "case_id": "09ba48aab166bde1d5404960",
+      "cursor_byte": 1328,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 6/Programming Projects/5.cpp",
+      "case_id": "1f107cf1fac10687097a5214",
+      "cursor_byte": 1077,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/12-algorithms/unique.cc",
+      "case_id": "2f12404f0288c727b18283c1",
+      "cursor_byte": 1194,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 4/Programming Projects/17.cpp",
+      "case_id": "2b039fe49f6c7d4d98638350",
+      "cursor_byte": 804,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/2.cpp",
+      "case_id": "9359a931e682705866637a9f",
+      "cursor_byte": 1481,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/11-containers/vecsizecap.cc",
+      "case_id": "92409ab42d4e07a0b7ec7f8a",
+      "cursor_byte": 1396,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "tour-of-cpp-main/03-modularity/base.cc",
+      "case_id": "6c48e9f22657f8a448312df7",
+      "cursor_byte": 1106,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "tour-of-cpp-main/06-templates/tuple_apply.cc",
+      "case_id": "f6a3df26a19801064f3877c9",
+      "cursor_byte": 729,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Self-Test Exercises/9.cpp",
+      "case_id": "bd6785c888b867f62ed5f9fe",
+      "cursor_byte": 386,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 38
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/15.cpp",
+      "case_id": "1d62aade46661698341a4ba4",
+      "cursor_byte": 2559,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/06-templates/recursive_lambdas.cc",
+      "case_id": "40f8201338bb0e1c53513b55",
+      "cursor_byte": 1298,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/12-algorithms/parallelsort.cc",
+      "case_id": "2a52fb2153eabd94140c8314",
+      "cursor_byte": 627,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 6/Programming Projects/10.cpp",
+      "case_id": "d2c0fa17d4235f6107e84692",
+      "cursor_byte": 1109,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "tour-of-cpp-main/11-containers/rangecheckvec.cc",
+      "case_id": "d5277909ec7b66b908b3bea7",
+      "cursor_byte": 707,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 4/Programming Projects/11.cpp",
+      "case_id": "54143ac2882f15c17957e890",
+      "cursor_byte": 1985,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/12-algorithms/wordcount.cc",
+      "case_id": "97f53304fc9c3991954b3abe",
+      "cursor_byte": 339,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 5/Programming Projects/1.cpp",
+      "case_id": "8bac21b96e9724d5f6b72cea",
+      "cursor_byte": 3975,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/14-numerics/random.cc",
+      "case_id": "b5b516b9e973ca9f68831e3a",
+      "cursor_byte": 258,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "tour-of-cpp-main/15-concurrency/starvation.cc",
+      "case_id": "fdb6252e3b52c216b995f2a1",
+      "cursor_byte": 1245,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 6/Programming Projects/8.cpp",
+      "case_id": "7f702cea15e5464447ed3c95",
+      "cursor_byte": 1019,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/02-user-defined-types/enum.cc",
+      "case_id": "8192b208dfb5bb558af3f70a",
+      "cursor_byte": 890,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 8/Programming Projects/7 (Next Prime Number)/7.cpp",
+      "case_id": "fde1c2d299c1422dd7d04039",
+      "cursor_byte": 1734,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Self-Test Exercises/3.cpp",
+      "case_id": "cf8853b82a4e660451d44e81",
+      "cursor_byte": 295,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 7/Programming Projects/4.cpp",
+      "case_id": "cf2204ebcdb945673595d425",
+      "cursor_byte": 2533,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Programming Projects/2.cpp",
+      "case_id": "e4b919a42122b6883daefff8",
+      "cursor_byte": 1287,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 12
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 2/Self-Test-Programs/7.cpp",
+      "case_id": "54c3bc07e9df69d702f016e8",
+      "cursor_byte": 717,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/2.cpp",
+      "case_id": "302fa4c8832a9ccf4571e163",
+      "cursor_byte": 1236,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "tour-of-cpp-main/10-input-and-output/anytoany.cc",
+      "case_id": "4f74c7adcc180f70d4bd81e1",
+      "cursor_byte": 595,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 7/Programming Projects/2.cpp",
+      "case_id": "2c506b5247665711408c4b31",
+      "cursor_byte": 1513,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 4/Programming Projects/2.cpp",
+      "case_id": "8d13c593afe23585af77f381",
+      "cursor_byte": 1589,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Programming Projects/3.cpp",
+      "case_id": "08e29483b6a616ee4d9c6d2d",
+      "cursor_byte": 761,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/13.cpp",
+      "case_id": "5eb9564fc1daba8bba72953c",
+      "cursor_byte": 1089,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Programming Projects/14.cpp",
+      "case_id": "bc49739097ba335707d75000",
+      "cursor_byte": 595,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 2/Programming Projects 2/5.cpp",
+      "case_id": "6eb24db3f47b1730a84ff166",
+      "cursor_byte": 1039,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "tour-of-cpp-main/06-templates/for_each.cc",
+      "case_id": "6b751440b42e2052f257f3f1",
+      "cursor_byte": 1189,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/12-algorithms/partial_sum.cc",
+      "case_id": "8ade0b2aea05630fdf8b37de",
+      "cursor_byte": 492,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 1/Programming Projects/11.cpp",
+      "case_id": "0da78b871915d932aca0fd19",
+      "cursor_byte": 420,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "tour-of-cpp-main/11-containers/hash_combine.cc",
+      "case_id": "345c6418c50e7ab3b4973c9c",
+      "cursor_byte": 1127,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "tour-of-cpp-main/13-utilities/optional.cc",
+      "case_id": "17b2454c0264ad365ebd6f99",
+      "cursor_byte": 553,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Absolute-Cpp-Solutions-master/Chapter 3/Self-Test Exercises/4.cpp",
+      "case_id": "39cd5be12b8536c24f01dc98",
+      "cursor_byte": 73,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 13
+    }
+  ],
+  "selection_sha256": "6e448a3083a9122e1d69b06a1da950100b8d929d771563c7bee387ec6f33d134",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "ed38aec05f2bcc8f74beb9df177f8e9ec568e4c8ac5b66d7f5c8b515cecb3c64",
+  "excluded_pilot_case_ids": [
+    "c66aee5016b250ec0141a710",
+    "a82c627fa06314f6c9f40ba1",
+    "79c761f53c6746f0f227bacc",
+    "6ea98d98379a8c268e919f5f",
+    "85148433f98f54234a66ec3b",
+    "6b812cec790c03b20253b4b3"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

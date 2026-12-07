@@ -1,0 +1,80 @@
+{
+  "languages": 9,
+  "total_cursors": 900,
+  "total_model_case_pairs": 1800,
+  "cohort_sha256": "eb899d4129bb2c480728b44a9b363e652268511d8aa8e09315da919c44a822b3",
+  "per_language": {
+    "c": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "4ebd6f0e5dbd504c09508104e8e5d1c165f822ae297d0bd4ec89f26deb395879",
+      "luna_run_id": "d59d4d3dd9f198df",
+      "grok_run_id": "d156fd7935db0414"
+    },
+    "cpp": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "6e448a3083a9122e1d69b06a1da950100b8d929d771563c7bee387ec6f33d134",
+      "luna_run_id": "c4f1effe895c0893",
+      "grok_run_id": "370e9608d6e9782c"
+    },
+    "haskell": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "aeedbe61f618e518c043d2a3115a17f03e8b436b0bf0beb072bd965b27aab41b",
+      "luna_run_id": "8e1d77842ec5e5dc",
+      "grok_run_id": "1e20124217c648f5"
+    },
+    "java": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "acf390d46b368b26631851dcafafb4ffe96e89fd130f6ea0439206a771fa4e6e",
+      "luna_run_id": "1b5d5c026570a5cf",
+      "grok_run_id": "0ad0136fef129648"
+    },
+    "javascript": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "d1ee5bba378eb0729f4cd0c70756e877afe169651644c7db3679f16782280bba",
+      "luna_run_id": "2ccc85f50497db48",
+      "grok_run_id": "36e48e39c86758a3"
+    },
+    "php": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "790dca767df19e41152827e4fff8c8d5d72acc50e685b2b626ff12e131470a72",
+      "luna_run_id": "6f3176fb455e9cca",
+      "grok_run_id": "06b339b912b26766"
+    },
+    "python": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "8706159408f8b3c22f07affafc5b2466924fc1b98a6ed29fb9517417ad2e13bc",
+      "luna_run_id": "89104071ef196ead",
+      "grok_run_id": "05e72528f41eb9bb"
+    },
+    "ruby": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "73947491213b1a342f7179f0aa47cde2617c687507d8699c938d7972803babbb",
+      "luna_run_id": "0379950caf37b4a6",
+      "grok_run_id": "4436a3c9c0bbe0ed"
+    },
+    "smallbasic": {
+      "cursors": 100,
+      "unique_cursors": 100,
+      "models_match": true,
+      "selection_sha256": "f1c0d4675a650dbb35729bdfeb0c8f00c2e1fb4204d02d008f0fdf20a737f634",
+      "luna_run_id": "5a1e73047bd5e459",
+      "grok_run_id": "c5c397fcd8f5d2b6"
+    }
+  }
+}

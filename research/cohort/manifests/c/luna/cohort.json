@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_01/case.c",
+      "case_id": "c7239c14293357a4c020170e",
+      "cursor_byte": 190,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_6/exercise_6_02/var_group.c",
+      "case_id": "3c051c36a3129cca14e23bb3",
+      "cursor_byte": 4897,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_6/exercise_6_04/words_frequency.c",
+      "case_id": "4b071bb1cca7069f55d01478",
+      "cursor_byte": 1549,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_06/verify_expression.c",
+      "case_id": "cd44d8a372c6b5d25db8754f",
+      "cursor_byte": 35,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_20/dcl.c",
+      "case_id": "076ebe09fb78551e753798d3",
+      "cursor_byte": 3447,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_12/entab.c",
+      "case_id": "a8b199a6521bf794443da7ce",
+      "cursor_byte": 1339,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 13
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_03/htoi.c",
+      "case_id": "ab4c63f7c52a20e1e59e8014",
+      "cursor_byte": 906,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_14/sort.c",
+      "case_id": "f8eb1db8096ffcf087b4a63d",
+      "cursor_byte": 2621,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_3/exercise_3_04/itoa.c",
+      "case_id": "91273f097c9b1e1e5d4fca99",
+      "cursor_byte": 485,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_02/print.c",
+      "case_id": "38c474d895dad3215f022c9e",
+      "cursor_byte": 1010,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_3/exercise_3_01/binsearch.c",
+      "case_id": "57248c8eb68895e6cd91742d",
+      "cursor_byte": 979,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_6/exercise_6_06/define.c",
+      "case_id": "4a6a674f5606f9bd995a2252",
+      "cursor_byte": 3852,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_02/syscalls.c",
+      "case_id": "32509936d5861253aca21850",
+      "cursor_byte": 2409,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_06/variables.c",
+      "case_id": "131e94b47843895333977069",
+      "cursor_byte": 876,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_11/detab.c",
+      "case_id": "f3b7fdfcc92abc324ae79e2d",
+      "cursor_byte": 288,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_04/celsius_fahrenheit.c",
+      "case_id": "6bff039f983d48597f705c8a",
+      "cursor_byte": 304,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_04/syscalls.c",
+      "case_id": "11680f8c0c32f26cf3e220e4",
+      "cursor_byte": 1482,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_06/calloc.c",
+      "case_id": "b18fa7c0c6e6109c2e1b123f",
+      "cursor_byte": 1727,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_06/itoa.c",
+      "case_id": "abaac3d119ea06d80fd03c51",
+      "cursor_byte": 53,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_03/syscalls.c",
+      "case_id": "fdde876a6fa3b3779cae59c3",
+      "cursor_byte": 957,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_6/exercise_6_05/undef.c",
+      "case_id": "80391620393e571a38dea21e",
+      "cursor_byte": 1069,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_22/fold_line.c",
+      "case_id": "811005fd608a531dcc91cadd",
+      "cursor_byte": 22,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_13/reverse.c",
+      "case_id": "a57df60fe79eba26e5ece7c3",
+      "cursor_byte": 272,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_14/frequency_histogram.c",
+      "case_id": "d8893758620ca7136a67fbee",
+      "cursor_byte": 382,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_16/sort.c",
+      "case_id": "c6c39122389b2898c66ad90e",
+      "cursor_byte": 3173,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_01/strindex.c",
+      "case_id": "e5bda12bf051a53b2de96f39",
+      "cursor_byte": 878,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_06/atoi.c",
+      "case_id": "4cb1d6cc9b68b43ed4a2bf91",
+      "cursor_byte": 40,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_04/stack.c",
+      "case_id": "ed5269096cff6a8f26b37fef",
+      "cursor_byte": 2441,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_09/date_conversion_pointers.c",
+      "case_id": "953697d49986b305e0b2badc",
+      "cursor_byte": 96,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_24/check_syntax.c",
+      "case_id": "3c38abb3cfa1195b48bc124d",
+      "cursor_byte": 829,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_03/minprintf.c",
+      "case_id": "f6dc6a68d463619ae3a80e23",
+      "cursor_byte": 1167,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_04/strend.c",
+      "case_id": "39d50fd4416b6b2954847d04",
+      "cursor_byte": 68,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_05/fsize.c",
+      "case_id": "4e385412da16d9db4aa54857",
+      "cursor_byte": 2659,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_05/calculator.c",
+      "case_id": "ca32e41da51f5838e3d80019",
+      "cursor_byte": 393,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_05/math.c",
+      "case_id": "b7a1b1170fc2c67b5fcfc7a4",
+      "cursor_byte": 2551,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_3/exercise_3_02/escape.c",
+      "case_id": "8d04f5dffc9e2c32682d6665",
+      "cursor_byte": 1276,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_13/tail.c",
+      "case_id": "4bc31f335d6551d1d601e62a",
+      "cursor_byte": 884,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_13/histogram.c",
+      "case_id": "5153529695369c79aabf544f",
+      "cursor_byte": 1148,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_08/bfree.c",
+      "case_id": "4c267fd9952d6e5eeb8ce949",
+      "cursor_byte": 528,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_18/dcl.c",
+      "case_id": "d62903d2b6d2e33125790dca",
+      "cursor_byte": 2038,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_6/exercise_6_03/cross_referencer.c",
+      "case_id": "70fe9cd00c8bb1e38acb75b9",
+      "cursor_byte": 2004,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_18/trailing_blanks.c",
+      "case_id": "621ec6a2cb4a81edb0c7b77e",
+      "cursor_byte": 532,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_07/find.c",
+      "case_id": "917707d48ee3449d45fb5c38",
+      "cursor_byte": 1657,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_17/sort.c",
+      "case_id": "40bc578b5e974a934f71dff2",
+      "cursor_byte": 2485,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_07/malloc_free.c",
+      "case_id": "3df35b1b25920f09a5d4259e",
+      "cursor_byte": 2104,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_10/expr.c",
+      "case_id": "663f368264e7328878589d8e",
+      "cursor_byte": 1248,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_12/detab.c",
+      "case_id": "5126fb3d667cf4dceac55b23",
+      "cursor_byte": 532,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_23/c_remove_comments.c",
+      "case_id": "352da5553dac1825002ccfcb",
+      "cursor_byte": 1606,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_04/squeeze.c",
+      "case_id": "757a12b5ccec32e7c95aba46",
+      "cursor_byte": 238,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_08/getch.c",
+      "case_id": "ebf726fd1f25c60103b8df65",
+      "cursor_byte": 317,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 14
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_3/exercise_3_03/expand.c",
+      "case_id": "7375b6906838d2fcec84e9e9",
+      "cursor_byte": 403,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_07/print_eof.c",
+      "case_id": "c44ebb35caf303a2f03e7b3a",
+      "cursor_byte": 35,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_06/getop.c",
+      "case_id": "56d8f0b7b3a39a417f7b44de",
+      "cursor_byte": 54,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_02/atof.c",
+      "case_id": "e61b1a1755a7eda19d80c690",
+      "cursor_byte": 981,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_06/setbits.c",
+      "case_id": "0a51e95f813db074ec6bd37f",
+      "cursor_byte": 668,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_11/entab.c",
+      "case_id": "c59d71525f2d82377996bfd8",
+      "cursor_byte": 1430,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_6/exercise_6_01/count_c_keywords.c",
+      "case_id": "0af4f13ee0cff04b375b8c45",
+      "cursor_byte": 514,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_17/line_80.c",
+      "case_id": "59a9f959dff46048e32f54e2",
+      "cursor_byte": 128,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_01/hello_world.c",
+      "case_id": "56c9a71a5574521a172092f3",
+      "cursor_byte": 74,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_19/reverse.c",
+      "case_id": "f1e79bc9749696e9e7cbc185",
+      "cursor_byte": 965,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_10/calculator.c",
+      "case_id": "1b930380ec45680bc621e896",
+      "cursor_byte": 2944,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_08/rightrot.c",
+      "case_id": "9e82c4168e4b0fe06c3fa525",
+      "cursor_byte": 215,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_05/any.c",
+      "case_id": "9ce4374b5c115cd87db8c11c",
+      "cursor_byte": 156,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_03/calculator.c",
+      "case_id": "c98da6978d595d6a377830b4",
+      "cursor_byte": 797,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_3/exercise_3_06/itoa.c",
+      "case_id": "c4e90b406c4efedb0b013ef4",
+      "cursor_byte": 456,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_19/undcl.c",
+      "case_id": "ec21c4e553d568dde19ca537",
+      "cursor_byte": 1662,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_11/word_count_test.c",
+      "case_id": "12365ebf5548f0fa2fba33b9",
+      "cursor_byte": 369,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_15/sort.c",
+      "case_id": "623fa03b5b8098fe9fe03d78",
+      "cursor_byte": 1530,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_04/minscanf.c",
+      "case_id": "949141aeea16d231195b20ba",
+      "cursor_byte": 1710,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_02/getfloat.c",
+      "case_id": "1dce5e59a2550b00a019af7b",
+      "cursor_byte": 178,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_06/compare.c",
+      "case_id": "6a392f18e8621b0566332599",
+      "cursor_byte": 914,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_08/date_conversion.c",
+      "case_id": "a5d8eaaf3db245b35b8c6b95",
+      "cursor_byte": 911,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_08/print.c",
+      "case_id": "f6928b6514ed931a133c3a4e",
+      "cursor_byte": 204,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_10/copy_io_esc_replace.c",
+      "case_id": "3e7d27b01bb28ba859514b3e",
+      "cursor_byte": 317,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_06/strindex.c",
+      "case_id": "5602ee67e53bfcf58b5feea6",
+      "cursor_byte": 137,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_09/copy_io.c",
+      "case_id": "14abec9a4837d3ba02180a50",
+      "cursor_byte": 104,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_05/strncmp.c",
+      "case_id": "dff772c341d6b424967d1fe6",
+      "cursor_byte": 335,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_01/getint.c",
+      "case_id": "93b0022167de9359dcedacd7",
+      "cursor_byte": 207,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_16/longest_line.c",
+      "case_id": "e383a9fb27f8b270e108d0af",
+      "cursor_byte": 466,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_3/exercise_3_05/itob.c",
+      "case_id": "58a5d9acd9c5d0b924ec6527",
+      "cursor_byte": 209,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_09/bitcount.c",
+      "case_id": "81301901a8fbda255cd56150",
+      "cursor_byte": 554,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_7/exercise_7_09/isupper.c",
+      "case_id": "037541b5f6e4bc4a6292e1af",
+      "cursor_byte": 576,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_21/entab.c",
+      "case_id": "6984a54e95f71547df8df92b",
+      "cursor_byte": 135,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_06/getline.c",
+      "case_id": "a1f3f86a4e9dd1f51b25efc1",
+      "cursor_byte": 240,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_05/celsius_fahrenheit.c",
+      "case_id": "9535bed775542827c12ce17a",
+      "cursor_byte": 349,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_12/copy_io_nl.c",
+      "case_id": "cf16ecd1f9b6f82e4a075a2e",
+      "cursor_byte": 136,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 18
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_03/fahrenheit_celsius.c",
+      "case_id": "653dff5c36d626d8020c9110",
+      "cursor_byte": 179,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_11/getop.c",
+      "case_id": "3e5780147b0ea904543e0ea0",
+      "cursor_byte": 1581,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_14/swap.c",
+      "case_id": "6facae2917c6bc26f78e4446",
+      "cursor_byte": 325,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_20/detab.c",
+      "case_id": "12e2de72018f0af7f54b9b27",
+      "cursor_byte": 159,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_02/printf_argument.c",
+      "case_id": "3580e09817ff12e197fcd784",
+      "cursor_byte": 24,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_12/itoa.c",
+      "case_id": "ceb20c1591c3733758318f8c",
+      "cursor_byte": 256,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_4/exercise_4_07/ungets.c",
+      "case_id": "4744ea8430123b162e5078b4",
+      "cursor_byte": 584,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_1/exercise_1_08/count_b_t_n.c",
+      "case_id": "865248ad6e7635103383a0c7",
+      "cursor_byte": 278,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_05/strncpy.c",
+      "case_id": "d84262d6a99644347817c90e",
+      "cursor_byte": 259,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_07/readlines.c",
+      "case_id": "56197eebb538029b104d6930",
+      "cursor_byte": 2121,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_5/exercise_5_05/strncat.c",
+      "case_id": "b4e92f011d640326729db591",
+      "cursor_byte": 318,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_10/lower.c",
+      "case_id": "811ae71f039a33ccb1ceab5f",
+      "cursor_byte": 203,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_8/exercise_8_01/cat.c",
+      "case_id": "7f2d58a590044509e077067d",
+      "cursor_byte": 818,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ansi_c/the-c-programming-language-2nd-edition-solutions/chapter_2/exercise_2_07/invert.c",
+      "case_id": "0303b8cb4c1d835cfe653a0b",
+      "cursor_byte": 107,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": null
+    }
+  ],
+  "selection_sha256": "4ebd6f0e5dbd504c09508104e8e5d1c165f822ae297d0bd4ec89f26deb395879",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "7bf18009652efdb30fe1d15bc90a88eb2778b2aacfae0a5a8f5cda5d367440b4",
+  "excluded_pilot_case_ids": [
+    "47fcecffe0c4a46e526b3c79",
+    "e14a9000b0c2a02ce309784e",
+    "7813250b36bfa6d93b2399b7",
+    "5139ba70574429fd4f353b4f",
+    "e21981e700fb6413f56d01f9",
+    "3d45552adfb666d2eda2ed60"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "23_MultiDimArray.sb",
+      "case_id": "1bcfbc92c21922287cdccb0d",
+      "cursor_byte": 337,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "23_MultiDimArray.sb",
+      "case_id": "acfc11690fa79ff7c50190be",
+      "cursor_byte": 57,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "23_MultiDimArray.sb",
+      "case_id": "756d448ac65cd511ec5a8f29",
+      "cursor_byte": 307,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "23_MultiDimArray.sb",
+      "case_id": "68497ba1a1d860d07ca52b2d",
+      "cursor_byte": 130,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "23_MultiDimArray.sb",
+      "case_id": "d0c6283acd433b0507508984",
+      "cursor_byte": 291,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 13
+    },
+    {
+      "source": "23_MultiDimArray.sb",
+      "case_id": "6edb60edec6c9730307ea553",
+      "cursor_byte": 398,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "16_Ellipse.sb",
+      "case_id": "1fbbaaf01812c2175d7188f3",
+      "cursor_byte": 217,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "16_Ellipse.sb",
+      "case_id": "3d82e04f71849e786024f355",
+      "cursor_byte": 215,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "16_Ellipse.sb",
+      "case_id": "e5e02849547a2ef8d99d5ded",
+      "cursor_byte": 151,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "9dd714345dd19e6949b839f3",
+      "cursor_byte": 19,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "2cf78ba224039645af1970f2",
+      "cursor_byte": 173,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "aea4d09493a010d9e4d8c8ef",
+      "cursor_byte": 161,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "586b82e6498caab42fd2ca47",
+      "cursor_byte": 130,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 13
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "5691293e333d7c7b1705a3e8",
+      "cursor_byte": 124,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "fc65c0b5a1410318eda50c82",
+      "cursor_byte": 83,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "614568727900c35dce2f1fe3",
+      "cursor_byte": 13,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "21_Array.sb",
+      "case_id": "e33d0a004e3890893362517b",
+      "cursor_byte": 77,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "2d0cc68f25b48128b567b20d",
+      "cursor_byte": 255,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "aa884cce0a5be18475a0f101",
+      "cursor_byte": 55,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "84eb7d9f9f3fe4c03a7851c4",
+      "cursor_byte": 280,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "21348ad090cc1dfaa8a6eff9",
+      "cursor_byte": 70,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "94c62cbb510184170c39876b",
+      "cursor_byte": 148,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "fd613e11fab64ac3536e9b78",
+      "cursor_byte": 264,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "a414f2bde826a73a9c8cc0b5",
+      "cursor_byte": 221,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "d7f8aea8e0f31a77bbd45342",
+      "cursor_byte": 369,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "19_Fractal.sb",
+      "case_id": "d168602cd6a83b3687deed98",
+      "cursor_byte": 134,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "24_Event.sb",
+      "case_id": "3c7be4ae226b1dbeb830033f",
+      "cursor_byte": 111,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "24_Event.sb",
+      "case_id": "71e685607e3a603e0158c8c6",
+      "cursor_byte": 200,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "24_Event.sb",
+      "case_id": "0290e5bcaff21d631565fb9d",
+      "cursor_byte": 97,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "24_Event.sb",
+      "case_id": "05dd0dc7e85fe3091a0203df",
+      "cursor_byte": 63,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "24_Event.sb",
+      "case_id": "9411a7083ec5a34b69d12c1b",
+      "cursor_byte": 205,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "24_Event.sb",
+      "case_id": "049f2bb0a35afa7be1d6e43f",
+      "cursor_byte": 146,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "24_Event.sb",
+      "case_id": "b34243f5051e5946d3831f2d",
+      "cursor_byte": 112,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "25_Events.sb",
+      "case_id": "8f05f178f6e971264cd42ca7",
+      "cursor_byte": 333,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "25_Events.sb",
+      "case_id": "dcabdf9f83e757536a6ab63a",
+      "cursor_byte": 291,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "25_Events.sb",
+      "case_id": "ede38f301db2e4ca158e78d8",
+      "cursor_byte": 225,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "25_Events.sb",
+      "case_id": "d50e839ced37c622d43111ce",
+      "cursor_byte": 274,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "25_Events.sb",
+      "case_id": "e02e790c79dbc3e5bb6951a3",
+      "cursor_byte": 240,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "25_Events.sb",
+      "case_id": "cff214d510531cb0f5b79207",
+      "cursor_byte": 260,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "25_Events.sb",
+      "case_id": "fa2b5fc343f2dcba428336d3",
+      "cursor_byte": 239,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "ac5c3eee24ba187f4bf699a0",
+      "cursor_byte": 100,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "bfd3cf39f3de307bdb625832",
+      "cursor_byte": 21,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "2e860f33e9439a7417e8ec17",
+      "cursor_byte": 155,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "a7d5485ac22b7d2599811816",
+      "cursor_byte": 4,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "00e9066e2ff637a4c1cb9324",
+      "cursor_byte": 84,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "b271aca12430767c5ad9e59a",
+      "cursor_byte": 102,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "6baf98815715ae728a141898",
+      "cursor_byte": 9,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 12
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "bf3268b76bd4f7be3b8c54ba",
+      "cursor_byte": 89,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 12
+    },
+    {
+      "source": "05_If.sb",
+      "case_id": "2e4b5c83552562cac9038919",
+      "cursor_byte": 121,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "14_LineThickness.sb",
+      "case_id": "f4ad4fad5879045ec04a1b4b",
+      "cursor_byte": 87,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "14_LineThickness.sb",
+      "case_id": "db429eb8406d51ce2499bc33",
+      "cursor_byte": 81,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "14_LineThickness.sb",
+      "case_id": "a8931c415d60081b48531b7e",
+      "cursor_byte": 223,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "14_LineThickness.sb",
+      "case_id": "0e444f5dc9ff69d304c020de",
+      "cursor_byte": 232,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "17_Circle.sb",
+      "case_id": "c4163c651081d5beef674331",
+      "cursor_byte": 202,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "17_Circle.sb",
+      "case_id": "98943f24a68300cc9ff90193",
+      "cursor_byte": 131,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "50985317e2c61616268c960b",
+      "cursor_byte": 132,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "75fd7c75a42074d5b8af9f25",
+      "cursor_byte": 109,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "748caace6042d0a4572eb7ae",
+      "cursor_byte": 52,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "348617d4f2f75e1bf50da2d6",
+      "cursor_byte": 113,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "dca9e412fcc4211a916c834c",
+      "cursor_byte": 237,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "c831889cd26b7f93b53bc129",
+      "cursor_byte": 74,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "c0c329622d2ef32d2edb0a42",
+      "cursor_byte": 185,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "06_Goto.sb",
+      "case_id": "d751adfea03689e110bace7d",
+      "cursor_byte": 141,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "04_Temperature.sb",
+      "case_id": "445a98402741ccf339e4fab8",
+      "cursor_byte": 102,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "04_Temperature.sb",
+      "case_id": "65867ff063c2400f004ed68b",
+      "cursor_byte": 84,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "12_DrawLine.sb",
+      "case_id": "80463bef5061cf6f30174d5d",
+      "cursor_byte": 140,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "12_DrawLine.sb",
+      "case_id": "6ce72a2f44eb7db5c2f045b5",
+      "cursor_byte": 124,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "11_GraphicWindowConfig.sb",
+      "case_id": "e73138c28eb8460f5b6cdf8f",
+      "cursor_byte": 106,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "11_GraphicWindowConfig.sb",
+      "case_id": "3cc60b25f6bba1f988be4900",
+      "cursor_byte": 168,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "26_Flickr.sb",
+      "case_id": "907b11f8b0d62805e2757e8b",
+      "cursor_byte": 197,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "20_Subroutine.sb",
+      "case_id": "3c773585f4d1b905598b0b35",
+      "cursor_byte": 178,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "20_Subroutine.sb",
+      "case_id": "3a3513c8184ec524bd874cd6",
+      "cursor_byte": 191,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "20_Subroutine.sb",
+      "case_id": "4612adf47adb6e0f6b1b388c",
+      "cursor_byte": 135,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "20_Subroutine.sb",
+      "case_id": "0c759beae8310e62b739b0ec",
+      "cursor_byte": 74,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 13
+    },
+    {
+      "source": "09_While.sb",
+      "case_id": "651b5bfea58a6fd00f6650ea",
+      "cursor_byte": 21,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "09_While.sb",
+      "case_id": "ff5386cf60a73eb15ae35aa9",
+      "cursor_byte": 58,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "09_While.sb",
+      "case_id": "c792f9fefc76d5d361c7da8c",
+      "cursor_byte": 88,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "18_Random.sb",
+      "case_id": "acca254f222d9c75859c51c7",
+      "cursor_byte": 190,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "18_Random.sb",
+      "case_id": "9f7b2c54a630f4fdb1c22aef",
+      "cursor_byte": 229,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "a5f3696d62c02f0d14259e73",
+      "cursor_byte": 286,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "ab76a2e2be0807f078458267",
+      "cursor_byte": 111,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "b4c88f29ad2bc8b3b38c63db",
+      "cursor_byte": 389,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "e10a77eb50bb315a29e2ea1b",
+      "cursor_byte": 85,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "7f2091121282612d092dcbb3",
+      "cursor_byte": 245,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "f2b9261e37f848ff34484045",
+      "cursor_byte": 131,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "07861629ad0a4009ac752bd7",
+      "cursor_byte": 130,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 13
+    },
+    {
+      "source": "22_ArrayIndex.sb",
+      "case_id": "66993dc307d4ba7be83ad14d",
+      "cursor_byte": 49,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "15_Rectangle.sb",
+      "case_id": "56649eb7b01646a332aa2c2a",
+      "cursor_byte": 133,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "15_Rectangle.sb",
+      "case_id": "eec52951da4eacbd266ef1ed",
+      "cursor_byte": 219,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "27_FlickrRepeat.sb",
+      "case_id": "336b200d2027261c34bbf09f",
+      "cursor_byte": 106,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "27_FlickrRepeat.sb",
+      "case_id": "bc38ef663518d05df58dcd29",
+      "cursor_byte": 29,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "07_For.sb",
+      "case_id": "b838ff8cb8f016510d3a72aa",
+      "cursor_byte": 42,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "13_LineColor.sb",
+      "case_id": "b9c45623e61cf59979b69ea0",
+      "cursor_byte": 21,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "13_LineColor.sb",
+      "case_id": "a22ce568d691d2cbf113e7ea",
+      "cursor_byte": 52,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "13_LineColor.sb",
+      "case_id": "6fa8901a71b0024cc847c11c",
+      "cursor_byte": 209,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "08_ForStep.sb",
+      "case_id": "4e505d93fce91366be893646",
+      "cursor_byte": 8,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "03_Variables.sb",
+      "case_id": "eb5ef38587a8d78a18d18445",
+      "cursor_byte": 97,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "01_HelloWorld.sb",
+      "case_id": "cb369091352349f0cb0972f8",
+      "cursor_byte": 34,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "02_FontYellowColor.sb",
+      "case_id": "41e02519f63442227deb1376",
+      "cursor_byte": 29,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "10_GraphicWindow.sb",
+      "case_id": "1a6d7af24262efb7e7175905",
+      "cursor_byte": 20,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    }
+  ],
+  "selection_sha256": "f1c0d4675a650dbb35729bdfeb0c8f00c2e1fb4204d02d008f0fdf20a737f634",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "1e51a11d7c0d7562de0f3aff6baacc5724a62d97e1565ae9804488d1163c9cbb",
+  "excluded_pilot_case_ids": [
+    "131a0b0252bb824d18c21f2b",
+    "c2a25db75fa4aa7ff4b73313",
+    "42b1eaabd850d72027e803c5",
+    "abcc9fc2bf51f55bbbe42b0a",
+    "75877f20eaf1a6b36ba9a0d1",
+    "183ac085ca917f6dae69519c"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

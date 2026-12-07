@@ -157,6 +157,10 @@ def safe_write_cohort(path, groups, config):
             "excluded_pilot_case_ids": config["excluded_pilot_case_ids"],
             "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
         })
+    if config.get("cohort_mode") == "frozen":
+        if manifest["selection_sha256"] != config["frozen_selection_sha256"]:
+            raise ValueError("Frozen cohort output differs from historical selection")
+        manifest["method"] = "exact_frozen_manifest"
     content = json.dumps(manifest, indent=2, ensure_ascii=False) + "\n"
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.is_file():
@@ -218,7 +222,10 @@ def main(language, argv=None):
     p.add_argument("--no-plots", action="store_true")
     p.add_argument("--resume-v6d", action="store_true",
                    help="Explicitly reuse a frozen v6d run with the token-limit acceptance hotfix")
+    p.add_argument("--cohort", choices=["sampled", "frozen"], default="sampled")
     args = p.parse_args(argv)
+    if args.cohort == "frozen" and (args.scope != "study" or args.study_size != 100 or args.study_seed != 2027 or args.profile != "fragment-v2" or args.top_k != 20 or args.batch_dir is None):
+        p.error("Frozen cohort requires --scope study --study-size 100 --study-seed 2027 --profile fragment-v2 --top-k 20 and a historical --batch-dir")
     if args.resume_v6d and (args.stage not in {"run", "report"} or args.scope != "study"):
         p.error("--resume-v6d requires --scope study and --stage run or report")
     if args.delay < 0 or args.max_tokens <= 0 or not 0 <= args.temperature <= 2:
@@ -253,6 +260,7 @@ def main(language, argv=None):
     adaptive = args.profile == "fragment-v2" and args.top_k == 20
     selection_k = 3 if adaptive else args.top_k
     pilot_groups = None
+    frozen_manifest = None
     if args.scope == "pilot":
         if args.cursor is not None:
             p.error("--cursor is not compatible with --scope pilot")
@@ -264,10 +272,14 @@ def main(language, argv=None):
             p.error("--cursor is not compatible with --scope study")
         if args.profile not in {"fragment-v1", "fragment-v2"} or args.completion != "prefix" or (args.top_k != 3 and not adaptive):
             p.error("Study requires prefix, fragment-v1/v2 and Top-3, or fragment-v2 and Top-20")
-        from .pilot import stratified_study
-        groups, pilot_groups = stratified_study(language, sources,
-                                               size=args.study_size, seed=args.study_seed,
-                                               top_k=selection_k)
+        if args.cohort == "frozen":
+            from .cohort import load_frozen
+            groups, frozen_manifest = load_frozen(language, sources, selection_k)
+        else:
+            from .pilot import stratified_study
+            groups, pilot_groups = stratified_study(language, sources,
+                                                   size=args.study_size, seed=args.study_seed,
+                                                   top_k=selection_k)
     else:
         groups = select_cases(language, sources, args.scope, args.cursor, selection_k,
                               include_byte0=args.include_byte0)
@@ -302,6 +314,10 @@ def main(language, argv=None):
         config.update({"study_size": args.study_size, "study_seed": args.study_seed,
                        "excluded_pilot_selection_sha256": sha_obj(excluded_rows),
                        "excluded_pilot_case_ids": [c["case_id"] for row, items in pilot_groups for c in items]})
+    if frozen_manifest is not None:
+        config.update({k: frozen_manifest[k] for k in ("study_size", "study_seed", "excluded_pilot_selection_sha256", "excluded_pilot_case_ids")})
+        config["cohort_mode"] = "frozen"
+        config["frozen_selection_sha256"] = frozen_manifest["selection_sha256"]
     # Keep experiment runs isolated across implementation revisions. Do not
     # mix generated outputs from different prompt/evaluation source versions.
     code_names = ("benchmark/cases.py", "benchmark/cli.py",
@@ -318,6 +334,8 @@ def main(language, argv=None):
             "Historical --resume-v6d requires the "
             "research-frozen implementation."
         )
+    if frozen_manifest is not None:
+        code_hashes["benchmark/cohort.py"] = hashlib.sha256((REPO / "benchmark/cohort.py").read_bytes()).hexdigest()
     config["source_hashes"] = code_hashes
     run_id = sha_obj({"config": config, "inputs": [(name, [c["case_id"] for c in items]) for name, items in groups]})[:16]
     root = args.output_root.expanduser().resolve() / language / model_name / args.scope / run_id
