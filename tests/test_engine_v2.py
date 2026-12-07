@@ -80,7 +80,7 @@ class CaseFixture(unittest.TestCase):
 
     def test_frozen_c_fim_prompt_and_source_slice(self):
         from benchmark.prompts import PREFIX_SUFFIX
-        from prepare_c_batch import make_infill
+        from legacy.prepare_c_batch import make_infill
         import copy
         with tempfile.TemporaryDirectory() as d:
             case = self.make_c(Path(d))

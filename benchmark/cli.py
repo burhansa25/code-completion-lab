@@ -331,7 +331,7 @@ def main(language, argv=None, *, plan_only=False, expected_plan=None):
                   "benchmark/engine.py", "benchmark/providers.py",
                   "benchmark/pilot.py",
                   "benchmark/scoring.py", "benchmark/prompts.py",
-                  "benchmark/token_mapping.py", "prepare_c_batch.py",
+                  "benchmark/token_mapping.py", "legacy/prepare_c_batch.py",
                   "benchmark/languages.py", "benchmark/mapping.py", "benchmark/preparation.py",
                   "benchmark/reporting.py", "benchmark/hj_adapter.py", "prepare.py", "run.py")
     code_hashes = {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest()
