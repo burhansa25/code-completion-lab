@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "ruby5-code/code/rdoc/fib_example.rb",
+      "case_id": "981442590c09ebd243a61b57",
+      "cursor_byte": 1993,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/gems/anagram.rb",
+      "case_id": "e53d32686eec251f089f342c",
+      "cursor_byte": 454,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "ruby5-code/code/win32/open_office.rb",
+      "case_id": "8dd36a8a9ce6b5ba66d837be",
+      "cursor_byte": 659,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "ruby5-code/code/web/sinatra_01/sinatra_with_param.rb",
+      "case_id": "3bcc6ad3edb301fa9c6a6e77",
+      "cursor_byte": 554,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 17
+    },
+    {
+      "source": "ruby5-code/code/ref_meta_ruby/catch_throw.rb",
+      "case_id": "3ee7ac47c07202bfed2efd82",
+      "cursor_byte": 446,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/rubyworld/option_1.rb",
+      "case_id": "17573bbe6dcc8fdb82579ca2",
+      "cursor_byte": 419,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/gems/aaagmnr/lib/aaagmnr/finder.rb",
+      "case_id": "7584f51ad4e51ac5f0969f33",
+      "cursor_byte": 571,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/sorbet/aaagmnr/spec/aaagmnr/options_spec.rb",
+      "case_id": "d020447a759a69ba53c0edcd",
+      "cursor_byte": 784,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "twgr-master/ch06/temperature.rb",
+      "case_id": "689aa9fe56f31ab37eb110fe",
+      "cursor_byte": 141,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "ruby5-code/code/tut_modules/vowel_finder_sum.rb",
+      "case_id": "a3f542241d10e71814049c1c",
+      "cursor_byte": 469,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 12
+    },
+    {
+      "source": "twgr-master/ch16/sum_squares.rb",
+      "case_id": "c7b25ebfe3ec04a84cdabf34",
+      "cursor_byte": 220,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch06/ticket_ex.rb",
+      "case_id": "dffedf4272245696f9d3b328",
+      "cursor_byte": 36,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/sl_csv/sample_3.rb",
+      "case_id": "cdd91b8cf361ec8f14130100",
+      "cursor_byte": 683,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/ref_meta_ruby/curry.rb",
+      "case_id": "323a9b0e20f56f336548527b",
+      "cursor_byte": 568,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/unittesting/test_roman3.rb",
+      "case_id": "343ef54f0ea016e41d766322",
+      "cursor_byte": 582,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/tut_expressions/pick_a_card_2.rb",
+      "case_id": "ecb887998ab5ed12da209348",
+      "cursor_byte": 748,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "ruby5-code/code/tut_threads/fork_02.rb",
+      "case_id": "e7cca3ce79d7860be1db63c8",
+      "cursor_byte": 424,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 32
+    },
+    {
+      "source": "ruby5-code/code/rubyworld/option_2.rb",
+      "case_id": "6ba00a6b98f0e0245a143838",
+      "cursor_byte": 517,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ruby5-code/code/tut_threads/mutex_4.rb",
+      "case_id": "3d03cc150447414c2da877a1",
+      "cursor_byte": 428,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 15
+    },
+    {
+      "source": "twgr-master/ch12/dir_ops.rb",
+      "case_id": "cc50615191523d037bcfdb14",
+      "cursor_byte": 208,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "ruby5-code/code/web/cookies.rb",
+      "case_id": "639599556d7fa711e31cb421",
+      "cursor_byte": 421,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "twgr-master/ch04/4.5.rb",
+      "case_id": "5739eb6a7c7378c1e735da0a",
+      "cursor_byte": 48,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 12
+    },
+    {
+      "source": "twgr-master/ch16/grade.rb",
+      "case_id": "af8630cbad3d8e0c596c63ae",
+      "cursor_byte": 219,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "ruby5-code/code/metaprogramming/turtle.rb",
+      "case_id": "a8bb9152a2b74730687677a9",
+      "cursor_byte": 948,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/tut_regexp/named_regex_groups_1.rb",
+      "case_id": "74278c1744bb99112b4a148d",
+      "cursor_byte": 429,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/tut_containers/word_freq/best_word_count.rb",
+      "case_id": "9b10ac6bab5933108366e2bb",
+      "cursor_byte": 754,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/reference/keyword_table.rb",
+      "case_id": "d8287765f275ad140ab8a4fc",
+      "cursor_byte": 742,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/reference/string.rb",
+      "case_id": "00bfcd9335bccb061c42c31f",
+      "cursor_byte": 378,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 27
+    },
+    {
+      "source": "ruby5-code/code/tut_classes/stock_stats/book_in_stock_6.rb",
+      "case_id": "59dd3fdf10767c718b91d885",
+      "cursor_byte": 564,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 15
+    },
+    {
+      "source": "twgr-master/ch06/string_match.rb",
+      "case_id": "9ec4f2f0d22a46cc74afa4b3",
+      "cursor_byte": 203,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "ruby5-code/code/typed_ruby/aaagmnr/lib/aaagmnr/runner.rb",
+      "case_id": "c10a9a637efd59ff7cdd9bd3",
+      "cursor_byte": 729,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/unittesting/bdd/3/ts_spec.rb",
+      "case_id": "3c0541ff4396280ea2ed0859",
+      "cursor_byte": 976,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "twgr-master/ch03/3.2.rb",
+      "case_id": "6fc6013ca90a50bdc8772e66",
+      "cursor_byte": 56,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/tut_modules/status.rb",
+      "case_id": "28fa5efd17b2d0a1ff7b7ed2",
+      "cursor_byte": 764,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/tut_classes/stock_stats/sales_data_feed.rb",
+      "case_id": "35f5840dbdf1cb293b323b3b",
+      "cursor_byte": 553,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 16
+    },
+    {
+      "source": "ruby5-code/code/unittesting/bdd/4/ts_spec.rb",
+      "case_id": "776a0e1f598a5fbad55a0aa5",
+      "cursor_byte": 862,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch03/ex_ticket.rb",
+      "case_id": "4667111d67f1651162bae271",
+      "cursor_byte": 246,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/tut_modules/pin_head.rb",
+      "case_id": "8b077bec2cdf1a2421bae4ec",
+      "cursor_byte": 400,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/sorbet/aaagmnr/lib/aaagmnr/finder.rb",
+      "case_id": "38e5b5b07a30cb7fa4d9a163",
+      "cursor_byte": 1219,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "twgr-master/ch03/3.1.rb",
+      "case_id": "21c040822454b49ef52bb362",
+      "cursor_byte": 6,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/win32/record_navigation.rb",
+      "case_id": "a13159ad6f8cb43751796968",
+      "cursor_byte": 952,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch15/cookbook.rb",
+      "case_id": "1f4969b9809f4edff52f7d55",
+      "cursor_byte": 497,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch15/callertools.rb",
+      "case_id": "12546f5af3ccf8ecc7e558c2",
+      "cursor_byte": 519,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch10/playing_card.rb",
+      "case_id": "4776b2408e8e56c1dd9efcc9",
+      "cursor_byte": 282,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "ruby5-code/code/unittesting/bdd/3/tennis_scorer.rb",
+      "case_id": "49eb68f78a0cbfdedaff1b00",
+      "cursor_byte": 683,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 20
+    },
+    {
+      "source": "twgr-master/ch06/division.rb",
+      "case_id": "27433e40da0f8d6a8161cbb7",
+      "cursor_byte": 39,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 21
+    },
+    {
+      "source": "twgr-master/ch05/5.4.rb",
+      "case_id": "4a9a6205c2120959dfc4d8ae",
+      "cursor_byte": 38,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "twgr-master/ch14/my_sym2proc.rb",
+      "case_id": "855e40b9a97b496b9c7737d0",
+      "cursor_byte": 73,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "twgr-master/ch06/my_map.rb",
+      "case_id": "d6307263ef6a8706fec6cf2b",
+      "cursor_byte": 51,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch04/4.14.rb",
+      "case_id": "3fa8d1b7ca9602d00d8c6687",
+      "cursor_byte": 218,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ruby5-code/code/encoding/encoding.rb",
+      "case_id": "b46c62b2a108509f076804ea",
+      "cursor_byte": 443,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/unittesting/roman3.rb",
+      "case_id": "3036db3be28570829bf5668b",
+      "cursor_byte": 976,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ruby5-code/code/trouble/profileeg.rb",
+      "case_id": "878c672fd9959e6286712cef",
+      "cursor_byte": 515,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/ref_io/pathname_1.rb",
+      "case_id": "e891ddddfb6380d897eb28ef",
+      "cursor_byte": 411,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "twgr-master/ch16/sum.rb",
+      "case_id": "4edf8a2ee701058a8be2a130",
+      "cursor_byte": 15,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch15/callertools_ex.rb",
+      "case_id": "9c0af254c1f3fad962eb5995",
+      "cursor_byte": 268,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "twgr-master/ch03/ticket.rb",
+      "case_id": "85becd2d4f7c48a0713fe9d5",
+      "cursor_byte": 61,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/sorbet/aaagmnr/lib/aaagmnr.rb",
+      "case_id": "5d41eb7ed2708425499b81cc",
+      "cursor_byte": 592,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "ruby5-code/code/tut_classes/stock_stats/book_in_stock_8.rb",
+      "case_id": "0c4b290e35cbae87c21d2735",
+      "cursor_byte": 793,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ruby5-code/code/tut_threads/mutex_1.rb",
+      "case_id": "840ac5b1fc7d7c0ac23d72a6",
+      "cursor_byte": 500,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/encoding/list_encodings.rb",
+      "case_id": "6e9d360201c91d9a4c984b6c",
+      "cursor_byte": 453,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/ruby_style/aaagmnr/spec/aaagmnr/options_spec.rb",
+      "case_id": "3c404c147b2ef0655dcc0240",
+      "cursor_byte": 1203,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/unittesting/romanbug.rb",
+      "case_id": "a2c2268234e00e90e7b6dff8",
+      "cursor_byte": 870,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch04/talker.rb",
+      "case_id": "734587f679846a950e9802b1",
+      "cursor_byte": 188,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/tut_threads/mutex_2.rb",
+      "case_id": "bf40f43905ec5cb1658f15b8",
+      "cursor_byte": 680,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/ducktyping/test_add_customer_1.rb",
+      "case_id": "09abc340b30dd891f686d1ca",
+      "cursor_byte": 722,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch01/c2fi.rb",
+      "case_id": "1e999c738d8d8c69b87a330c",
+      "cursor_byte": 63,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/tut_classes/stock_stats/csv_reader.rb",
+      "case_id": "3b409c2fb99d3fcbd7ead5f8",
+      "cursor_byte": 390,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/gems/aaagmnr/spec/aaagmnr/finder_spec.rb",
+      "case_id": "cb3988e54ea4b0a09787d873",
+      "cursor_byte": 1157,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/sorbet/aaagmnr/lib/aaagmnr/options.rb",
+      "case_id": "acf2a2018a4b90de92bfe20d",
+      "cursor_byte": 416,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/tut_stdtypes/range_case_2.rb",
+      "case_id": "6811af9d35e0984c7ce551d0",
+      "cursor_byte": 531,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "twgr-master/ch15/15.1.rb",
+      "case_id": "cc3c1042dc729ffb5a5d7f10",
+      "cursor_byte": 234,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ruby5-code/code/ospace/timestamp.rb",
+      "case_id": "86b32f21d87eeb435b5d22cc",
+      "cursor_byte": 496,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "twgr-master/ch15/string.rb",
+      "case_id": "294eb4e78a032246f65c92e9",
+      "cursor_byte": 257,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "twgr-master/ch06/divide_by_user_input.rb",
+      "case_id": "0fbcbe70d5dc24b1c276f2c6",
+      "cursor_byte": 212,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/ref_meta_ruby/module_comp.rb",
+      "case_id": "c9fea6aba50be22f64eee70d",
+      "cursor_byte": 385,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/ref_meta_ruby/sprintf_1.rb",
+      "case_id": "8da83575597033ce3fa4cc27",
+      "cursor_byte": 514,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/tut_regexp/named_subroutines.rb",
+      "case_id": "1613645492351fbcfcbe198d",
+      "cursor_byte": 636,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "twgr-master/ch15/caller_test.rb",
+      "case_id": "aead4d16c5039ea544eab045",
+      "cursor_byte": 18,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/tut_threads/fiber_word_count.rb",
+      "case_id": "f200ee30ae924a8a1112c34f",
+      "cursor_byte": 638,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "ruby5-code/code/web/sinatra_01/sinatra_with_regex.rb",
+      "case_id": "6ddfd5909f88c54492e49d44",
+      "cursor_byte": 464,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ruby5-code/code/metaprogramming/open_struct_flaw.rb",
+      "case_id": "84dfc78d3c5adbcbf47e3886",
+      "cursor_byte": 697,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 16
+    },
+    {
+      "source": "twgr-master/ch13/lister_no_basic_object.rb",
+      "case_id": "111b0f578d51a21b538d34bf",
+      "cursor_byte": 768,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "ruby5-code/code/tut_regexp/named_backreference_1.rb",
+      "case_id": "ceaab699210755628036ae08",
+      "cursor_byte": 513,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/ducktyping/add_customer.rb",
+      "case_id": "200d2777365f56c00202e923",
+      "cursor_byte": 502,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/unittesting/test_playlist_builder_mock.rb",
+      "case_id": "cd39790ae4bf7b22dc07f7cd",
+      "cursor_byte": 608,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/tut_modules/gserver-logger.rb",
+      "case_id": "b72aad5fe64488874878fa00",
+      "cursor_byte": 425,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "twgr-master/ch15/card_test.rb",
+      "case_id": "bf88f4a2e25fc17ba29559a2",
+      "cursor_byte": 53,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "ruby5-code/code/unittesting/test_roman5.rb",
+      "case_id": "070bc906784a9ab8ca5cdff6",
+      "cursor_byte": 944,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "ruby5-code/code/irb/fibonacci_sequence.rb",
+      "case_id": "6f87f64d78cf0579f377eb30",
+      "cursor_byte": 478,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/built_in_data/team.rb",
+      "case_id": "7c56b12ca0f904679ab7ccb8",
+      "cursor_byte": 726,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 21
+    },
+    {
+      "source": "ruby5-code/code/trouble/profileeg1.rb",
+      "case_id": "4d7183f50d93ec43f0fde194",
+      "cursor_byte": 418,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/metaprogramming/ref1/vanity_refinement.rb",
+      "case_id": "de00335a6c11cec9b4bbf83b",
+      "cursor_byte": 436,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/tut_classes/stock_stats/book_in_stock_5.rb",
+      "case_id": "844bedbede48cc9e00e9f82e",
+      "cursor_byte": 378,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "twgr-master/ch06/6.5.rb",
+      "case_id": "32d3bd0abf49a83afcca5b41",
+      "cursor_byte": 173,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "ruby5-code/code/ref_meta_ruby/instance_eval.rb",
+      "case_id": "5a35ada7990fc6fe25831e48",
+      "cursor_byte": 466,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "ruby5-code/code/unittesting/bdd/4/ts_shoulda_1.rb",
+      "case_id": "8436461ad6e3fe9b5d2a16cc",
+      "cursor_byte": 902,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/tut_containers/word_freq/test_words_from_string.rb",
+      "case_id": "20f0881c8a6cbbc15e53ef18",
+      "cursor_byte": 835,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "ruby5-code/code/ospace/drb/drb_server.rb",
+      "case_id": "fe733c24f08fa0dab945a5cf",
+      "cursor_byte": 447,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "ruby5-code/code/ruby_style/aaagmnr/spec/spec_helper.rb",
+      "case_id": "95e23ec97e7949ffeef2c92a",
+      "cursor_byte": 708,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 22
+    }
+  ],
+  "selection_sha256": "73947491213b1a342f7179f0aa47cde2617c687507d8699c938d7972803babbb",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "ff72779798394ae3d629b8dd0d1407bc66ab21fe7198f2b8d56176404b2a31f7",
+  "excluded_pilot_case_ids": [
+    "ea24348f36b81bbb81753d4a",
+    "a15c55e27f699101c737832a",
+    "d24a4ae5b1f98969e06082cc",
+    "ab05e67cc74f873f33eb44ba",
+    "6f6f2d7e5df8e63e069ecdb4",
+    "4fe04195d32f23f14933e6e6"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

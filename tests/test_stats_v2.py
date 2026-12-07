@@ -5,8 +5,8 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from benchmark_v2.stats import paired_rows, paired_summary, collect_stats, export_stats
-from benchmark_v2.__main__ import main
+from benchmark.stats import paired_rows, paired_summary, collect_stats, export_stats
+from benchmark.__main__ import main
 
 
 class StatsTests(unittest.TestCase):

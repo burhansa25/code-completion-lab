@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_07/Account.java",
+      "case_id": "df9a618677c439077b2b26f9",
+      "cursor_byte": 1728,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_09/Exercise_12_09.java",
+      "case_id": "8ac392c4c2628981cf206d6c",
+      "cursor_byte": 703,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_07/Exercise_06_07.java",
+      "case_id": "3aac64e3844b3e299f7f05f2",
+      "cursor_byte": 714,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_12/Exercise_12_12.java",
+      "case_id": "795290006889605b6f539bcf",
+      "cursor_byte": 2342,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_15/Exercise_06_15.java",
+      "case_id": "dd26f93523b1f9fd42943af7",
+      "cursor_byte": 3872,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 27
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_15/Exercise_15_15.java",
+      "case_id": "a765cafd3d9883cf2e3f0acb",
+      "cursor_byte": 755,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_05/Triangle.java",
+      "case_id": "a93380af87620a554cba6ef6",
+      "cursor_byte": 1951,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 24
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_01/CalculatorWithoutException.java",
+      "case_id": "3b88b9c456a295b450ccea25",
+      "cursor_byte": 418,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_02/Exercise_09_02.java",
+      "case_id": "be27392584fa936657207947",
+      "cursor_byte": 1954,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_11/Exercise_18_11.java",
+      "case_id": "f3050d556ba5f7f3415fd902",
+      "cursor_byte": 1325,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_27/PrimeNumberMethod.java",
+      "case_id": "9f8330eed0680a6abd418eef",
+      "cursor_byte": 359,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_05/Exercise_03_05.java",
+      "case_id": "7b8f8184f5dcf01b92d31ebf",
+      "cursor_byte": 1066,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_29/Exercise_03_29.java",
+      "case_id": "b805dd050cb9f5a0faef7c16",
+      "cursor_byte": 1127,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_28/FanPane.java",
+      "case_id": "38e1e9b854a44b014db729bb",
+      "cursor_byte": 1499,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_29/Exercise_12_29.java",
+      "case_id": "3e95d223a87e2ebe99c6eb58",
+      "cursor_byte": 1540,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_13/Exercise_03_13.java",
+      "case_id": "3c6766f9a8a81c2796bf1242",
+      "cursor_byte": 3111,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_09/Exercise_03_09.java",
+      "case_id": "9e660e61a4a930b4f8be15a8",
+      "cursor_byte": 1020,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_12/Exercise_15_12.java",
+      "case_id": "bb5a7d84d933fbabff180a3f",
+      "cursor_byte": 611,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_10/Exercise_12_10.java",
+      "case_id": "d1e5399ad753b131f3bd1601",
+      "cursor_byte": 515,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_24/Exercise_12_24.java",
+      "case_id": "9c59e0ac4ff7d5a1eda7d6dd",
+      "cursor_byte": 1465,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_25/Exercise_06_25.java",
+      "case_id": "f7aedcb5cedac694e9758696",
+      "cursor_byte": 943,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_18/Exercise_12_18.java",
+      "case_id": "4dc1b2a2a449eff1da076bd6",
+      "cursor_byte": 2855,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_22/Exercise_15_22.java",
+      "case_id": "7570305fdf89c436f1179511",
+      "cursor_byte": 1119,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_33/Exercise_03_33.java",
+      "case_id": "ffb25744c07f4eea2511596c",
+      "cursor_byte": 506,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_24/Exercise_18_24.java",
+      "case_id": "e7ccc49aaa6056692a03efda",
+      "cursor_byte": 1317,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_34/PrintCalendar.java",
+      "case_id": "a23867f15fc1c8888999aa7b",
+      "cursor_byte": 4444,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_21/Exercise_12_21.java",
+      "case_id": "5a7a49ddb6fa5a476b113709",
+      "cursor_byte": 1576,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_30/Exercise_06_30.java",
+      "case_id": "52196f9d7b389919a0c102a2",
+      "cursor_byte": 1080,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_32/Exercise_06_32.java",
+      "case_id": "24bbda6d8cf786b8cd1c50d3",
+      "cursor_byte": 258,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_34/Exercise_03_34.java",
+      "case_id": "4cf0f4baeb12400083e39c77",
+      "cursor_byte": 1156,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_19/Exercise_12_19.java",
+      "case_id": "cfca68cac88706027de79750",
+      "cursor_byte": 673,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_19/Exercise_18_19.java",
+      "case_id": "437047ca16a098a09362e43b",
+      "cursor_byte": 1086,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_07/Exercise_18_07.java",
+      "case_id": "4fa2cee53a2adb4feef474d6",
+      "cursor_byte": 1336,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_02/Exercise_18_02.java",
+      "case_id": "2233cc1ef7792c9618988108",
+      "cursor_byte": 2332,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_24/Exercise_06_24.java",
+      "case_id": "9050a36ec8a571f9804f68c0",
+      "cursor_byte": 3623,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_32/ClockPane.java",
+      "case_id": "ba3ba459ff728703953a5a0d",
+      "cursor_byte": 239,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_11/Exercise_12_11.java",
+      "case_id": "eb85fe4ea317fd4f5b3ae28e",
+      "cursor_byte": 1958,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_01/Exercise_18_01.java",
+      "case_id": "d609b5fa731aa5c837c05f9e",
+      "cursor_byte": 1025,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_20/Exercise_15_20.java",
+      "case_id": "6da748848767c929162202e6",
+      "cursor_byte": 1550,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_32/Exercise_03_32.java",
+      "case_id": "36b6b5a1a7120ce4952978b6",
+      "cursor_byte": 1087,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_06/Exercise_15_06.java",
+      "case_id": "9f12fe28f1c63889093a9d89",
+      "cursor_byte": 1212,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_32/Exercise_12_32.java",
+      "case_id": "8c8bcf6c815e9715edbc992d",
+      "cursor_byte": 1171,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_17/Exercise_03_17.java",
+      "case_id": "567fca0e15b5f5884d502a8a",
+      "cursor_byte": 1101,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_09/Exercise_09_09.java",
+      "case_id": "0de756780b23344f7446567f",
+      "cursor_byte": 3379,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_19/MyTriangle.java",
+      "case_id": "f33095d5e6c73e2aab489d34",
+      "cursor_byte": 1499,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 21
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_36/Exercise_06_36.java",
+      "case_id": "e0c6143940116cde9aa8e33b",
+      "cursor_byte": 639,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_09/Exercise_15_09.java",
+      "case_id": "08eb44ff152b30a66c78ab1b",
+      "cursor_byte": 1373,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_02/Exercise_15_02.java",
+      "case_id": "37534fcdde960494b8cd2288",
+      "cursor_byte": 539,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_21/Exercise_18_21.java",
+      "case_id": "9e7f304eb0747a951429d25d",
+      "cursor_byte": 898,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_18/CreateFiles.java",
+      "case_id": "d7ef835aa4f7c7bd6e5aa431",
+      "cursor_byte": 345,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_07/Exercise_03_07.java",
+      "case_id": "01893dd3b613a1f362736648",
+      "cursor_byte": 557,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_13/Exercise_09_13.java",
+      "case_id": "bc787ea558c75b74477e3114",
+      "cursor_byte": 1383,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_19/Exercise_03_19.java",
+      "case_id": "50047aa6b71288d3596aefcf",
+      "cursor_byte": 1247,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_03/Exercise_15_03.java",
+      "case_id": "cb0ee40052581738c224dc1e",
+      "cursor_byte": 679,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_08/Fan.java",
+      "case_id": "121a5fc70e4927bb347c7212",
+      "cursor_byte": 1208,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_06/Exercise_18_06.java",
+      "case_id": "52b044093812b18fa4b71664",
+      "cursor_byte": 1016,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_30/Exercise_03_30.java",
+      "case_id": "2f9ffe010c456e32d61e63f5",
+      "cursor_byte": 799,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_18/Exercise_06_18.java",
+      "case_id": "a7111126cde28c159186953c",
+      "cursor_byte": 2244,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_05/Exercise_18_05.java",
+      "case_id": "6181493ccbc9871a807de878",
+      "cursor_byte": 1020,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_04/Exercise_15_04.java",
+      "case_id": "06cfa715e4fcb719cd7010de",
+      "cursor_byte": 1556,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_08/Exercise_09_08.java",
+      "case_id": "3bc3a9bb7d1e2849a38fddc5",
+      "cursor_byte": 2926,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_08/Exercise_15_08b.java",
+      "case_id": "d4972865d55305279ed9973f",
+      "cursor_byte": 1022,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_30/Exercise_15_30.java",
+      "case_id": "5e48229aa772addd40f2d29d",
+      "cursor_byte": 786,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_04/Loan.java",
+      "case_id": "168958264d117bfeeda8b54b",
+      "cursor_byte": 2996,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_17/Exercise_18_17.java",
+      "case_id": "27f55e9072587b3680f756f5",
+      "cursor_byte": 1473,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_05/Exercise_15_05.java",
+      "case_id": "3d46408cefa9db6f79d808c1",
+      "cursor_byte": 992,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_11/LinearEquation.java",
+      "case_id": "f13740b4ad1f1b3b0743b291",
+      "cursor_byte": 1993,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_16/Exercise_12_16.java",
+      "case_id": "f9a45e48040dce167b502520",
+      "cursor_byte": 1558,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_03/Exercise_18_03.java",
+      "case_id": "7058bef34ea0f813612679d5",
+      "cursor_byte": 1191,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_01/CalculatorWithException.java",
+      "case_id": "cfb5e8aed60dfed0168b06ae",
+      "cursor_byte": 128,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_02/Exercise_03_02.java",
+      "case_id": "1b704567373aa68285af0471",
+      "cursor_byte": 542,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_38/RandomCharacter.java",
+      "case_id": "9bfe9e08e464cecf376cfda7",
+      "cursor_byte": 718,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 13
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_17/Exercise_12_17.java",
+      "case_id": "9604509c6895168dc97b39b2",
+      "cursor_byte": 2531,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_23/Exercise_03_23.java",
+      "case_id": "2edb6bb91faa8e3b5923b24b",
+      "cursor_byte": 685,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_07/Exercise_09_07.java",
+      "case_id": "d9fa3d102182437695cd51c8",
+      "cursor_byte": 2744,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_20/CreateFiles.java",
+      "case_id": "1c2251d32cfeb16d6b2bb8b9",
+      "cursor_byte": 944,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 22
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_24/Exercise_03_24.java",
+      "case_id": "c0f97c7718f25633497887f9",
+      "cursor_byte": 810,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_12/Exercise_09_12.java",
+      "case_id": "910d953b5c811f6d25e17da3",
+      "cursor_byte": 1281,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_11/Exercise_15_11.java",
+      "case_id": "f10c9483ffb9feed1f03da78",
+      "cursor_byte": 1308,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_18/Exercise_03_18.java",
+      "case_id": "a95d4ee726386bc73b8f903b",
+      "cursor_byte": 1223,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_27/Exercise_15_27.java",
+      "case_id": "46146d39b8e86e3703524ebb",
+      "cursor_byte": 1026,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_22/Exercise_18_22.java",
+      "case_id": "79e12ce33a6545ed9058fa71",
+      "cursor_byte": 1655,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_20/Exercise_03_20.java",
+      "case_id": "ec680dc7c8a926caecec616d",
+      "cursor_byte": 978,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_11/Exercise_03_11.java",
+      "case_id": "27376110508cec711ab14017",
+      "cursor_byte": 646,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_20/Exercise_18_20.java",
+      "case_id": "2a3737f1ff11428dbc021df9",
+      "cursor_byte": 1210,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_32/Exercise_15_32.java",
+      "case_id": "5e28e1d82b3e13fd70b65e17",
+      "cursor_byte": 1777,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_06/Exercise_06_06.java",
+      "case_id": "6426a7fd062f80e4756dff1e",
+      "cursor_byte": 958,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_14/Exercise_12_14.java",
+      "case_id": "89aee45d6ed6be37217417ec",
+      "cursor_byte": 1162,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_03/Exercise_03_01/Exercise_03_01.java",
+      "case_id": "3002f7e2a4f597665015eadc",
+      "cursor_byte": 1577,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 23
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_18/Exercise_18_18.java",
+      "case_id": "551e150f5e412d1f30c3a91e",
+      "cursor_byte": 436,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_13/Location.java",
+      "case_id": "d09669ee468a82d843ce4649",
+      "cursor_byte": 555,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_16/Exercise_15_16.java",
+      "case_id": "142142fa41cb8bbaefc11863",
+      "cursor_byte": 3173,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_06/Exercise_06_28/Exercise_06_28.java",
+      "case_id": "d90f6c72e34d47e73a8f4c43",
+      "cursor_byte": 424,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_18/Exercise_18_23/Exercise_18_23.java",
+      "case_id": "4a61da1065fe5f1623d51b98",
+      "cursor_byte": 802,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_30/Exercise_12_30.java",
+      "case_id": "ae7ed0601d6d42a9e85361df",
+      "cursor_byte": 1349,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_09/Exercise_09_10/Exercise_09_10.java",
+      "case_id": "345d9c8cc594d2ed8d13e815",
+      "cursor_byte": 1685,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_33/Exercise_12_33.java",
+      "case_id": "0bfccf05ec0f48d39d5126fe",
+      "cursor_byte": 2603,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_08/HexFormatException.java",
+      "case_id": "8712815ed5187166d827c750",
+      "cursor_byte": 352,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_15/Exercise_15_29/CarPane.java",
+      "case_id": "9f7d6354cd5f7f49d7d236d7",
+      "cursor_byte": 304,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Intro-to-Java-Programming-master/Exercise_12/Exercise_12_13/Loan.java",
+      "case_id": "df9bc7e1ec408b200c4b7e33",
+      "cursor_byte": 2540,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    }
+  ],
+  "selection_sha256": "acf390d46b368b26631851dcafafb4ffe96e89fd130f6ea0439206a771fa4e6e",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "4603e98fae45d95b434fa4f975c7fba37d01071b4276595c6e00fe41b12b6d9b",
+  "excluded_pilot_case_ids": [
+    "3f485c9b4034ed0a54802360",
+    "84a0b8b2ca5d8e6b840533d1",
+    "b1e7a10e58fc053e9246f8df",
+    "55b22ff416fc99aa8718195d",
+    "19ee2737307bb6e39bc912d8",
+    "40ffc3fd4c79586f194a7cc8"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

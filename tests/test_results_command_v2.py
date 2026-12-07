@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from benchmark_v2.__main__ import main
+from benchmark.__main__ import main
 
 
 class ResultsCommandTests(unittest.TestCase):

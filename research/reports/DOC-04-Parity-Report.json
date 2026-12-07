@@ -1,0 +1,21 @@
+{
+  "commit": "500d68c880c29a1a4966ca3199bb7ca33dc7eb27",
+  "inventory_verified": 3326,
+  "model_cases": 1800,
+  "tasks": 40422,
+  "case_field_differences": {},
+  "config_field_differences": {
+    "cohort_mode": 1800,
+    "source_hashes": 1800,
+    "frozen_selection_sha256": 1800
+  },
+  "cohort_field_differences": {
+    "method": 18
+  },
+  "identical_task_payloads": 40422,
+  "historical_task_ids_verified": 40422,
+  "saved_output_join": 40422,
+  "saved_output_field_differences": {},
+  "raw_precision_from_saved_tokens_matches": 40422,
+  "limitation": "SacreBLEU unavailable; saved token views used, not independent retokenization."
+}

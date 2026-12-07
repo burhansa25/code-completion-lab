@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "LPFP/Newton2.hs",
+      "case_id": "6c27219911410636793f3eb9",
+      "cursor_byte": 1659,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter14+15/backup/src/App/Types.hs",
+      "case_id": "8787c2a8548d3d129f18feb8",
+      "cursor_byte": 221,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "LPFP/Maxwell.hs",
+      "case_id": "9cfa6077d01d2e6a1f2b39d2",
+      "cursor_byte": 4042,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "LPFP/ElectricField.hs",
+      "case_id": "329b07249ce7b93a9b0ca32e",
+      "cursor_byte": 6082,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "Programming-in-Haskell/life.hs",
+      "case_id": "968da3ef7f9034f0347d2c91",
+      "cursor_byte": 490,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/app/Main.hs",
+      "case_id": "5c9d36071f44c60f0f134f9c",
+      "cursor_byte": 2052,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Csv/Types.hs",
+      "case_id": "fd3351a26545bd0fdc3d6b11",
+      "cursor_byte": 951,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Csv/Print.hs",
+      "case_id": "62764373bd276e6f4c774aaa",
+      "cursor_byte": 551,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-optimized/src/Graph.hs",
+      "case_id": "27a06c4bb43e3730678418e5",
+      "cursor_byte": 5197,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "LPFP/Lorentz.hs",
+      "case_id": "8d7e9a4c935b121e708548fe",
+      "cursor_byte": 3239,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "LPFP/Mechanics3D.hs",
+      "case_id": "f7f7948527530064c80b07a7",
+      "cursor_byte": 15198,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "LPFP/hello.hs",
+      "case_id": "d0be28b19bf865a1e338236c",
+      "cursor_byte": 113,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter10+11/synthask/src/Sound/Sound.hs",
+      "case_id": "7ab7c68a54233224dd546037",
+      "cursor_byte": 2229,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-slow/src/PermutationMap.hs",
+      "case_id": "4032e4dfc1d0bbad6965ca33",
+      "cursor_byte": 848,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 18
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter16+17/todolist/src/Todos/Database.hs",
+      "case_id": "1a9e6b63e6db8dbce3132310",
+      "cursor_byte": 600,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter9/properties/src/Caesar/QuickCheckProperties.hs",
+      "case_id": "ede07e261f9f94802ab5f568",
+      "cursor_byte": 518,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "LPFP/MOExamples.hs",
+      "case_id": "b27b5cff26457b9742168be5",
+      "cursor_byte": 7132,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 18
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-slow/src/Graph.hs",
+      "case_id": "097e4352d72f4ef18c6b4b28",
+      "cursor_byte": 3128,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter9/properties/src/Data/AssocMap.hs",
+      "case_id": "da1838aa6f0a2f271d89aef9",
+      "cursor_byte": 1419,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-fast/src/Graph.hs",
+      "case_id": "ec816e010ea2f1911b2ad15e",
+      "cursor_byte": 884,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Programming-in-Haskell/Parsing.hs",
+      "case_id": "2134d4f81eff7eba03825de6",
+      "cursor_byte": 158,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-optimized/src/Ladder.hs",
+      "case_id": "cae9f3e11aa8a6216f23ab93",
+      "cursor_byte": 814,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "LPFP/Mechanics1D.hs",
+      "case_id": "69799c932d79683bb223ae08",
+      "cursor_byte": 3147,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 55
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-slow/src/Data/AssocMap.hs",
+      "case_id": "de6b829bd53f2f658088876a",
+      "cursor_byte": 867,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter14+15/backup/src/System/Directory/Safe.hs",
+      "case_id": "5222b0e3d67f3c9cb69a2521",
+      "cursor_byte": 811,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter10+11/synthask/src/Composition/Note.hs",
+      "case_id": "38409c9beb482f7fa36cea4c",
+      "cursor_byte": 539,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-fast/src/Data/AssocMap.hs",
+      "case_id": "f4931ed7a906f3b8a12e4b56",
+      "cursor_byte": 246,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/src/Parser/Core.hs",
+      "case_id": "765ec4ca03e023f73b28081a",
+      "cursor_byte": 2485,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "LPFP/GlossDisplay.hs",
+      "case_id": "95c1ae1cae1cde75ed740924",
+      "cursor_byte": 239,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-slow/src/Exercises.hs",
+      "case_id": "4b82a3b7bb0272c8b1821b91",
+      "cursor_byte": 1653,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter3+4/lnums/src/Lib.hs",
+      "case_id": "7c1b5212232b27dfaf851aac",
+      "cursor_byte": 1885,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter3+4/lnums/src/Exercises.hs",
+      "case_id": "6c138bcd681d88f243471670",
+      "cursor_byte": 1845,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Programming-in-Haskell/tictactoe.hs",
+      "case_id": "4256281a72e41d5c1c033a8f",
+      "cursor_byte": 954,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/src/Graphics/PNM/Parsing.hs",
+      "case_id": "e3aca794944044620901540a",
+      "cursor_byte": 2376,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 14
+    },
+    {
+      "source": "LPFP/Geometry.hs",
+      "case_id": "55346f4cd2de324b48094e60",
+      "cursor_byte": 1560,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter14+15/backup/src/System/FileType.hs",
+      "case_id": "06455c3443bb64dcdf0abb55",
+      "cursor_byte": 563,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "LPFP/GlossProjectile.hs",
+      "case_id": "f04c11b5adf7e59cb2af5b60",
+      "cursor_byte": 731,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "LPFP/Current.hs",
+      "case_id": "2b36675d1ea1dcaa52cbc823",
+      "cursor_byte": 2250,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Csv.hs",
+      "case_id": "3c69a971fa80ab5812c493fd",
+      "cursor_byte": 61,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/src/Graphics/PNM/Conversion.hs",
+      "case_id": "0bfed1275b43f895ff2b90f0",
+      "cursor_byte": 3133,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "LPFP/ProtonEB.hs",
+      "case_id": "62aa6ce4792389a60fa82dbc",
+      "cursor_byte": 424,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "Programming-in-Haskell/countdown.hs",
+      "case_id": "076fecf4b49d845e2e2f07ea",
+      "cursor_byte": 3485,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter9/properties/test/SuiteOne.hs",
+      "case_id": "fe1c8a5066595bd9b2f04591",
+      "cursor_byte": 54,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter16+17/todolist/src/Todos/Types.hs",
+      "case_id": "36185b35dfec83f155c6dbec",
+      "cursor_byte": 680,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/src/Graphics/PNM/Validation.hs",
+      "case_id": "5bfcc4c0b8fa71762a6e5f09",
+      "cursor_byte": 2816,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter14+15/backup/src/App/Impl.hs",
+      "case_id": "1a17d1b16b73c92ce2c0f8e7",
+      "cursor_byte": 3317,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "LPFP/DescribingMotion.hs",
+      "case_id": "a89a1cecb4d34cc4a321c0c6",
+      "cursor_byte": 573,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-fast/Setup.hs",
+      "case_id": "87a33ccc31728613af8b63d6",
+      "cursor_byte": 7,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "Programming-in-Haskell/compiler.hs",
+      "case_id": "b42279dd60bbeccda237a8f4",
+      "cursor_byte": 183,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter10+11/synthask/app/Main.hs",
+      "case_id": "abdd7cab2edbbeb1300a5513",
+      "cursor_byte": 3706,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "LPFP/MagneticField.hs",
+      "case_id": "125090fde5cc5bcf3c4c8405",
+      "cursor_byte": 3262,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "LPFP/ElectricWave.hs",
+      "case_id": "34ae31fe174a9f30e5ac751b",
+      "cursor_byte": 157,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "LPFP/CoordinateSystems.hs",
+      "case_id": "0cab6a44911a0a8a8568598a",
+      "cursor_byte": 4514,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "Programming-in-Haskell/calculator.hs",
+      "case_id": "1ab6c448b8f7d6c2ddc0afb9",
+      "cursor_byte": 2411,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Csv/Operations.hs",
+      "case_id": "7d68d08fd177f7f3c0298f22",
+      "cursor_byte": 725,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-fast/src/PermutationMap.hs",
+      "case_id": "e2f1f1579129e1329b5c9441",
+      "cursor_byte": 1020,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter2/caesar/src/Lib.hs",
+      "case_id": "1e37b5aeb97c1925a0b6ee2d",
+      "cursor_byte": 1206,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter16+17/todolist/src/Todos/Handlers.hs",
+      "case_id": "5fc32753d64edd5fa7a4a638",
+      "cursor_byte": 1551,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "Programming-in-Haskell/cipher.hs",
+      "case_id": "188669a517f527ae00625379",
+      "cursor_byte": 505,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 15
+    },
+    {
+      "source": "Programming-in-Haskell/primes.hs",
+      "case_id": "ad226965351b75522c88ff5e",
+      "cursor_byte": 224,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 19
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Data/Candy.hs",
+      "case_id": "cdd589efc4397b8ddcc3e895",
+      "cursor_byte": 1035,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "LPFP/PresentationPlotting.hs",
+      "case_id": "737c27cb9d1aa8a59907d132",
+      "cursor_byte": 2796,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 24
+    },
+    {
+      "source": "LPFP/VisTwoSprings.hs",
+      "case_id": "fd02937fab722e7907ade547",
+      "cursor_byte": 699,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter16+17/todolist/app/Server.hs",
+      "case_id": "a127b1325d837ddb978c9600",
+      "cursor_byte": 1770,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "LPFP/VisDisplay3.hs",
+      "case_id": "61fca7346267e982ac84c519",
+      "cursor_byte": 257,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/src/Graphics/PNM/Types.hs",
+      "case_id": "f0c9a0277e79dc038d8d960a",
+      "cursor_byte": 982,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 14
+    },
+    {
+      "source": "Programming-in-Haskell/countdown2.hs",
+      "case_id": "b6d9fa3341690730f7e499a3",
+      "cursor_byte": 765,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "Programming-in-Haskell/compiler2.hs",
+      "case_id": "41f559a4a4c5d64de721e2eb",
+      "cursor_byte": 480,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "Programming-in-Haskell/relabel.hs",
+      "case_id": "701461834ddf9bd20d3269c0",
+      "cursor_byte": 345,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter3+4/lnums/app/Main.hs",
+      "case_id": "89b7f585ce65f7bb10c57e94",
+      "cursor_byte": 1097,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "LPFP/GlossSimulate.hs",
+      "case_id": "e7618d8c2acda88a6446210a",
+      "cursor_byte": 111,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter10+11/synthask/src/Sound/Sampler.hs",
+      "case_id": "cf0bc28591abfff248708e6c",
+      "cursor_byte": 1322,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "LPFP/VisProjectile.hs",
+      "case_id": "002187a1d51e3ad342dd3c95",
+      "cursor_byte": 133,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/app/Main.hs",
+      "case_id": "a69fed54398f942c3658063e",
+      "cursor_byte": 1155,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "LPFP/Lists.hs",
+      "case_id": "2806fc373cfd6918a4b20af4",
+      "cursor_byte": 574,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Csv/Parsing.hs",
+      "case_id": "e8bb71963bdd27cdb17ad6b6",
+      "cursor_byte": 415,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "Programming-in-Haskell/nim.hs",
+      "case_id": "b9d8971466b99531ce545869",
+      "cursor_byte": 883,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 20
+    },
+    {
+      "source": "LPFP/Electricity.hs",
+      "case_id": "6de83bf8a6a50974af56f432",
+      "cursor_byte": 537,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 20
+    },
+    {
+      "source": "LPFP/MultipleObjects.hs",
+      "case_id": "fcac528304863fe5a8210aac",
+      "cursor_byte": 3134,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter9/properties/src/Test/SimpleCheck.hs",
+      "case_id": "e1ffd78e98fe61f209d041dd",
+      "cursor_byte": 2943,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter16+17/todolist/app/Client.hs",
+      "case_id": "699c49ff94134d058e28f224",
+      "cursor_byte": 886,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-optimized/src/Data/AssocMap.hs",
+      "case_id": "6555e16469d68bd464f9d43e",
+      "cursor_byte": 1611,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "LPFP/Charge.hs",
+      "case_id": "1333609a777185b066e0fd4f",
+      "cursor_byte": 3216,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 13
+    },
+    {
+      "source": "LPFP/Integrals.hs",
+      "case_id": "1d89388a46739bceb5d2d8c1",
+      "cursor_byte": 1378,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter10+11/synthask/src/Composition/Notelength.hs",
+      "case_id": "10dd0fbe4f3af556acd4175a",
+      "cursor_byte": 1806,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter2/caesar/src/Exercises.hs",
+      "case_id": "9770ebeeab01c5fdea93643c",
+      "cursor_byte": 163,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Data/Sliceable.hs",
+      "case_id": "92031f37c0949dcb78dbf22f",
+      "cursor_byte": 116,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter14+15/backup/app/Main.hs",
+      "case_id": "35517ff58a8be835adb360f8",
+      "cursor_byte": 1733,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter10+11/synthask/src/Composition/Pitch.hs",
+      "case_id": "90b6933244690539751bf70c",
+      "cursor_byte": 1767,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/src/Graphics/PNM.hs",
+      "case_id": "3775e22ec5288bcb4e9aebc4",
+      "cursor_byte": 145,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Util/Text.hs",
+      "case_id": "b7719e65e6a6222fba128e8d",
+      "cursor_byte": 246,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter12+13/pbmagick/src/Parser/Combinators.hs",
+      "case_id": "898df016ff52f99b9a1500cf",
+      "cursor_byte": 715,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "LPFP/SimpleVec.hs",
+      "case_id": "9bce8a8b0c5771d2d962eaaa",
+      "cursor_byte": 2208,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 14
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter10+11/synthask/src/Composition/Performance.hs",
+      "case_id": "9ed1f2a7c195678ef0ea6b59",
+      "cursor_byte": 1198,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "LPFP/GlossAnimate.hs",
+      "case_id": "6779fe1d24ccab5d43369698",
+      "cursor_byte": 111,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "LPFP/GlossSimulate2.hs",
+      "case_id": "a01718dcc9909a707b2dafdf",
+      "cursor_byte": 440,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "Programming-in-Haskell/expression.hs",
+      "case_id": "5ebf0cc3f0e43daa414685ac",
+      "cursor_byte": 307,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter5+6/ladder-fast/src/Ladder.hs",
+      "case_id": "4b029b215f71f403e0f9b92d",
+      "cursor_byte": 1091,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "LPFP/GlossHalley.hs",
+      "case_id": "208b67566444f0d0b9e761f5",
+      "cursor_byte": 205,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "learn-haskell-by-example-main/chapter7+8/csview/src/Util/Arguments.hs",
+      "case_id": "66759d0d705ed4f7ba645a51",
+      "cursor_byte": 1137,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    }
+  ],
+  "selection_sha256": "aeedbe61f618e518c043d2a3115a17f03e8b436b0bf0beb072bd965b27aab41b",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "05457b303cebfc68adbbc1ebe42cf7257270e47352a72c821a032c223d9200da",
+  "excluded_pilot_case_ids": [
+    "7def4d131791169e82137128",
+    "2d7d84cc1495f94b0437dbbd",
+    "0fded9a0e598be7bfb2ad001",
+    "5244e31b7738e95e581abafc",
+    "ecca704f18e68fa7737cd2a3",
+    "46a2561a56b738bb38118c05"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

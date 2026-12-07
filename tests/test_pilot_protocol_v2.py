@@ -6,8 +6,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from benchmark_v2 import cli, cases
-from benchmark_v2.pilot import stratified_pilot
+from benchmark import cli, cases
+from benchmark.pilot import stratified_pilot
 
 
 class PilotProtocolTests(unittest.TestCase):
@@ -116,7 +116,7 @@ class PilotProtocolTests(unittest.TestCase):
                 self.assertEqual(len(c[0][1]),1)
 
     def test_default_boundary_input_is_full_when_available(self):
-        from benchmark_v2.boundaries import discover_inputs
+        from benchmark.boundaries import discover_inputs
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)
             full = root / 'sb-full/prepared.jsonl'; full.parent.mkdir(parents=True)
@@ -172,7 +172,7 @@ class PilotProtocolTests(unittest.TestCase):
 
 
     def test_study_is_disjoint_from_frozen_pilot_and_deterministic(self):
-        from benchmark_v2.pilot import stratified_study
+        from benchmark.pilot import stratified_study
         with tempfile.TemporaryDirectory() as d:
             sources = self.setup_fixture(Path(d), n=18)
             pilot = stratified_pilot('c', sources, size=6, seed=2026)

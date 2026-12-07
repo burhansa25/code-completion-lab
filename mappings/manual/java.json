@@ -1,0 +1,17 @@
+{
+  "_escape_sequence_token1": {
+    "label": "<backslash escape excluding b,f,n,r,t,s,quotes and backslash>",
+    "status": "verified",
+    "reason": "Sequence is a backslash followed by a character outside the explicit excluded set; do not infer validity."
+  },
+  "_multiline_string_fragment_token1": {
+    "label": "<text without double quotes or backslashes>",
+    "status": "verified",
+    "reason": "Pattern matches one or more characters excluding double quotes and backslashes."
+  },
+  "_multiline_string_fragment_token2": {
+    "label": "<double-quote-prefixed string fragment>",
+    "status": "verified",
+    "reason": "Pattern begins with a double quote, followed by zero or more non-quote/non-backslash characters or escaped quotes; no closing quote required."
+  }
+}

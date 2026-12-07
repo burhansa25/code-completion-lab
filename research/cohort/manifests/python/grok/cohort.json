@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "pcc/chapter_19/setting_up_user_accounts/manage.py",
+      "case_id": "46688ada7ccf5a46700b7840",
+      "cursor_byte": 631,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_10/reading_from_a_file/pi_string.py",
+      "case_id": "02a9455156d82663813cf9ea",
+      "cursor_byte": 62,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_07/rollercoaster.py",
+      "case_id": "eb760091b7e38eed3ee921e6",
+      "cursor_byte": 96,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_14/adding_play_button/alien_invasion.py",
+      "case_id": "14340ec81a869a568468db82",
+      "cursor_byte": 6876,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 25
+    },
+    {
+      "source": "pcc/chapter_13/making_fleet_move/settings.py",
+      "case_id": "8d14e3f815c81d53ac5186df",
+      "cursor_byte": 390,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 21
+    },
+    {
+      "source": "pcc/chapter_12/refactoring/ship.py",
+      "case_id": "0083869954f234dea6d46c4d",
+      "cursor_byte": 214,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_13/shooting_aliens/alien_invasion.py",
+      "case_id": "13dd6f2c2360da408bf68029",
+      "cursor_byte": 3871,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_04/partial_programs/magicians_1_great_trick.py",
+      "case_id": "b0d453992f38cfa5f38331bd",
+      "cursor_byte": 19,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_16/mapping_global_datasets/partial_programs/eq_world_map_1_representing_magnitudes.py",
+      "case_id": "ecf783f0e3978e8485ff3c89",
+      "cursor_byte": 646,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_06/favorite_languages.py",
+      "case_id": "91d834c3eb853a5d1ff0fab1",
+      "cursor_byte": 108,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_14/leveling_up/settings.py",
+      "case_id": "00916fc4adf1207048d9e074",
+      "cursor_byte": 562,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_17/partial_programs/python_repos_1_working_with_response_dict.py",
+      "case_id": "d6a6a0d4018f2ff9d8985cf8",
+      "cursor_byte": 282,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_04/partial_programs/players_4_negative_first_index.py",
+      "case_id": "54b66d479633c4ced7835972",
+      "cursor_byte": 45,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_own_their_data/learning_logs/views.py",
+      "case_id": "4be9e1db2538c1ce794b2b8b",
+      "cursor_byte": 2111,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 16
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_enter_data/ll_project/urls.py",
+      "case_id": "105a218747b0caa15a3d9848",
+      "cursor_byte": 695,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "pcc/chapter_19/setting_up_user_accounts/ll_project/settings.py",
+      "case_id": "ceeaf6a2ad84148a9857dbe4",
+      "cursor_byte": 1915,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_15/plotting_simple_line_graph/partial_programs/scatter_squares_2_series_of_points.py",
+      "case_id": "dc510b15098bbedf6fc8ce73",
+      "cursor_byte": 78,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_14/scoring/settings.py",
+      "case_id": "97ab8ae1951f4b4ee1121da9",
+      "cursor_byte": 225,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_own_their_data/ll_project/urls.py",
+      "case_id": "c7f45677873cb588902e7275",
+      "cursor_byte": 821,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_14/scoring/alien_invasion.py",
+      "case_id": "7bc75aa397fc48a600bfee65",
+      "cursor_byte": 4952,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 16
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/creating_and_using_a_class/dog_2_multiple_instances.py",
+      "case_id": "a6c4a2467df1c9b7f5dc1866",
+      "cursor_byte": 82,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_09/importing_classes/importing_2_importing_multiple_classes_from_a_module/car.py",
+      "case_id": "57becb1138869f950b70647d",
+      "cursor_byte": 1061,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_14/leveling_up/bullet.py",
+      "case_id": "d263fd2fc3f03d9ee1709568",
+      "cursor_byte": 491,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_14/scoring/bullet.py",
+      "case_id": "40897b64b84b6188e1e81f14",
+      "cursor_byte": 269,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_08/partial_programs/importing_3_module_alias/pizza.py",
+      "case_id": "bc393a797f573b822c7c8f61",
+      "cursor_byte": 176,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_16/the_csv_file_format/partial_programs/sitka_highs_4_plotting_dates.py",
+      "case_id": "13084298588ee72cb01a6739",
+      "cursor_byte": 197,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_own_their_data/learning_logs/migrations/0003_topic_owner.py",
+      "case_id": "590f1a96df6a6fcef1c4ae3e",
+      "cursor_byte": 394,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_13/ending_the_game/alien_invasion.py",
+      "case_id": "dd3c1890fd0a125e0848fb13",
+      "cursor_byte": 4399,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_13/making_fleet_move/alien_invasion.py",
+      "case_id": "bb3dfeb1cd882586b84f334e",
+      "cursor_byte": 3595,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_14/scoring/ship.py",
+      "case_id": "985e39d1a1f24d1a7a2f36a3",
+      "cursor_byte": 961,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_14/scoring/game_stats.py",
+      "case_id": "c19f18125b9c46f3057f8a1e",
+      "cursor_byte": 432,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_07/partial_programs/greeter_1_longer_prompt.py",
+      "case_id": "410fca77bc463585e019c982",
+      "cursor_byte": 162,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_17/partial_programs/hn_submissions.py",
+      "case_id": "ed35ecb1bfc12a270c5832d1",
+      "cursor_byte": 723,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 23
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_own_their_data/ll_project/settings.py",
+      "case_id": "795dfbfa9a047525c72bcd18",
+      "cursor_byte": 2332,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_14/adding_play_button/button.py",
+      "case_id": "234054548cade003539a91f0",
+      "cursor_byte": 353,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 53
+    },
+    {
+      "source": "pcc/chapter_14/leveling_up/alien_invasion.py",
+      "case_id": "c015291dcc32c12eb1781677",
+      "cursor_byte": 7051,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/importing_classes/importing_0_importing_single_class/my_car.py",
+      "case_id": "0461685786850a99ea4970bb",
+      "cursor_byte": 22,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_15/random_walks/rw_visual.py",
+      "case_id": "eaa5928f3ccd65c77162da6d",
+      "cursor_byte": 346,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_03/bicycles.py",
+      "case_id": "fe473f671b0e1ac27ee83f27",
+      "cursor_byte": 32,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_10/partial_programs/storing_data/remember_me_3_refactoring_two_functions.py",
+      "case_id": "93e50dcb4e56acd7e51d068c",
+      "cursor_byte": 68,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_15/rolling_dice/partial_programs/dice_visual_1_further_customizations.py",
+      "case_id": "47f19d3d51d9719aa5b7843a",
+      "cursor_byte": 383,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_10/reading_from_a_file/pi_birthday.py",
+      "case_id": "6d8004892e8b7d47ada8df51",
+      "cursor_byte": 79,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_02/name.py",
+      "case_id": "6e08ba2d32eb3ac2c9fc19ac",
+      "cursor_byte": 28,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_12/starting_the_game_project/alien_invasion.py",
+      "case_id": "218e24eec96406b1bfe63156",
+      "cursor_byte": 975,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 16
+    },
+    {
+      "source": "pcc/chapter_17/partial_programs/python_repos_visual_1_styling_chart.py",
+      "case_id": "011f13ad6847e161d5579cf1",
+      "cursor_byte": 597,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/importing_classes/importing_4_importing_module_into_module/car.py",
+      "case_id": "df3d351911a6370215d144cc",
+      "cursor_byte": 1017,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_15/random_walks/partial_programs/random_walk.py",
+      "case_id": "fdf4c8ef92841d777f8ca631",
+      "cursor_byte": 800,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_own_their_data/ll_project/wsgi.py",
+      "case_id": "81013cde767beffc27abb3c7",
+      "cursor_byte": 290,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_16/mapping_global_datasets/eq_world_map.py",
+      "case_id": "5a9d1e0ed22ee0569c01c22e",
+      "cursor_byte": 184,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/importing_classes/importing_2_importing_multiple_classes_from_a_module/car.py",
+      "case_id": "b12110b6eca1946a8393c908",
+      "cursor_byte": 424,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_09/electric_car.py",
+      "case_id": "b7c4f799af8c8a9b519cdaca",
+      "cursor_byte": 1622,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "pcc/chapter_09/importing_classes/importing_0_importing_single_class/car.py",
+      "case_id": "d7e8439320252bb93c60bd92",
+      "cursor_byte": 152,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_15/rolling_dice/partial_programs/die_visual_2_making_histogram.py",
+      "case_id": "28a7dd73d495bc4e3f63cdc3",
+      "cursor_byte": 162,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_17/python_repos.py",
+      "case_id": "9f8ee5d81a9ee8a7ffaf4a34",
+      "cursor_byte": 878,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_10/partial_programs/reading_from_a_file/pi_string_0_first_version.py",
+      "case_id": "d1781a7100e9deb7175b566b",
+      "cursor_byte": 176,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 48
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/working_with_classes_instances/car_3_modifying_through_method.py",
+      "case_id": "8ec4d2df9e1dd4171a234d3d",
+      "cursor_byte": 893,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_enter_data/ll_project/asgi.py",
+      "case_id": "289c7fc54a2b0f865c2d3c87",
+      "cursor_byte": 334,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/working_with_classes_instances/car_2_modifying_attributes_directly.py",
+      "case_id": "83a40facca735493c389a098",
+      "cursor_byte": 461,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 17
+    },
+    {
+      "source": "pcc/chapter_09/importing_classes/importing_2_importing_multiple_classes_from_a_module/my_cars.py",
+      "case_id": "4d929ca4ec2589e52cedf5c1",
+      "cursor_byte": 71,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_14/leveling_up/game_stats.py",
+      "case_id": "ca60c9b9285b4325cf13188e",
+      "cursor_byte": 166,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_06/partial_programs/pizza.py",
+      "case_id": "3f27fc83c90b750cdbe8e006",
+      "cursor_byte": 297,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_17/hn_submissions.py",
+      "case_id": "cb53215931649ba6b85ebf3b",
+      "cursor_byte": 1197,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_12/piloting_the_ship/settings.py",
+      "case_id": "f9f85ebcfea373e13afc45bd",
+      "cursor_byte": 287,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 15
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/inheritance/electric_car_0_first_version.py",
+      "case_id": "7abdc8df9266d0256df68b77",
+      "cursor_byte": 879,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_09/importing_classes/importing_3_importing_entire_module/car.py",
+      "case_id": "a322da08fb5635105788ade8",
+      "cursor_byte": 331,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_16/mapping_global_datasets/partial_programs/eq_world_map_2_custom_marker_colors.py",
+      "case_id": "251c805a189b1dea6531d812",
+      "cursor_byte": 738,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_16/the_csv_file_format/partial_programs/sitka_highs_lows_1_shading_area.py",
+      "case_id": "b1d7ed756dc7602ee33accf5",
+      "cursor_byte": 57,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_15/random_walks/partial_programs/rw_visual_5_adding_plot_points.py",
+      "case_id": "4564412d9e5e323e73124486",
+      "cursor_byte": 850,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_07/mountain_poll.py",
+      "case_id": "bbc6d17ac89b668e3a6e0910",
+      "cursor_byte": 591,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_13/ending_the_game/bullet.py",
+      "case_id": "51a6e1ff597b5253f53b7444",
+      "cursor_byte": 48,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_15/plotting_simple_line_graph/partial_programs/mpl_squares_1_labeled.py",
+      "case_id": "c3347094fc38e71fcd170b2b",
+      "cursor_byte": 228,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_13/making_fleet_move/alien.py",
+      "case_id": "0c29a1ee8f8916d20b6f2718",
+      "cursor_byte": 270,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_13/building_alien_fleet/alien_invasion.py",
+      "case_id": "7e571447c5a57894123e3608",
+      "cursor_byte": 3008,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_04/foods.py",
+      "case_id": "383e0f75c8b539d968c177cf",
+      "cursor_byte": 29,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_17/partial_programs/python_repos_visual_2_custom_tooltips.py",
+      "case_id": "5171e25059e75a5b314512ae",
+      "cursor_byte": 1178,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_own_their_data/learning_logs/urls.py",
+      "case_id": "02c3371d806efffb5540ae25",
+      "cursor_byte": 475,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_06/partial_programs/aliens_0_first_listing.py",
+      "case_id": "9f0e792fd0991f359547745c",
+      "cursor_byte": 39,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "pcc/chapter_16/the_csv_file_format/sitka_highs.py",
+      "case_id": "7f66f0707d07e132b52eb61b",
+      "cursor_byte": 792,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_19/setting_up_user_accounts/learning_logs/migrations/0001_initial.py",
+      "case_id": "989314c59d6d994b394e87bf",
+      "cursor_byte": 249,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/working_with_classes_instances/car_0_first_version.py",
+      "case_id": "fed736044e5473e08f54ae26",
+      "cursor_byte": 451,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_05/partial_programs/toppings_1_multiple_conditions.py",
+      "case_id": "b94a9e5da682a347d8bd58e5",
+      "cursor_byte": 35,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_09/partial_programs/creating_and_using_a_class/dog_1_calling_methods.py",
+      "case_id": "20d6a69752aa3e03eeef18f7",
+      "cursor_byte": 341,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_05/amusement_park.py",
+      "case_id": "5ac99e51a757c4e64e170a91",
+      "cursor_byte": 47,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_12/shooting_bullets/ship.py",
+      "case_id": "ad5563d62737461978eed18f",
+      "cursor_byte": 1343,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_15/random_walks/partial_programs/rw_visual_3_starting_ending_points.py",
+      "case_id": "9a1565b154cb63865823f465",
+      "cursor_byte": 134,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_enter_data/learning_logs/views.py",
+      "case_id": "8930c9348e03bc1f10858c92",
+      "cursor_byte": 360,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_17/partial_programs/python_repos_2_examine_first_repo.py",
+      "case_id": "1c41807a0283ae1fd08d921b",
+      "cursor_byte": 993,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "pcc/chapter_14/leveling_up/ship.py",
+      "case_id": "9aa1e884b95aa4368b4c957a",
+      "cursor_byte": 26,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_06/alien.py",
+      "case_id": "af529cafd19662c32196f4ec",
+      "cursor_byte": 39,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "pcc/chapter_07/confirmed_users.py",
+      "case_id": "00aacaf542bf653d8eadea2d",
+      "cursor_byte": 129,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_16/mapping_global_datasets/partial_programs/eq_world_map_3_adding_hover_text.py",
+      "case_id": "1653423aefb22217b5e18044",
+      "cursor_byte": 568,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_16/mapping_global_datasets/partial_programs/eq_explore_data_1_list_all_earthquakes.py",
+      "case_id": "6ae9d5875ef177ca072848dc",
+      "cursor_byte": 140,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "pcc/chapter_15/plotting_simple_line_graph/partial_programs/mpl_squares_3_style_seaborn.py",
+      "case_id": "fdce5b8835b47cabf043bb6b",
+      "cursor_byte": 241,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_12/shooting_bullets/alien_invasion.py",
+      "case_id": "3a9ddbbe2c44719ea3094e1c",
+      "cursor_byte": 193,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 15
+    },
+    {
+      "source": "pcc/chapter_19/allowing_users_to_own_their_data/learning_logs/migrations/0001_initial.py",
+      "case_id": "8c5dda80c714c906a8273450",
+      "cursor_byte": 449,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_16/the_csv_file_format/partial_programs/sitka_highs_3_plotting_data.py",
+      "case_id": "6a81ec49ade18eb91828897a",
+      "cursor_byte": 418,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "pcc/chapter_10/partial_programs/storing_data/remember_me_2_refactoring.py",
+      "case_id": "1e067f72efc5a76162874959",
+      "cursor_byte": 230,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 49
+    },
+    {
+      "source": "pcc/chapter_12/adding_ship_image/alien_invasion.py",
+      "case_id": "57cdc63fcaa673261ed5509a",
+      "cursor_byte": 620,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "pcc/chapter_08/partial_programs/pets_0_first_version.py",
+      "case_id": "df6a69edb2786316cfad447a",
+      "cursor_byte": 48,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "pcc/chapter_08/partial_programs/person_1_with_age.py",
+      "case_id": "8e473c219ffb61bef976c323",
+      "cursor_byte": 49,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    }
+  ],
+  "selection_sha256": "8706159408f8b3c22f07affafc5b2466924fc1b98a6ed29fb9517417ad2e13bc",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "45b9e3fd10704ac8d36207dc4c185a8ee3c9ae70b72ccc5e706afabd8e13e782",
+  "excluded_pilot_case_ids": [
+    "de616d6546a37335a9e69e21",
+    "4b5eb739d46c671fed99db3b",
+    "e9fb6a252f5cd65997d014fa",
+    "df69e70b92d268e81d48dbbf",
+    "4dafc02e1f1950eb9b8340d7",
+    "73baa5c5b0ff66cc409df927"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

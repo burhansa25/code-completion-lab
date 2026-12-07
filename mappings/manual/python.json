@@ -1,0 +1,7 @@
+{
+  "format_specifier_token1": {
+    "label": "<format specifier text>",
+    "status": "verified",
+    "reason": "Pattern matches one or more characters excluding braces and LF; no specific format value supplied."
+  }
+}

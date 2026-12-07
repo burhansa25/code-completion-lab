@@ -1,0 +1,723 @@
+{
+  "selection_schema": 1,
+  "method": "held_out_lexical_file_diversity",
+  "pilot_size": null,
+  "pilot_seed": null,
+  "selected": [
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch02/Runner.php",
+      "case_id": "890218bf822211606ae1c1b7",
+      "cursor_byte": 593,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch12/Batch05Test.php",
+      "case_id": "99bcce2c04d6a8b98ac47640",
+      "cursor_byte": 2183,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch13/Batch01Test.php",
+      "case_id": "5e4ae95a71f8b6a223512b3c",
+      "cursor_byte": 32,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch08/batch01/Runner.php",
+      "case_id": "8b486c03543f315ad94cc9fd",
+      "cursor_byte": 126,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 10
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch04/Tank.php",
+      "case_id": "967794ef124879a874318418",
+      "cursor_byte": 154,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 14
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch02/Army.php",
+      "case_id": "19bf43d0aab4af2f7e367cb6",
+      "cursor_byte": 631,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch14/ShopProduct.php",
+      "case_id": "9cd22738db1f54bfb1e94e2d",
+      "cursor_byte": 1039,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch08/legacy.php",
+      "case_id": "fea1de3e41aebcf990ff133f",
+      "cursor_byte": 414,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch08Test.php",
+      "case_id": "e283cd5e5e0398a26ea96f59",
+      "cursor_byte": 1019,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch02/ShopProduct.php",
+      "case_id": "f94cda64764d80d42fc24d35",
+      "cursor_byte": 1441,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch14Test.php",
+      "case_id": "526c517f30730488e3a619f9",
+      "cursor_byte": 1479,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch15/ObjectAssembler.php",
+      "case_id": "d6591e50b621e5a474c6911d",
+      "cursor_byte": 2844,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch09/Runner.php",
+      "case_id": "51ee63f5b2e50ba9075752ca",
+      "cursor_byte": 2237,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch05/Preferences.php",
+      "case_id": "7a433d50af049bac8380839e",
+      "cursor_byte": 538,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch12/ShopProduct.php",
+      "case_id": "4ed178c0c0c3278bc084434d",
+      "cursor_byte": 456,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch08/Runner.php",
+      "case_id": "c1906845105d2083ab406bc2",
+      "cursor_byte": 115,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch21Test.php",
+      "case_id": "8989845c7bcc15efa59f5aee",
+      "cursor_byte": 292,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch05/UnitScript.php",
+      "case_id": "c8bbcd1d62142cd0219adabf",
+      "cursor_byte": 396,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch22Test.php",
+      "case_id": "d27cedf67a9db7ce853d5cf0",
+      "cursor_byte": 258,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch18Test.php",
+      "case_id": "9bb6d0f0dd757894ee4f3225",
+      "cursor_byte": 509,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch02/Unit.php",
+      "case_id": "73c5f51b35e013bf13837d6d",
+      "cursor_byte": 105,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch14/AppointmentMaker.php",
+      "case_id": "a5d51e568dc1517439a41bf8",
+      "cursor_byte": 131,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch21/Runner.php",
+      "case_id": "5042cea588e6b17531bc328e",
+      "cursor_byte": 220,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch03/Runner.php",
+      "case_id": "df54c8c0350968dafee80365",
+      "cursor_byte": 1050,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch21/ShallowPerson.php",
+      "case_id": "319d45fee28ff797dfcc2db7",
+      "cursor_byte": 243,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch05/Runner.php",
+      "case_id": "f413c2a64bc73209bb8c5b3b",
+      "cursor_byte": 3051,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch04/Runner.php",
+      "case_id": "03a231b8684b8bb67d539c85",
+      "cursor_byte": 140,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch14/BookProduct.php",
+      "case_id": "26449afcac38ac66dcaa5ce4",
+      "cursor_byte": 421,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch04_1Test.php",
+      "case_id": "e254b5f37be1a0bcd7ff5ed6",
+      "cursor_byte": 592,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch11Test.php",
+      "case_id": "e65ebb38f9d9d0072cd08fdd",
+      "cursor_byte": 1992,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch08/ModuleRunner.php",
+      "case_id": "5a691f9379e3de6603d7d475",
+      "cursor_byte": 2014,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch09Test.php",
+      "case_id": "caa95f4fccf4c511ad303dba",
+      "cursor_byte": 258,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch15/Inject.php",
+      "case_id": "e7bba3aa36d78d87d08676c5",
+      "cursor_byte": 99,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 11
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch18/Person.php",
+      "case_id": "2a724e38adeaf0933713d2fd",
+      "cursor_byte": 405,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch23/Runner.php",
+      "case_id": "2a7ec41995be63c860fb366b",
+      "cursor_byte": 821,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch09Test.php",
+      "case_id": "fc362f469416534ca6233ec1",
+      "cursor_byte": 193,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch06Test.php",
+      "case_id": "044ac8166a4f7033709c4981",
+      "cursor_byte": 1881,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 6
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch08/Batch02Test.php",
+      "case_id": "6a9e9872d0209bc33ef2cf64",
+      "cursor_byte": 306,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch07/ClassInfo.php",
+      "case_id": "a50d475767309522694da15e",
+      "cursor_byte": 627,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch04_1/Runner.php",
+      "case_id": "33dbacb410419802dea776a0",
+      "cursor_byte": 130,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch16/Runner.php",
+      "case_id": "7f54081f9ebea86c55073d6d",
+      "cursor_byte": 294,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch11/Runner.php",
+      "case_id": "1fe42d85a3968744bfefd610",
+      "cursor_byte": 1456,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch04/Autoload2.php",
+      "case_id": "4b006de61625f06a7213950a",
+      "cursor_byte": 278,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch05/LaserCannonUnit.php",
+      "case_id": "e3a79deca91f8ac5ad2c0e0f",
+      "cursor_byte": 172,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch06_7Test.php",
+      "case_id": "55755df768da7a390426f301",
+      "cursor_byte": 6,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch05/Tank.php",
+      "case_id": "b60119d1a026631b53a84778",
+      "cursor_byte": 69,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch08/Runner.php",
+      "case_id": "7c0903aca716d6149ce07588",
+      "cursor_byte": 1676,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch16/Address.php",
+      "case_id": "0ca4f81667766d96d6ae7abc",
+      "cursor_byte": 315,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch08/BloggsCommsManager.php",
+      "case_id": "b50c2a0f18ccf613faed23ee",
+      "cursor_byte": 263,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch24Test.php",
+      "case_id": "804bf79b3f2af8fb90874c51",
+      "cursor_byte": 563,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch12/Batch11Test.php",
+      "case_id": "5d524f77155210328a9d4ab5",
+      "cursor_byte": 295,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch02/Runner.php",
+      "case_id": "faf322c2cc280bc7b459bf1b",
+      "cursor_byte": 96,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch07/CommsManager.php",
+      "case_id": "09577c656615853f5c2e8591",
+      "cursor_byte": 150,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch15Test.php",
+      "case_id": "49db1eadea7fdf479ecfe893",
+      "cursor_byte": 218,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch10/ConfReader.php",
+      "case_id": "d7833d5a4b341db0699ebea9",
+      "cursor_byte": 252,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch03/ShopProduct.php",
+      "case_id": "185f9f35f6be00d2f4ea208f",
+      "cursor_byte": 1862,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 9
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch03Test.php",
+      "case_id": "42b611f4b2675fa73a956ef5",
+      "cursor_byte": 494,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch06_4Test.php",
+      "case_id": "a867676e9612b53aaa3e1b47",
+      "cursor_byte": 205,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch05Test.php",
+      "case_id": "7746b33fc561a2c188a8722e",
+      "cursor_byte": 1308,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch11/CdProduct.php",
+      "case_id": "3707975f09aae1f6939071a3",
+      "cursor_byte": 506,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch12/Conf.php",
+      "case_id": "23d54700c36714e0264316bc",
+      "cursor_byte": 942,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch07/OtherShop.php",
+      "case_id": "fa2b607da46806293c035815",
+      "cursor_byte": 143,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch10/batch05/Army.php",
+      "case_id": "181f20c4632e0a777e2accbb",
+      "cursor_byte": 7,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch17Test.php",
+      "case_id": "6554fa38448a2a4b0f61ef1d",
+      "cursor_byte": 125,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch10/Batch04Test.php",
+      "case_id": "0e8c1f9db2fba3d78dbdadc8",
+      "cursor_byte": 678,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch15/Runner.php",
+      "case_id": "eac3a0adeb3ed8080dd45b8b",
+      "cursor_byte": 832,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 8
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch10/Point.php",
+      "case_id": "2ecd349ffcf2b814405f1e98",
+      "cursor_byte": 171,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch14/ObjectAssembler.php",
+      "case_id": "92926899945d90d17eb9b439",
+      "cursor_byte": 1176,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch10Test.php",
+      "case_id": "fe540e2afbef13c9aeaf5b45",
+      "cursor_byte": 1516,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch15Test.php",
+      "case_id": "ac21503dbab408408f4c4689",
+      "cursor_byte": 305,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch11/Conf.php",
+      "case_id": "959dff3e168ed8363c050626",
+      "cursor_byte": 1290,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 5
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch14_1/ObjectAssembler.php",
+      "case_id": "b30d40e5ee396ab807251ee7",
+      "cursor_byte": 962,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch03/Runner.php",
+      "case_id": "4570cb4cce6bbc6c663d8094",
+      "cursor_byte": 197,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch04/Runner.php",
+      "case_id": "87cbecd625685de4216d6cc6",
+      "cursor_byte": 329,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch03/Batch12Test.php",
+      "case_id": "b4b78fdc80cf65b5d795b647",
+      "cursor_byte": 405,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch02/CdProduct.php",
+      "case_id": "53526cba1905680b50a872c1",
+      "cursor_byte": 216,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch08/batch02/FixedCostStrategy.php",
+      "case_id": "4956a3c5c4fa0a161de0824a",
+      "cursor_byte": 197,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 14
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch13/BookProduct.php",
+      "case_id": "4269c10c86b8c25b4528304e",
+      "cursor_byte": 428,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch20Test.php",
+      "case_id": "c1c2d1074ae3e82604f1e9fc",
+      "cursor_byte": 168,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch04/Autoload4.php",
+      "case_id": "e5060774a588d7adc96c62c2",
+      "cursor_byte": 268,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch18/Batch01Test.php",
+      "case_id": "998595173aa286b40e34d040",
+      "cursor_byte": 278,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch17/Person.php",
+      "case_id": "2ce1230bdfb7bd3901482b33",
+      "cursor_byte": 744,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch06/ShopProduct.php",
+      "case_id": "40fe4f0f1ca8388793c6163c",
+      "cursor_byte": 476,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch05/batch04/Autoload.php",
+      "case_id": "a0f8ae2326725aa616efb730",
+      "cursor_byte": 108,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch05/ShopProduct.php",
+      "case_id": "7eddc9deb687e21db2936eed",
+      "cursor_byte": 200,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch15/Person.php",
+      "case_id": "5c49641e1a875d7b5ddfc405",
+      "cursor_byte": 423,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch01Test.php",
+      "case_id": "481eb1989a0741140e212bfc",
+      "cursor_byte": 359,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 7
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch05/Runner.php",
+      "case_id": "4a5792bfdb80d26777f5321a",
+      "cursor_byte": 70,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch06_6/PriceUtilities.php",
+      "case_id": "f497d2d213f24b39c5e412e8",
+      "cursor_byte": 248,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch17/Runner.php",
+      "case_id": "0941f264fe137f214b7e635e",
+      "cursor_byte": 462,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch15/ShopProduct.php",
+      "case_id": "8f05a0a9fa8df52ce0b1ae7e",
+      "cursor_byte": 877,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch05/Runner.php",
+      "case_id": "9e99134fcf9f2640b6da6c4e",
+      "cursor_byte": 803,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 3
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch13/Batch07Test.php",
+      "case_id": "5ac48e9e5e17fc914fbc6246",
+      "cursor_byte": 755,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch04/Batch07Test.php",
+      "case_id": "72d53425df169e37503a2303",
+      "cursor_byte": 201,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch12/Runner.php",
+      "case_id": "fc12b433b233e9ed3cb96c92",
+      "cursor_byte": 387,
+      "reference_kind_lexical": "numeric_token",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/test/ch11/Batch04Test.php",
+      "case_id": "647ecba4ffa296e03980d82f",
+      "cursor_byte": 370,
+      "reference_kind_lexical": "other_fragment",
+      "reference_retrieval_rank": 2
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch06_8/Runner.php",
+      "case_id": "404a19e5f6e2eb7387b3edb7",
+      "cursor_byte": 232,
+      "reference_kind_lexical": "single_identifier_or_keyword",
+      "reference_retrieval_rank": null
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch09/batch15/InjectConstructor.php",
+      "case_id": "ec79eed9b663c8f14c0e1fb1",
+      "cursor_byte": 192,
+      "reference_kind_lexical": "punctuation_fragment",
+      "reference_retrieval_rank": 4
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch04/batch05/Document.php",
+      "case_id": "f07507837368b780bfc495b8",
+      "cursor_byte": 98,
+      "reference_kind_lexical": "compound_fragment",
+      "reference_retrieval_rank": 1
+    },
+    {
+      "source": "php-8-objects-patterns-practice-main/src/ch03/batch04_2/Runner.php",
+      "case_id": "3040d712ec0b439fccb13cc2",
+      "cursor_byte": 83,
+      "reference_kind_lexical": "multiline_fragment",
+      "reference_retrieval_rank": 2
+    }
+  ],
+  "selection_sha256": "790dca767df19e41152827e4fff8c8d5d72acc50e685b2b626ff12e131470a72",
+  "study_size": 100,
+  "study_seed": 2027,
+  "excluded_pilot_seed": 2026,
+  "excluded_pilot_size": 6,
+  "excluded_pilot_selection_sha256": "8660003c9c064d95814787dacd8b59693543e4a950f5b81c8bf3314809f094d6",
+  "excluded_pilot_case_ids": [
+    "909931c95eba32040faaff3e",
+    "82406d4f6456b8c3d11c76ef",
+    "5730616f59b1c277b921d78e",
+    "4dfa4becb2fd6ad3930e5ab9",
+    "884ee1f4ac49367d867b8a44",
+    "ba40d859184311910534e5c0"
+  ],
+  "warning": "Balanced lexical/file-diverse cohort; not a probability sample."
+}

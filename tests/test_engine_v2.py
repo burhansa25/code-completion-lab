@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from benchmark_v2 import cases, cli, engine, providers, scoring
+from benchmark import cases, cli, engine, providers, scoring
 
 
 class CaseFixture(unittest.TestCase):
@@ -58,7 +58,7 @@ class CaseFixture(unittest.TestCase):
             full = cases.prepare_case(x, context="full")
             self.assertIn("line_0", full["conditions"][0]["prompt"])
             infill = cases.prepare_case(x, context="full", completion="infill")
-            from benchmark_v2.prompts import PREFIX_SUFFIX
+            from benchmark.prompts import PREFIX_SUFFIX
             self.assertTrue(infill["conditions"][0]["prompt"].startswith(PREFIX_SUFFIX))
             self.assertIn("SUFFIX START", infill["conditions"][0]["prompt"])
             self.assertIn("return 0;", infill["conditions"][0]["prompt"])
@@ -79,8 +79,8 @@ class CaseFixture(unittest.TestCase):
                 cli.verify_prepared_cases(path)
 
     def test_frozen_c_fim_prompt_and_source_slice(self):
-        from benchmark_v2.prompts import PREFIX_SUFFIX
-        from prepare_c_batch import make_infill
+        from benchmark.prompts import PREFIX_SUFFIX
+        from legacy.prepare_c_batch import make_infill
         import copy
         with tempfile.TemporaryDirectory() as d:
             case = self.make_c(Path(d))
@@ -113,9 +113,9 @@ class CaseFixture(unittest.TestCase):
                   "references": [{"structure": "Stmt_token1 Exprs", "text": '("Hello")'}],
                   "token_mapping_path": str(mapping_path),
                   "token_mapping_sha256": hashlib.sha256(mapping_path.read_bytes()).hexdigest()}
-            mapper = types.ModuleType("map_hj_candidates")
+            mapper = types.ModuleType("benchmark.token_mapping")
             mapper.map_structure = lambda s, mapping: (s.replace("Stmt_token1", "("), [])
-            with patch.dict(sys.modules, {"map_hj_candidates": mapper}):
+            with patch.dict(sys.modules, {"benchmark.token_mapping": mapper}):
                 y = cases.prepare_case(sb)
             self.assertEqual(y["conditions"][-1]["structure"], "( Exprs")
             self.assertEqual(y["planned_api_requests"], 9)

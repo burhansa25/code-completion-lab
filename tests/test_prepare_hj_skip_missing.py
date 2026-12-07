@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-import prepare_hj_benchmark as preparer
+from benchmark import hj_adapter as preparer
 
 class SkipReportsTests(unittest.TestCase):
     def fixture(self, root, with_report=True):
