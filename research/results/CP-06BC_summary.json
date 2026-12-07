@@ -1,0 +1,66 @@
+{
+  "stats": {
+    "c": {
+      "same_condition": 4008,
+      "cross_rank": 708,
+      "new": 136
+    },
+    "cpp": {
+      "same_condition": 4102,
+      "cross_rank": 420,
+      "new": 128,
+      "excluded_model_cases": 4
+    },
+    "haskell": {
+      "excluded_model_cases": 4,
+      "same_condition": 2192,
+      "cross_rank": 2006,
+      "new": 332
+    },
+    "java": {
+      "same_condition": 3440,
+      "cross_rank": 444,
+      "new": 78,
+      "excluded_model_cases": 6
+    },
+    "javascript": {
+      "same_condition": 3730,
+      "cross_rank": 966,
+      "new": 164
+    },
+    "php": {
+      "same_condition": 3324,
+      "cross_rank": 662,
+      "new": 48,
+      "excluded_model_cases": 2
+    },
+    "python": {
+      "same_condition": 4126,
+      "cross_rank": 290,
+      "new": 114,
+      "excluded_model_cases": 2
+    },
+    "ruby": {
+      "same_condition": 3270,
+      "cross_rank": 1310,
+      "new": 100
+    },
+    "smallbasic": {
+      "same_condition": 3108,
+      "cross_rank": 448,
+      "new": 36
+    }
+  },
+  "total": {
+    "same_condition": 31300,
+    "cross_rank": 7254,
+    "new": 1136,
+    "excluded_model_cases": 18
+  },
+  "mapping_checks": 29626,
+  "historical_ids": 40422,
+  "mapping_files_verified": 18,
+  "reference_cases": 891,
+  "changed_references": 80,
+  "mapping_notices": []
+}

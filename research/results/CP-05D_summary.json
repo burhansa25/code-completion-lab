@@ -1,0 +1,119 @@
+{
+  "c": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 0,
+    "topk_changed": {
+      "1": 0,
+      "3": 2,
+      "10": 29,
+      "20": 46
+    }
+  },
+  "cpp": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 2,
+    "topk_changed": {
+      "1": 0,
+      "3": 8,
+      "10": 18,
+      "20": 27
+    }
+  },
+  "haskell": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 2,
+    "topk_changed": {
+      "1": 3,
+      "3": 45,
+      "10": 78,
+      "20": 96
+    }
+  },
+  "java": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 3,
+    "topk_changed": {
+      "1": 1,
+      "3": 4,
+      "10": 19,
+      "20": 35
+    }
+  },
+  "javascript": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 0,
+    "topk_changed": {
+      "1": 0,
+      "3": 8,
+      "10": 37,
+      "20": 57
+    }
+  },
+  "php": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 1,
+    "topk_changed": {
+      "1": 5,
+      "3": 9,
+      "10": 30,
+      "20": 43
+    }
+  },
+  "python": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 1,
+    "topk_changed": {
+      "1": 0,
+      "3": 0,
+      "10": 7,
+      "20": 35
+    }
+  },
+  "ruby": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 0,
+    "topk_changed": {
+      "1": 0,
+      "3": 17,
+      "10": 38,
+      "20": 50
+    }
+  },
+  "smallbasic": {
+    "cases": 100,
+    "statuses": {
+      "pass": 100
+    },
+    "no_corrected_reference_at_cursor": 0,
+    "topk_changed": {
+      "1": 0,
+      "3": 0,
+      "10": 19,
+      "20": 25
+    }
+  }
+}
