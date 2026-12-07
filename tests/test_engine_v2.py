@@ -113,9 +113,9 @@ class CaseFixture(unittest.TestCase):
                   "references": [{"structure": "Stmt_token1 Exprs", "text": '("Hello")'}],
                   "token_mapping_path": str(mapping_path),
                   "token_mapping_sha256": hashlib.sha256(mapping_path.read_bytes()).hexdigest()}
-            mapper = types.ModuleType("map_hj_candidates")
+            mapper = types.ModuleType("benchmark.token_mapping")
             mapper.map_structure = lambda s, mapping: (s.replace("Stmt_token1", "("), [])
-            with patch.dict(sys.modules, {"map_hj_candidates": mapper}):
+            with patch.dict(sys.modules, {"benchmark.token_mapping": mapper}):
                 y = cases.prepare_case(sb)
             self.assertEqual(y["conditions"][-1]["structure"], "( Exprs")
             self.assertEqual(y["planned_api_requests"], 9)

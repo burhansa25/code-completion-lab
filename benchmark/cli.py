@@ -38,7 +38,7 @@ def discover_sources(lang, scope, c_batch, sb_input, batch_dir=None):
         batch = Path(batch_dir) if batch_dir is not None else REPO / "results" / "hj-batch" / lang
         summary = batch / "summary.json"
         if not summary.is_file():
-            raise FileNotFoundError(f"Missing per-file HJ batch: {summary}. Run prepare_batch.py first.")
+            raise FileNotFoundError(f"Missing per-file HJ batch: {summary}. Run prepare.py first.")
         data = json.loads(summary.read_text(encoding="utf-8"))
         if data.get("language") != lang or data.get("failures") or data.get("files_prepared") != data.get("reports"):
             raise ValueError(f"Incomplete/incompatible language batch: {summary}")
@@ -168,15 +168,15 @@ def safe_write_cohort(path, groups, config):
 
 
 def report_group(runroot, groups, *, ideal_reps, plots, retrieval_sources=()):
-    reporter = REPO / "tools/rq2_report.py"
+    reporter = REPO / "benchmark/reporting.py"
     if not reporter.is_file():
-        print("RQ2 reporter missing: tools/rq2_report.py (skip charts)")
+        print("RQ2 reporter missing: benchmark/reporting.py (skip charts)")
         return
     case_paths = [str(cases_path) for cases_path, dirname in groups if (dirname / "scores.csv").exists()]
     score_paths = [str(dirname / "scores.csv") for cases_path, dirname in groups if (dirname / "scores.csv").exists()]
     if not score_paths:
         return
-    command = [sys.executable, str(reporter), "--cases", *case_paths, "--scores", *score_paths,
+    command = [sys.executable, "-m", "benchmark.reporting", "--cases", *case_paths, "--scores", *score_paths,
                "--out", str(runroot / "analysis"), "--ideal-repetitions", str(ideal_reps)]
     retrieved = [str(path) for path in retrieval_sources if Path(path).is_file()]
     if retrieved:
@@ -187,7 +187,7 @@ def report_group(runroot, groups, *, ideal_reps, plots, retrieval_sources=()):
 
 
 def main(language, argv=None):
-    p = argparse.ArgumentParser(description="Code Completion Lab v2 - RQ2 3+3+3 experiment")
+    p = argparse.ArgumentParser(description="Code Completion Lab - Structural Guidance Benchmark")
     p.add_argument("--model", default="grok", choices=[*MODELS, "gpt"])
     p.add_argument("--scope", choices=["smoke", "pilot", "study", "full"], default="smoke")
     p.add_argument("--stage", choices=["prepare", "run", "all", "report"], default="all")
@@ -308,9 +308,9 @@ def main(language, argv=None):
                   "benchmark/engine.py", "benchmark/providers.py",
                   "benchmark/pilot.py",
                   "benchmark/scoring.py", "benchmark/prompts.py",
-                  "map_hj_candidates.py", "prepare_c_batch.py",
-                  "benchmark/languages.py", "benchmark/mapping.py", "prepare_batch.py",
-                  "tools/rq2_report.py", "run.py")
+                  "benchmark/token_mapping.py", "prepare_c_batch.py",
+                  "benchmark/languages.py", "benchmark/mapping.py", "benchmark/preparation.py",
+                  "benchmark/reporting.py", "run.py")
     code_hashes = {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest()
                    for name in code_names if (REPO / name).is_file()}
     if args.resume_v6d:
@@ -321,10 +321,6 @@ def main(language, argv=None):
     config["source_hashes"] = code_hashes
     run_id = sha_obj({"config": config, "inputs": [(name, [c["case_id"] for c in items]) for name, items in groups]})[:16]
     root = args.output_root.expanduser().resolve() / language / model_name / args.scope / run_id
-    if args.resume_v6d:
-        if not (root / "cohort.json").is_file():
-            raise ValueError(f"Frozen v6d cohort not found; no API calls: {root}")
-        print("V6D compatibility resume: accept nonempty length responses; generation settings unchanged")
     prepared = []
     total = 0
     for source_name, old_cases in groups:

@@ -10,7 +10,7 @@ from benchmark.cases import prepare_case, hash_bytes
 from benchmark.pilot import stratified_pilot
 from benchmark.top20_audit import audit_language
 from benchmark import cli
-from tools import rq2_report
+from benchmark import reporting as rq2_report
 import run
 
 

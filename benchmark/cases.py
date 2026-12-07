@@ -123,7 +123,7 @@ def mapped_structure(case, raw, *, allow_unmapped=False):
     if hash_bytes(path.read_bytes()) != case.get("token_mapping_sha256"):
         raise ValueError("token_mapping.json differs from the mapped HJ cases")
     # Existing HJ token-mapper is kept as the frozen implementation.
-    from map_hj_candidates import map_structure
+    from benchmark.token_mapping import map_structure
     result, unknown = map_structure(raw, json.loads(path.read_text(encoding="utf-8")))
     if unknown:
         raise ValueError(f"Unresolved internal grammar tokens for {case['case_id']}: {unknown}")

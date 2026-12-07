@@ -5,9 +5,9 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from prepare_hj_benchmark import references_at
+from benchmark.hj_adapter import references_at
 from benchmark.cases import context_parts
-import prepare_hj_benchmark as prep
+from benchmark import hj_adapter as prep
 
 
 class EncodingTests(unittest.TestCase):

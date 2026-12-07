@@ -6,7 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
-from map_hj_candidates import keyword_from_pattern
+from benchmark.token_mapping import keyword_from_pattern
 
 INTERNAL = re.compile(r"\b[A-Za-z_][A-Za-z_0-9]*_token\d+\b")
 

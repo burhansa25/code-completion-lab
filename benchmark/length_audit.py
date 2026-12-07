@@ -85,7 +85,7 @@ def report(run_dir):
     """
     import sacrebleu
     from sacrebleu.metrics import BLEU
-    from tools import rq2_report as rq
+    from benchmark import reporting as rq
 
     root = Path(run_dir)
     bleu = BLEU(effective_order=True, tokenize='13a')
@@ -194,7 +194,7 @@ def report(run_dir):
     metadata = {'schema': 'rq2-length-report-v1', 'policy': POLICY,
                 'sacrebleu_version': sacrebleu.__version__, 'n_cases': len(cases), 'n_tasks': len(records),
                 'source_hashes': {name: sha_file(Path(__file__).resolve().parents[1] / name) for name in
-                    ('benchmark/length_audit.py','tools/rq2_report.py')},
+                    ('benchmark/length_audit.py','benchmark/reporting.py')},
                 'cohort_sha256': sha_file(cohort_path) if cohort_path.exists() else None,
                 'inputs': inputs, 'outputs': {name: sha_file(out/name) for name in outputs}}
     target = out / 'rq2_length_meta.json'

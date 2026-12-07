@@ -22,7 +22,7 @@ from benchmark.cases import sha_obj
 from benchmark.providers import MODELS
 from benchmark.scoring import sha_file
 from benchmark.__main__ import main as utilities
-from tools import rq2_report as rq
+from benchmark import reporting as rq
 
 
 class FakeBLEU:
