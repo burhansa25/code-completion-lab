@@ -1,0 +1,70 @@
+{
+  "research/cohort/enriched/cases.jsonl": {
+    "bytes": 68111139,
+    "sha256": "c50d95c1fb84f92beb432b21fd1bbe175b71d79870ed7132a102a14d679548e4"
+  },
+  "research/cohort/enriched/cases.csv": {
+    "bytes": 819599,
+    "sha256": "c98ede661f4b250ec043f290deff547669f2971512b0cdd9609b9d46f32c6bd8"
+  },
+  "research/cohort/enriched/validation.json": {
+    "bytes": 2049,
+    "sha256": "37a3fccd56cda08dede149ccfdde99aa7c8db6633448bc4903d117dbb112b9b7"
+  },
+  "research/cohort/enriched/README.md": {
+    "bytes": 2876,
+    "sha256": "b14212d7540ad408e969da2b6dec345e5f2a675630f27a861c045e7733c1e2bc"
+  },
+  "research/viewer/index.html": {
+    "bytes": 38018,
+    "sha256": "3b304705bf058cf6008eb69d10101540b963ce8475df4fe5600f9e5ab8c2fdaa"
+  },
+  "research/viewer/README.md": {
+    "bytes": 1463,
+    "sha256": "dce608a67e158bc279c26a2df22ea41f38fb5e6a32f047244a4f02c23605e3ee"
+  },
+  "research/viewer/c.js": {
+    "bytes": 19406997,
+    "sha256": "93598aa64c52a86734b789daf4d4a13ec6afb6907dd2ce591dbad7d4533fbbcc"
+  },
+  "research/viewer/cpp.js": {
+    "bytes": 20342908,
+    "sha256": "6e72b318b696970d53b44c5fb833a307db7296bb604c33803eda17333645d779"
+  },
+  "research/viewer/dashboard-data.js": {
+    "bytes": 26266,
+    "sha256": "5577fde211fb59928d1f489ea0904d7348218f3248dbab074de51a011cf37892"
+  },
+  "research/viewer/haskell.js": {
+    "bytes": 18147336,
+    "sha256": "b2d7f5b63460580850de3ae13a3e0aa203536c3f9d8f0a4666da662c97a4a3dc"
+  },
+  "research/viewer/java.js": {
+    "bytes": 17892008,
+    "sha256": "3c95d6f58bf61473ec4740e3019eae296e342df1fa4a31c12c270832bb288795"
+  },
+  "research/viewer/javascript.js": {
+    "bytes": 20273770,
+    "sha256": "709ee667e4028dbcd26376345e6d1f20f05cde461da0bf133a2391cfb00f689a"
+  },
+  "research/viewer/php.js": {
+    "bytes": 12850961,
+    "sha256": "9e0bcc1ddf769de84062640d5c52d065fe18e544d195d8ea075e2f5ca943d3e7"
+  },
+  "research/viewer/python.js": {
+    "bytes": 15663158,
+    "sha256": "d0cba2e743de0601494fe8bed8b0e75e7cf5ce60b5e0d5441c974c511c3902e0"
+  },
+  "research/viewer/ruby.js": {
+    "bytes": 14549388,
+    "sha256": "caf5de32fa407300b341268cc41b9b4f58a10e5338d1c0c1e43efd120a515ba4"
+  },
+  "research/viewer/smallbasic.js": {
+    "bytes": 9665370,
+    "sha256": "f499ea844567ea68c19e0181cc35e0790e51c71406f5a02361424862b5318272"
+  },
+  "research/reports/DOC-09-inventory.json": {
+    "bytes": 3714,
+    "sha256": "9e4be652cc7a4a01c9402c2c0665461636bd4396ba1fd24cf757bbe811e803ad"
+  }
+}
