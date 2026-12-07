@@ -154,14 +154,19 @@ class ProtocolTests(unittest.TestCase):
                 audit_language(batch,'cpp',profile)
 
     def test_portal_defaults_and_paid_guard(self):
-        with patch('run.benchmark_main',return_value=0) as main:
-            run.main(['--language','smallbasic'])
-            args=main.call_args.args[1]
-            self.assertEqual(args[args.index('--top-k')+1],'20')
-            self.assertEqual(args[args.index('--context-token-budget')+1],'128')
-            self.assertTrue(args[args.index('--batch-dir')+1].endswith('sb-full-multilang-v3'))
-            with self.assertRaises(SystemExit):
-                run.main(['--language','cpp','--stage=all'])
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            batch=root/'results/sb-full-multilang-v3'
+            batch.mkdir(parents=True)
+            (batch/'summary.json').write_text('{}')
+            with patch('run.REPO',root), patch('run.benchmark_main',return_value={'requests': 9}) as main:
+                run.main(['--language','smallbasic','--dataset','historical'])
+                args=main.call_args.args[1]
+                self.assertEqual(args[args.index('--top-k')+1],'20')
+                self.assertEqual(args[args.index('--context-token-budget')+1],'128')
+                self.assertTrue(args[args.index('--batch-dir')+1].endswith('sb-full-multilang-v3'))
+                with self.assertRaises(SystemExit):
+                    run.main(['--language','cpp','--stage=all'])
 
     def test_ideal_stats(self):
         from benchmark.stats import paired_rows

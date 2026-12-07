@@ -190,8 +190,8 @@ def report_group(runroot, groups, *, ideal_reps, plots, retrieval_sources=()):
     subprocess.run(command, check=True, cwd=REPO)
 
 
-def main(language, argv=None):
-    p = argparse.ArgumentParser(description="Code Completion Lab - Structural Guidance Benchmark")
+def build_parser():
+    p = argparse.ArgumentParser(description="Code Completion Lab - Structural Guidance Benchmark", allow_abbrev=False)
     p.add_argument("--model", default="grok", choices=[*MODELS, "gpt"])
     p.add_argument("--scope", choices=["smoke", "pilot", "study", "full"], default="smoke")
     p.add_argument("--stage", choices=["prepare", "run", "all", "report"], default="all")
@@ -223,7 +223,14 @@ def main(language, argv=None):
     p.add_argument("--resume-v6d", action="store_true",
                    help="Explicitly reuse a frozen v6d run with the token-limit acceptance hotfix")
     p.add_argument("--cohort", choices=["sampled", "frozen"], default="sampled")
+    return p
+
+
+def main(language, argv=None, *, plan_only=False, expected_plan=None):
+    p = build_parser()
     args = p.parse_args(argv)
+    if plan_only and not args.dry_run:
+        raise ValueError("Structured planning requires --dry-run")
     if args.cohort == "frozen" and (args.scope != "study" or args.study_size != 100 or args.study_seed != 2027 or args.profile != "fragment-v2" or args.top_k != 20 or args.batch_dir is None):
         p.error("Frozen cohort requires --scope study --study-size 100 --study-seed 2027 --profile fragment-v2 --top-k 20 and a historical --batch-dir")
     if args.resume_v6d and (args.stage not in {"run", "report"} or args.scope != "study"):
@@ -244,7 +251,7 @@ def main(language, argv=None):
         p.error("--context-token-budget must be positive")
     if args.max_api_requests < 1:
         p.error("--max-api-requests must be positive")
-    if args.scope in {"pilot", "study", "full"} and args.stage in {"run", "all"} and not args.yes:
+    if args.scope in {"pilot", "study", "full"} and args.stage in {"run", "all"} and not args.yes and not args.dry_run:
         p.error("Pilot/study/full API runs require explicit --yes")
     if args.scope == "pilot" and not 1 <= args.pilot_size <= 32:
         p.error("--pilot-size must be 1-32")
@@ -326,7 +333,7 @@ def main(language, argv=None):
                   "benchmark/scoring.py", "benchmark/prompts.py",
                   "benchmark/token_mapping.py", "prepare_c_batch.py",
                   "benchmark/languages.py", "benchmark/mapping.py", "benchmark/preparation.py",
-                  "benchmark/reporting.py", "run.py")
+                  "benchmark/reporting.py", "benchmark/hj_adapter.py", "prepare.py", "run.py")
     code_hashes = {name: hashlib.sha256((REPO / name).read_bytes()).hexdigest()
                    for name in code_names if (REPO / name).is_file()}
     if args.resume_v6d:
@@ -341,6 +348,7 @@ def main(language, argv=None):
     root = args.output_root.expanduser().resolve() / language / model_name / args.scope / run_id
     prepared = []
     total = 0
+    planned_case_hashes = []
     for source_name, old_cases in groups:
         if not old_cases:
             continue
@@ -353,7 +361,6 @@ def main(language, argv=None):
                                   token_budget=args.context_token_budget) for case in old_cases]
             if not args.dry_run:
                 safe_write_cases(case_path, cases, {**config, "source": source_name})
-            total += sum(c["planned_api_requests"] for c in cases)
         else:
             if not case_path.exists():
                 raise FileNotFoundError(f"Run --stage prepare first: {case_path}")
@@ -361,7 +368,17 @@ def main(language, argv=None):
                 meta = json.loads((dirname / "preparation_meta.json").read_text(encoding="utf-8"))
                 if meta.get("config") != {**config, "source": source_name}:
                     raise ValueError(f"Frozen v6d preparation config mismatch: {dirname}")
-            total += sum(c["planned_api_requests"] for c in verify_prepared_cases(case_path))
+            cases = verify_prepared_cases(case_path)
+            if plan_only or expected_plan is not None:
+                meta = json.loads((dirname / "preparation_meta.json").read_text(encoding="utf-8"))
+                if meta.get("config") != {**config, "source": source_name}:
+                    raise ValueError(f"Preparation config mismatch: {dirname}")
+        for case in cases:
+            count = sum(int(cond["repetitions"]) for cond in case["conditions"])
+            if count != case["planned_api_requests"]:
+                raise ValueError(f"Planned task count mismatch: {case['case_id']}")
+            total += count
+        planned_case_hashes.append((source_name, sha_obj(cases)))
         prepared.append((case_path, dirname))
     if not prepared:
         raise ValueError("No eligible prepared cases")
@@ -371,9 +388,20 @@ def main(language, argv=None):
               f"SHA-256 {manifest['selection_sha256'][:16]} | {root / 'cohort.json'}")
     print(f"Run ID {run_id} | {language} | {model_name} | {args.scope} | {len(prepared)} files | {total:,} planned API calls")
     print(f"Output: {root}")
+    if plan_only and args.stage in {"run", "all", "report"} and adaptive and args.batch_dir is not None:
+        batch_summary = json.loads((args.batch_dir / "summary.json").read_text(encoding="utf-8"))
+        if not all(((args.batch_dir / item["cases"]).parent / "prepared.jsonl").is_file()
+                   for item in batch_summary["files"]):
+            raise ValueError("Missing raw prepared rows for retrieval coverage")
+    plan = {"run_id": run_id, "language": language, "model": model_name,
+            "root": str(root), "requests": total,
+            "cursors": sum(len(items) for _, items in groups),
+            "prepared_sha256": sha_obj(planned_case_hashes)}
+    if expected_plan is not None and plan != expected_plan:
+        raise ValueError("Execution plan changed after preflight; no API requests sent for this language")
     if args.dry_run:
         print("DRY RUN: no API requests; no new results are written.")
-        return 0
+        return plan if plan_only else 0
     if args.stage in {"run", "all"} and total > args.max_api_requests:
         p.error(f"Planned {total:,} API requests exceed --max-api-requests={args.max_api_requests:,}. "
                 "Increase the limit explicitly only after reviewing cost.")

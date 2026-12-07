@@ -59,10 +59,16 @@ class TestMultilanguagePortal(unittest.TestCase):
         self.assertEqual(fixed_prefix('abcdef', 3, encoder=Fake()), 'def')
 
     def test_10_portal_defaults_to_dry_run(self):
-        with patch('run.benchmark_main', return_value=0) as main:
-            self.assertEqual(run.main(['--language','python']), 0)
-        self.assertEqual(main.call_args.args[0], 'python')
-        self.assertIn('--dry-run', main.call_args.args[1])
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            batch = root / 'results/prepared/python'
+            batch.mkdir(parents=True)
+            (batch / 'summary.json').write_text('{}')
+            with patch('run.REPO', root), patch('run.benchmark_main', return_value={'requests': 9}) as main:
+                self.assertEqual(run.main(['--language','python']), 0)
+            self.assertEqual(main.call_args.args[0], 'python')
+            self.assertIn('--dry-run', main.call_args.args[1])
+            self.assertTrue(main.call_args.kwargs['plan_only'])
 
     def test_11_hj_generic_batch_checks_hash(self):
         with tempfile.TemporaryDirectory() as d:
