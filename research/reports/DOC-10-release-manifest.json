@@ -7,8 +7,8 @@
       "sha256": "34e2cffaaf070e06be5223cb166aacc3be01d616c3f33f506b293815248317d9"
     },
     "README.md": {
-      "bytes": 31700,
-      "sha256": "a4521a647144cb94a37a2e4f6177021717357040a1ab393bc2074097e8c6b864"
+      "bytes": 34104,
+      "sha256": "fc9e167cfb98d609f11733379eb4c1fc6a1d2434956e0f4100afbd55ae5c817b"
     },
     "REPRODUCIBILITY.md": {
       "bytes": 9106,
@@ -245,6 +245,34 @@
     "research/viewer/smallbasic.js": {
       "bytes": 9665370,
       "sha256": "f499ea844567ea68c19e0181cc35e0790e51c71406f5a02361424862b5318272"
+    },
+    "RELEASE.md": {
+      "bytes": 4252,
+      "sha256": "bb95e542b9eb998632163baac4d14b43d33608277aef9653e32006cfd3c25bba"
+    },
+    "docs/RESEARCH_TIMELINE.md": {
+      "bytes": 8534,
+      "sha256": "9d900d67d3ebccd60ca25ef23373c30411696822aeaf7ad39d8c8f1404606b22"
+    },
+    "docs/RETRIEVAL_AND_TOKEN_MAPPING.md": {
+      "bytes": 10054,
+      "sha256": "6db5c40e7cd6ee8208145b3c50658ac5617ba64ed5d68061c04ca5c5c9762ae4"
+    },
+    "docs/SCORING_AND_TRUNCATION.md": {
+      "bytes": 9371,
+      "sha256": "1ad64f27b0b8f7faa58f5568c861a4d235843df9acf5c6d47cd61cc38dfe6cd2"
+    },
+    "docs/RESEARCH_ATTRIBUTION.md": {
+      "bytes": 5577,
+      "sha256": "b008dfc532749035315a0631e395267a91015955749eb9e366a470a18b20df68"
+    },
+    "docs/EXPERIMENTAL_CASE_STUDIES.md": {
+      "bytes": 10973,
+      "sha256": "ca52cdba45727fea531353d445fac93d0ace896affc2de44648fad162102b867"
+    },
+    "docs/NATIVE_COLLECTION_CORRECTION.md": {
+      "bytes": 13813,
+      "sha256": "2ed40c00610f51e5f3489e5044933ddb931a75e0d49a52aae2170315d8216ddd"
     }
   },
   "external_local_only": [

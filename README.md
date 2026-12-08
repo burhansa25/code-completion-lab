@@ -4,6 +4,25 @@ A multilingual benchmark of grammar-structure guidance for pretrained large lang
 
 **Start here:** [Final results](FINAL_RESULTS.md) · [Release and artifact policy](RELEASE.md) · [Reproducibility](REPRODUCIBILITY.md) · [Pipeline architecture](docs/PIPELINE_ARCHITECTURE.md) · [Frozen cohort](research/cohort/README.md) · [Enriched dataset](research/cohort/enriched/README.md) · [Investigations](investigations/README.md).
 
+## Documentation menu — understand the research
+
+Use the operational sections below to run the benchmark. Use these guides to understand, explain or audit the research without rerunning it.
+
+| Guide | What it answers |
+|---|---|
+| [Research attribution and end-to-end design](docs/RESEARCH_ATTRIBUTION.md) | What comes from HJ, what is adapted from Monir, what we implemented, and what is not a replication. |
+| [Retrieval and token mapping](docs/RETRIEVAL_AND_TOKEN_MAPPING.md) | Parser states, frequency ranking, grammar-based mapping, actual examples and validation. |
+| [Scoring, truncation and oracles](docs/SCORING_AND_TRUNCATION.md) | Actual functions, SacreBLEU, E1–E4, aggregation, limitations and offline commands. |
+| [Native collection correction](docs/NATIVE_COLLECTION_CORRECTION.md) | Plain-language C++/PHP/Ruby examples, V0–V4 changes, database impact and 900→891→871/20 accounting. |
+| [Actual experimental case studies](docs/EXPERIMENTAL_CASE_STUDIES.md) | Saved responses where Without wins, Ideal wins, and a deep retrieved rank wins. |
+| [Research checkpoint timeline](docs/RESEARCH_TIMELINE.md) | Before CP-01, all major CP checkpoints, and the final refactor/release. |
+| [Final results](FINAL_RESULTS.md) · [Detailed findings](docs/RESEARCH_FINDINGS.md) | Aggregate results, robustness and interpretation. |
+| [Protocol](docs/EXPERIMENTAL_PROTOCOL.md) · [Dataset](docs/EXPERIMENTAL_DATASET.md) · [Limitations](docs/LIMITATIONS.md) | Formal methodology and validity boundaries. |
+| [Architecture](docs/PIPELINE_ARCHITECTURE.md) · [Reproducibility](REPRODUCIBILITY.md) · [Artifact index](docs/ARTIFACT_INDEX.md) | Implementation, historical configurations, evidence locations and hashes. |
+| [Decision log](docs/DECISION_LOG.md) · [Problems and findings](docs/PROBLEMS_AND_FINDINGS.md) | Historical rationale and investigation evidence. |
+
+The guides supplement rather than replace the original protocol and results. Examples are selected for explanation, not representative samples. Full historical data, source corpus, exact automatic mappings and native archives remain private/external; the repository is not a self-contained reproduction bundle.
+
 ## Contents
 
 - [Part I — Preparation](#part-i--preparation): installation, external workspace, native collection, offline dataset preparation.
@@ -45,7 +64,7 @@ python -m pip check
 python -m pytest -q
 ```
 
-The clean implementation was merged into GitHub `main` at `866af44` and verified against `research-final-v1.0` (`d7dfd1c`). The underlying implementation checkpoint is `500d68c880c29a1a4966ca3199bb7ca33dc7eb27`; the original research snapshot is `research-frozen` (`5f0360f`). Access to the remote may require authorization. Skip cloning if using an existing checkout. A fresh clone does not contain the excluded local research assets.
+The clean implementation was merged into GitHub `main` at `866af44` and verified against `research-final-v1.0` (`d7dfd1c`). The underlying implementation checkpoint is `500d68c880c29a1a4966ca3199bb7ca33dc7eb27`; the original research snapshot is `research-frozen` (`5f0360f`). The subsequent documentation/evidence revision is `research-final-v1.0.2` (`22b6d8ee3b5798bcaabc67305cb333f19ffb953d`), confirmed pushed by the researcher. This supplemental guide revision does not move that tag. Access to the remote may require authorization. Skip cloning if using an existing checkout. A fresh clone does not contain the excluded local research assets.
 
 Runtime dependencies are SacreBLEU 2.6.0, Matplotlib >=3.8,<4 and Tiktoken >=0.8,<1. The research WSL reported Tiktoken 0.14.0. The first fixed-context run may require access to tokenizer data; cache it before an air-gapped run. Native HJ tools require Git, unzip, GCC/G++, Cargo/Rust, Python, Node.js/npm and a compatible Linux build environment. These are separate from the Python virtual environment.
 

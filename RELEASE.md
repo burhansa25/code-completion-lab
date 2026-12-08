@@ -18,7 +18,9 @@ The source repository, documentation, frozen manifests, investigation inputs, fi
 
 ## Documentation revision
 
-The validated original final tag `research-final-v1.0` remains unchanged. This documentation-only revision expands the README, corrects portal defaults, and refreshes the README checksum in the release manifest. A new documentation revision tag `research-final-v1.0.1` may be created after local verification and commit; it is not yet claimed to exist. No model outputs or benchmark code are changed. GitHub Releases are optional presentation/download pages attached to tags, not a requirement for running the benchmark.
+The original tag `research-final-v1.0` remains unchanged. `research-final-v1.0.1` points to the post-merge snapshot `866af44`; it was already pushed before the README/evidence commit, so it was deliberately retained. `research-final-v1.0.2` points to `22b6d8ee3b5798bcaabc67305cb333f19ffb953d`; the researcher confirmed HEAD, origin/main and the peeled remote tag match, 13 compact evidence files are tracked remotely, and all 61 local release artifacts passed verification. GitHub Release publication is optional and has not been confirmed.
+
+DOC-12 supplements that snapshot with six English explanatory guides and a main README documentation menu. Existing benchmark code, mappings, historical results and evidence bytes are unchanged. The release manifest includes the added guides and refreshed documentation checksums. The updated package is not claimed to have been installed, committed or pushed until the researcher verifies it. No tag movement or new release is required for documentation review. Case excerpts and mapping evidence are for private research use; distribution rights still need review.
 
 ## Local verification
 
