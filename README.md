@@ -433,7 +433,7 @@ The Git repository is not a complete experimental data backup. Preserve external
 
 | Document | Use it for |
 |---|---|
-| [FINAL_RESULTS.md](FINAL_RESULTS.md) | Professor-facing main findings |
+| [FINAL_RESULTS.md](FINAL_RESULTS.md) | Summary of key research findings and conclusions |
 | [Research overview](docs/RESEARCH_OVERVIEW.md) | Motivation and scope |
 | [Experimental protocol](docs/EXPERIMENTAL_PROTOCOL.md) | Design, conditions and metrics |
 | [Experimental dataset](docs/EXPERIMENTAL_DATASET.md) | Cohort and provenance |

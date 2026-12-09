@@ -62,4 +62,4 @@ Archives listed below were available during DOC-07 assembly and passed ZIP CRC c
 
 ## Verification notes
 
-The WSL final scoring and smoke checks are recorded in `research/reports/R6_FINAL_CHECKS.md`. The preceding parity report is preserved unchanged. Full response archives are intentionally not duplicated in this package. The final professor-facing report and visualizations are separate deliverables.
+The WSL final scoring and smoke checks are recorded in `research/reports/R6_FINAL_CHECKS.md`. The preceding parity report is preserved unchanged. Full response archives are intentionally not duplicated in this package. The final research report and visualizations are separate deliverables.

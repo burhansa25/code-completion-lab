@@ -154,4 +154,4 @@ The corrected normalized-capped interval crosses zero for Luna and is negative f
 
 ## 7. Evidence chain
 
-CP-03 supplies behavior, length, and integrity diagnostics; CP-04 provides normalization and reference audits; CP-05C/D provide DB and fixed-cursor comparison; CP-06BC/D/E/F provide payload reuse, new generation and matched results. Original and corrected raw gains should be reported alongside E4, not selectively. The professor-facing summary should emphasize these findings rather than the refactoring timeline.
+CP-03 supplies behavior, length, and integrity diagnostics; CP-04 provides normalization and reference audits; CP-05C/D provide DB and fixed-cursor comparison; CP-06BC/D/E/F provide payload reuse, new generation and matched results. Original and corrected raw gains should be reported alongside E4, not selectively. The main research summary emphasizes the experimental findings and their methodological implications.

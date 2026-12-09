@@ -49,7 +49,7 @@ This is a chronological reconstruction from the saved research documentation and
 | DOC-05 | Enriched cohort with source position, references, ranking, prompt, task provenance and corrected scores. | 900 records, 811/80/9 reference statuses. |
 | DOC-06 | Technical architecture and reproducibility documentation. | Operational guide and module responsibilities. |
 | DOC-07 | Research protocol, decisions, limitations, problems and compact evidence. | Eight research guides and 13 compact evidence files. |
-| DOC-08 | Professor-facing results. | `FINAL_RESULTS.md`. |
+| DOC-08 | Consolidated research findings and conclusions. | `FINAL_RESULTS.md`. |
 | DOC-09 | Figures, dashboard, viewer and glossary; exact corrected-reference mapping. | 871 unchanged + 20 mapped = 891 available; private viewer shards retained. |
 | DOC-10 | Release manifest and verification. | 61 verified local files; original final tag `research-final-v1.0`. |
 | DOC-11 | Expand README; fix root-only `results/` ignore pattern and preserve CSV bytes. | 13 evidence files tracked; CRLF whitespace check configured only for the check; commit `22b6d8e`. |
